@@ -158,6 +158,9 @@ open('masterclasses.html', 'w', encoding='utf-8').write(page)
 zi = open('assets/zoekindex.js', encoding='utf-8').read()
 idx = [r for r in json.loads(zi[zi.index('['):zi.rindex(']') + 1]) if r.get('p') != 'masterclasses']
 for c in cur:
-    idx.append({'t': 'Masterclass ' + c['titel'], 'd': kort(c)[:200] + ' ' + docentnaam(c), 'u': f"masterclasses.html#{slug(c['titel'])}", 'c': 'Masterclasses', 'p': 'masterclasses'})
+    nxt = sorted((datum(r['datum'])[0], r['locatie']) for r in c.get('rijen', []) if datum(r['datum'])[0] >= vandaag)
+    meta = f"Masterclass · {docentnaam(c) or 'docent op aanvraag'}" + (f" · eerstvolgende {nxt[0][0].day} {MAANDEN[nxt[0][0].month - 1][:3]} {nxt[0][1]}" if nxt else '')
+    plaatsen = ' '.join(sorted({r['locatie'] for r in c.get('rijen', [])}))
+    idx.append({'t': 'Masterclass ' + c['titel'], 'd': kort(c)[:200] + ' ' + docentnaam(c) + ' ' + plaatsen + ' PE opleiding cursus training', 'u': f"masterclasses.html#{slug(c['titel'])}", 'c': meta, 'p': 'masterclasses'})
 open('assets/zoekindex.js', 'w', encoding='utf-8').write('window.FR_INDEX=' + json.dumps(idx, ensure_ascii=False, separators=(',', ':')) + ';\n')
 print(f'masterclasses.html: {len(cur)} masterclasses, {len(sessies)} sessies')
