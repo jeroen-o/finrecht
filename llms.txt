@@ -1,0 +1,57 @@
+# FINrecht.nl
+
+> Naslagsite met wetten en regelgeving voor de financiële dienstverlening en de Hypothecair Planner: Wft, BGfo, Wwft, belastingen (eigen woning, box 1/2/3, schenken en erven), pensioen, toeslagen en sociale zekerheid, met directe links naar de officiële tekst op wetten.overheid.nl. Daarnaast wekelijks NVHP Nieuws, het Belastingplan 2027 en een actueel overzicht van NVHP-masterclasses.
+
+Taal: Nederlands. De informatie is geen advies; raadpleeg altijd de actuele wettekst (zie de disclaimer).
+
+## Hoofdpagina's
+
+- [FINrecht.nl – Wetten en regelgeving voor de financiële dienstverlening](https://finrecht.nl/): Overzicht van wetten en regelgeving voor de financiële dienstverlening en de Hypothecair Planner: Wft, BGfo, Wwft, belastingen, pensioen, toeslagen en sociale zekerheid, met directe links naar wetten.overheid.nl.
+- [Wetten A–Z voor de financiële dienstverlening](https://finrecht.nl/alfabet.html): Alle wetten en regelingen voor financieel advies alfabetisch op een rij, met directe links naar de actuele tekst op wetten.overheid.nl.
+- [Afkortingen van wetten en regelgeving (Wft, BGfo, Wwft)](https://finrecht.nl/afkortingen.html): Wat betekent Wft, BGfo, Wwft, AOW of Awir? Alle afkortingen van wetten en regelgeving voor de financiële dienstverlening van A tot Z, met links naar de wettekst.
+- [Belastingplan 2027: wijzigingen voor hypotheek- en financieel advies](https://finrecht.nl/belastingplan-2027.html): Wijzigingen uit het Belastingplan 2027 voor hypotheek- en financieel advies: eigen woning, box 1, box 2, box 3 en schenken, met status per maatregel en links naar belastingdienst.nl.
+- [NVHP Wettenbundel 2027 – Wetgeving Financiële Dienstverlening](https://finrecht.nl/wettenbundel.html): NVHP Wettenbundel 2027: Wetgeving Financiële Dienstverlening, compleet naslagwerk per 1 januari 2027 voor de financieel adviseur en Hypothecair Planner.
+- [NVHP Nieuws – actueel voor de Hypothecair Planner](https://finrecht.nl/nvhp-nieuws.html): Wekelijks actueel nieuws voor de Hypothecair Planner (editie 2026-12-06): NVHP-standpunten, branchenieuws, Kennisgroepen Belastingdienst en praktijktips.
+- [NVHP Masterclasses – data, locaties en docenten](https://finrecht.nl/masterclasses.html): Overzicht van 42 aankomende NVHP-masterclasses voor de Hypothecair Planner: data, locaties, begin- en eindtijden, beschikbaarheid, PE-punten en docenten.
+- [Disclaimer](https://finrecht.nl/disclaimer.html): Disclaimer van FINrecht.nl: de informatie is met zorg samengesteld maar is geen advies; raadpleeg altijd de actuele wet- en regelgeving.
+
+## NVHP Nieuws (laatste editie)
+
+- [NVHP wil ruimte voor transparante vergoeding van nazorg door adviseurs](https://finrecht.nl/nieuws-2026-12-06-provisieverbod-uitbestedingsvergoeding-nazorg.html): De NVHP vraagt de AFM om een gerichtere uitleg van het provisieverbod, zodat geldverstrekkers adviseurs transparant kunnen vergoeden voor onderhoud en nazorg. 89% van de geraadpleegde leden steunt… (2026-12-06, NVHP-standpunt)
+- [Ledenraadpleging: 93% wil informatieplicht over fundering al bij oriëntatie](https://finrecht.nl/nieuws-2026-12-06-ledenraadpleging-fundering-belastinggegevens-alternatieve-aanbieders.html): Uit de NVHP-ledenraadpleging blijkt brede steun voor een verplichte funderingsinformatie voor kopers en voor toezicht op alternatieve aanbieders. Over toegang van geldverstrekkers tot… (2026-12-06, NVHP-standpunt)
+- [Vaknotitie NVHP: hypotheekadvies verschuift van transactie naar klantbegeleiding](https://finrecht.nl/nieuws-2026-12-06-vaknotitie-van-transactie-naar-klantbegeleiding.html): In de vaknotitie ‘Fundamentele veranderingen bij hypotheken’ verwacht de NVHP strengere kredietvoorwaarden en meer monitoring tijdens de looptijd, mede door het prudentiële ECB-toezicht. Dat raakt… (2026-12-06, Branche)
+- [Renteherziening: klanten met 10 jaar rentevast tegen 2% of minder tijdig benaderen](https://finrecht.nl/nieuws-2026-12-06-renteherziening-lage-rente-2019-2021.html): Klanten die tussen 2019 en 2021 een rentevaste periode van tien jaar afsloten tegen 2% of lager, krijgen bij renteherziening te maken met aanzienlijk hogere lasten. Volgens de NVHP spelen banken en… (2026-12-06, Praktijk)
+- [Funderingsrisico: de klasse komt pas bij de taxatie, het gesprek hoort vóór het bod](https://finrecht.nl/nieuws-2026-12-06-funderingsrisico-in-het-adviesgesprek.html): Sinds 1 april 2026 staat de funderingsrisicoklasse A tot en met E in elk taxatierapport. Omdat de taxatie pas na de koopovereenkomst komt, ligt de taak van de adviseur vóór het bod. (2026-12-06, Fundering)
+- [Overwaarde benutten: AFM waarschuwt voor constructies buiten de Wft](https://finrecht.nl/nieuws-2026-12-06-overwaarde-benutten-afm-tips.html): De AFM ziet steeds meer producten waarmee woningeigenaren – vaak ouderen – overwaarde vrijmaken. Een deel daarvan valt buiten de Wet op het financieel toezicht. De NVHP benadrukt het belang van goed… (2026-12-06, Toezicht)
+- [Kennisgroep: ingegane oudedagslijfrente geruisloos om te zetten; erfgenamen zetten lijfrenterekening voort](https://finrecht.nl/nieuws-2026-12-06-kennisgroep-lijfrente-omzetten-en-overlijden.html): Twee nieuwe of bijgewerkte standpunten over lijfrente: een al ingegane levenslange oudedagslijfrenteverzekering kan geruisloos worden omgezet, en bij overlijden vóór de eerste termijn gaat het recht… (2026-12-06, Kennisgroepen Belastingdienst)
+- [Kennisgroep: certificaten van een STAK in box 3 zijn een vorderingsrecht](https://finrecht.nl/nieuws-2026-12-06-kennisgroep-box3-certificaten-stak.html): Certificaten van een stichting administratiekantoor worden in box 3 niet doorgekeken naar het onderliggende vermogen. Ze vallen als vorderingsrecht onder ‘overige bezittingen’. Bij buitenlandse… (2026-12-06, Kennisgroepen Belastingdienst)
+- [Belastingplan 2027: Tweede Kamer akkoord, Eerste Kamer stemt in december](https://finrecht.nl/nieuws-2026-12-06-belastingplan-2027-stand-van-zaken.html): Het pakket Belastingplan 2027 is op 12 november 2026 door de Tweede Kamer aangenomen. Voor de eigen woning gaat het maximale aftrektarief naar 38,02% en blijft het eigenwoningforfait 0,35%. De Eerste… (2026-12-06, Fiscaal)
+- [Draagplicht.nl: stappenplan Fiscaal Paspoort voor samen kopen met een verschillend eigenwoningverleden](https://finrecht.nl/nieuws-2026-12-06-draagplicht-fiscaal-paspoort.html): Wanneer partners met een verschillende eigenwoningreserve, overgangsrecht of aflossingsstand samen kopen, wordt de fiscale opbouw snel complex. Het Fiscaal Paspoort op Draagplicht.nl helpt die… (2026-12-06, Praktijk)
+
+## Masterclasses (aankomend)
+
+Bron en inschrijving: https://mc.hypothecairplanner.nl/ – overzicht op https://finrecht.nl/masterclasses.html
+
+- Actualiteiten: eerstvolgende 2026-12-11 in Heerenveen (6 data)
+- AI Gespreksverslagen: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (3 data)
+- AI Onderhoud en Nazorg: eerstvolgende 2026-12-16 in Hoevelaken (1 data)
+- Beleggen voor de Hypothecair Planner: eerstvolgende 2026-12-11 in Ridderkerk (1 data)
+- De Kracht van Aandacht: eerstvolgende 2026-12-17 in Hoevelaken (1 data)
+- De Nieuwe pensioenwet: eerstvolgende 2026-12-07 in Oostzaan (4 data)
+- Draagplichtovereenkomst: eerstvolgende 2026-12-08 in Hoevelaken (1 data)
+- Estate Planning in Box 3: eerstvolgende 2026-12-15 in Zwolle (2 data)
+- Financiering buiten gedragscode: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (2 data)
+- Hypotheekmaster 2026: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (7 data)
+- Hypotheken en Vermogen: alles over Box 3: eerstvolgende 2026-12-10 in Ridderkerk (2 data)
+- Inkomensbepaling zelfstandige ondernemers Zakelijk Inkomen: eerstvolgende 2026-12-11 in Heerenveen (2 data)
+- Inventariseren fiscaal verleden 2026: eerstvolgende 2026-12-22 in Hoevelaken (1 data)
+- Kan de klant na overlijden in de woning blijven? Van testament naar hypotheekadvies (voorheen Testamentaire Clausules en hun impact op hypothecair advies): eerstvolgende 2026-12-21 in Hoevelaken (1 data)
+- Overwaarde slim benutten (voorheen Vierluik estate Planning): eerstvolgende 2026-12-17 in Ridderkerk (1 data)
+- Samengestelde gezinnen en de juridisch-fiscale-financiële spaghetti: eerstvolgende 2026-12-11 in Ridderkerk (1 data)
+- Senioren en Overwaarde: eerstvolgende 2026-12-07 in Oostzaan (5 data)
+- Zelfstandig wonen en financieren (voorheen De Alleenstaande Klant): eerstvolgende 2026-12-11 in Ridderkerk (1 data)
+
+## Optioneel
+
+- [Sitemap](https://finrecht.nl/sitemap.xml)
+- [Disclaimer](https://finrecht.nl/disclaimer.html)

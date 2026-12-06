@@ -471,3 +471,11 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 .fr-word em{color:var(--mint-t)}
 .btn:hover{background:#a9dbc2}
+
+/* Mobiel: leesbaarheid (≥12px) en tikdoelen (≥24px, WCAG 2.5.8) */
+.kicker{font-size:12px}
+.tag,.bp-tab th,.zr-kop,.mc-dag .m,.mcb-dat{font-size:12px}
+.mc-filter label span{font-size:12px}
+.mcb-t{display:block;min-height:24px;line-height:24px}
+.bd-link{display:inline-block;min-height:24px;line-height:24px}
+@media (max-width:900px){.fr-tag{font-size:12px}}

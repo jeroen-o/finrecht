@@ -41,6 +41,7 @@ def kaal(s):
 # ---- sjabloon uit bestaande pagina ----
 T = open('disclaimer.html', encoding='utf-8').read()
 HEAD, rest = T.split('<main id="inhoud">', 1)
+HEAD = re.sub(r'<!--seo-->.*?<!--/seo-->\n?', '', HEAD, flags=re.S)  # SEO-blok wordt per pagina door tools/seo.py gezet
 FOOT = rest[rest.index('\n<section class="band">'):]
 
 

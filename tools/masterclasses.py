@@ -243,6 +243,7 @@ body = f'''<h1>Masterclasses</h1>
 
 T = open('disclaimer.html', encoding='utf-8').read()
 HEAD, rest = T.split('<main id="inhoud">', 1)
+HEAD = re.sub(r'<!--seo-->.*?<!--/seo-->\n?', '', HEAD, flags=re.S)  # SEO-blok wordt per pagina door tools/seo.py gezet
 FOOT = rest[rest.index('\n<section class="band">'):]
 h = re.sub(r'<title>.*?</title>', '<title>Masterclasses - FINrecht.nl</title>', HEAD, flags=re.S)
 h = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Aankomende NVHP-masterclasses voor de Hypothecair Planner: data, locaties, docenten, PE-punten en prijzen.">', h)
