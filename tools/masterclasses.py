@@ -1,0 +1,163 @@
+#!/usr/bin/env python3
+"""FINrecht.nl – Masterclasses-pagina.
+
+Bouwt masterclasses.html uit masterclasses/data.json (gevuld door
+`node tools/masterclasses_ophalen.js`). Header/footer komen uit disclaimer.html.
+
+Docentfoto: zet een foto als assets/img/trainers/<voornaam-achternaam>.jpg
+(kleine letters, spaties -> streepjes). Zonder foto verschijnt een initialen-avatar.
+"""
+import datetime as dt
+import html
+import json
+import os
+import re
+
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(R)
+MAANDEN = ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus',
+           'september', 'oktober', 'november', 'december']
+DAGEN = ['maandag', 'dinsdag', 'woensdag', 'donderdag', 'vrijdag', 'zaterdag', 'zondag']
+esc = lambda s: html.escape(s or '', quote=True)
+
+
+def slug(s):
+    s = s.lower()
+    for a, b in (('é', 'e'), ('ë', 'e'), ('ï', 'i'), ('ö', 'o'), ('ü', 'u')):
+        s = s.replace(a, b)
+    return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+
+
+def docentnaam(c):
+    if c.get('rijen'):
+        n = c['rijen'][0]['docent']
+    else:
+        n = (c.get('docent') or '').split('\n')[0]
+        n = re.split(r',| is | Professional| werkzaam| heeft ', n)[0]
+    n = re.sub(r'\s+(Trainer en Opleider|MFP|RES)\b.*$', '', n).strip()
+    n = re.sub(r'^drs\.\s*[A-Z.]+\s*\((\w+)\)\s*', r'\1 ', n)
+    return n.strip(' .')
+
+
+def avatar(naam):
+    for ext in ('jpg', 'png', 'webp'):
+        f = f'assets/img/trainers/{slug(naam)}.{ext}'
+        if os.path.exists(f):
+            return f'<img class="mc-foto" src="{f}" alt="{esc(naam)}" width="56" height="56" loading="lazy">'
+    ini = ''.join(w[0] for w in naam.split() if w[:1].isupper())[:2] or '?'
+    return f'<span class="mc-foto mc-ini" aria-hidden="true">{esc(ini)}</span>'
+
+
+def kort(c):
+    t = (c.get('oms') or '').strip()
+    regels = [r.strip() for r in t.split('\n') if r.strip()]
+    if regels and regels[0].lower() == c['titel'].lower():
+        regels = regels[1:]
+    tekst = ''
+    for r in regels:
+        if r.startswith('·') or r.lower().startswith('wil je voor de masterclass'):
+            continue
+        tekst = (tekst + ' ' + r).strip()
+        if len(tekst) > 260:
+            break
+    if len(tekst) > 420:
+        zin = re.match(r'(.{180,420}?[.!?])\s', tekst + ' ')
+        tekst = zin.group(1) if zin else tekst[:400].rsplit(' ', 1)[0] + '…'
+    tekst = re.sub(r'^Doel\s*:\s*', '', tekst)
+    tekst = re.sub(r'^Masterclass:\s*"[^"]*"\s*', '', tekst)
+    return tekst or 'Omschrijving op aanvraag.'
+
+
+def prijs(p):
+    p = (p or '').replace('€', '').strip()
+    if not p:
+        return 'op aanvraag'
+    p = re.sub(r'^(\d+)\.(\d{2})$', r'\1,\2', p)
+    if ',' not in p:
+        p += ',00'
+    return '€ ' + p
+
+
+def datum(d):
+    x = dt.datetime.strptime(d, '%d-%m-%Y').date()
+    return x, f'{DAGEN[x.weekday()]} {x.day} {MAANDEN[x.month - 1]} {x.year}'
+
+
+data = json.load(open('masterclasses/data.json', encoding='utf-8'))
+vandaag = dt.date.today()
+cur = [c for c in data['cursussen'] if c.get('titel')]
+
+# ---- geplande data ----
+sessies = []
+for c in cur:
+    for r in c.get('rijen', []):
+        d, lbl = datum(r['datum'])
+        if d >= vandaag:
+            sessies.append((d, r['begin'], lbl, c, r))
+sessies.sort(key=lambda x: (x[0], x[1], x[3]['titel']))
+
+per_maand = {}
+for s in sessies:
+    per_maand.setdefault((s[0].year, s[0].month), []).append(s)
+
+rows = []
+for (j, m), lijst in per_maand.items():
+    items = ''
+    for d, _, lbl, c, r in lijst:
+        naam = docentnaam(c) if not r.get('docent') else re.sub(r'\s+Trainer en Opleider$', '', r['docent'])
+        vol = r['plaatsen'] <= 0
+        plek = '<span class="mc-tag vol">Vol</span>' if vol else (
+            f'<span class="mc-tag bijna">Nog {r["plaatsen"]} {"plek" if r["plaatsen"] == 1 else "plekken"}</span>' if r['plaatsen'] <= 3
+            else f'<span class="mc-tag ok">{r["plaatsen"]} plekken</span>')
+        items += f'''<li class="mc-sessie{' is-vol' if vol else ''}">
+  <div class="mc-dag"><span class="d">{d.day}</span><span class="m">{MAANDEN[d.month - 1][:3]}</span></div>
+  <div class="mc-info"><a class="mc-t" href="#{slug(c['titel'])}">{esc(c['titel'])}</a>
+    <p class="mc-meta">{lbl} · {r['begin']}–{r['eind']} · {esc(r['locatie'])} · {esc(naam)}</p></div>
+  <div class="mc-r">{plek}<span class="mc-prijs">{prijs(r.get('prijs'))}</span>
+    <a class="mc-btn" href="{esc(c['url'])}" target="_blank" rel="noopener">{'Bekijk' if vol else 'Inschrijven'}</a></div>
+</li>'''
+    rows.append(f'<h3 class="mc-maand">{MAANDEN[m - 1].capitalize()} {j}</h3><ul class="mc-lijst">{items}</ul>')
+planning = ''.join(rows) if rows else '<p>Er zijn op dit moment geen geplande data bekend. Kijk op het <a href="https://mc.hypothecairplanner.nl/" target="_blank" rel="noopener">opleidingsportaal</a>.</p>'
+
+# ---- alle masterclasses ----
+kaarten = []
+for c in sorted(cur, key=lambda c: c['titel'].lower()):
+    naam = docentnaam(c)
+    eerst = sorted(((datum(r['datum'])[0], r) for r in c.get('rijen', []) if datum(r['datum'])[0] >= vandaag), key=lambda x: x[0])
+    vlg = f'Eerstvolgende: {eerst[0][0].day} {MAANDEN[eerst[0][0].month - 1]} – {esc(eerst[0][1]["locatie"])}' if eerst else 'Nog geen nieuwe data gepland'
+    kaarten.append(f'''<article class="card mc-kaart" id="{slug(c['titel'])}">
+  <h3 class="mc-kt">{esc(c['titel'])}</h3>
+  <p class="mc-punten"><span>{esc(c.get('pe') or '1')} PE-punt NVHP</span><span>SEH {esc(c.get('seh') or 'op aanvraag')}</span><span>{prijs(c.get('prijs'))}</span></p>
+  <p class="mc-oms">{esc(kort(c))}</p>
+  <div class="mc-docent">{avatar(naam) if naam else ''}<div><p class="mc-dn">{esc(naam) or 'Docent op aanvraag'}</p><p class="mc-dl">Docent</p></div></div>
+  <p class="mc-vlg">{vlg}</p>
+  <p class="mc-act"><a class="btn" href="{esc(c['url'])}" target="_blank" rel="noopener">Meer informatie en inschrijven &rarr;</a></p>
+</article>''')
+
+opg = dt.datetime.fromisoformat(data['opgehaald'].replace('Z', '+00:00')).date()
+body = f'''<h1>Masterclasses</h1>
+<div class="intro-box"><p class="kicker">Permanente educatie</p><p>De masterclasses van de NVHP houden de kennis en vaardigheden van de Erkend Hypothecair Planner op peil. Om de titel in 2027 te mogen blijven voeren, volg je in 2026 minimaal drie verschillende masterclasses.</p><p class="meta">Bijgewerkt: {opg.day} {MAANDEN[opg.month - 1]} {opg.year} · {len(sessies)} geplande data · {len(cur)} masterclasses</p></div>
+<div class="status-bar" role="note"><p><strong>Let op:</strong> beschikbaarheid en data wijzigen dagelijks. Inschrijven gaat altijd via het <a href="https://mc.hypothecairplanner.nl/" target="_blank" rel="noopener">NVHP-opleidingsportaal</a>; NVHP-leden kunnen daar inloggen.</p></div>
+<div class="card"><span class="ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></span><h2 class="card-t">Aankomende masterclasses</h2>
+{planning}</div>
+<h2 class="sec-title mc-alle">Alle masterclasses</h2>
+<div class="mc-grid">{''.join(kaarten)}</div>'''
+
+T = open('disclaimer.html', encoding='utf-8').read()
+HEAD, rest = T.split('<main id="inhoud">', 1)
+FOOT = rest[rest.index('\n<section class="band">'):]
+h = re.sub(r'<title>.*?</title>', '<title>Masterclasses - FINrecht.nl</title>', HEAD, flags=re.S)
+h = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Aankomende NVHP-masterclasses voor de Hypothecair Planner: data, locaties, docenten, PE-punten en prijzen.">', h)
+h = h.replace(' class="active" aria-current="page"', '')
+h = h.replace('<a href="masterclasses.html">', '<a href="masterclasses.html" class="active" aria-current="page">')
+page = h + '<main id="inhoud">\n<section class="band top"><div class="wrap">\n' + body + '\n</div></section>' + FOOT
+page = re.sub(r'(<span class="ico"[^>]*>(?:(?!</span>).)*</span>)\s*(<h2 class="card-t">.*?</h2>)', r'<div class="card-kop">\1\2</div>', page, flags=re.S)
+open('masterclasses.html', 'w', encoding='utf-8').write(page)
+
+# zoekindex
+zi = open('assets/zoekindex.js', encoding='utf-8').read()
+idx = [r for r in json.loads(zi[zi.index('['):zi.rindex(']') + 1]) if r.get('p') != 'masterclasses']
+for c in cur:
+    idx.append({'t': 'Masterclass ' + c['titel'], 'd': kort(c)[:200] + ' ' + docentnaam(c), 'u': f"masterclasses.html#{slug(c['titel'])}", 'c': 'Masterclasses', 'p': 'masterclasses'})
+open('assets/zoekindex.js', 'w', encoding='utf-8').write('window.FR_INDEX=' + json.dumps(idx, ensure_ascii=False, separators=(',', ':')) + ';\n')
+print(f'masterclasses.html: {len(cur)} masterclasses, {len(sessies)} sessies')

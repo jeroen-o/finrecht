@@ -59,6 +59,7 @@ def zet_head(titel, omschrijving, canonical):
 def pagina(titel, omschrijving, fn, body):
     p = zet_head(titel, omschrijving, fn) + '<main id="inhoud">\n<section class="band top"><div class="wrap">\n' + \
         body + '\n</div></section>' + FOOT
+    p = re.sub(r'(<span class="ico"[^>]*>(?:(?!</span>).)*</span>)\s*(<h2 class="card-t">.*?</h2>)', r'<div class="card-kop">\1\2</div>', p, flags=re.S)
     open(fn, 'w', encoding='utf-8').write(p)
 
 
