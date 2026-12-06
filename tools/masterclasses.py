@@ -204,6 +204,9 @@ for k, g in sorted(groep.items(), key=lambda kv: (DOC.get(kv[0], {}).get('naam')
     if info.get('opleidingen'):
         ops = ''.join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}</a></li>' if u else f'<li>{esc(t)}</li>' for t, u in info['opleidingen'])
         blok += f'<p class="mc-dk-sub">Opleiding</p><ul class="mc-dk-lijst">{ops}</ul>'
+    if info.get('links'):
+        lk = ' · '.join(f'<a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}</a>' for t, u in info['links'])
+        blok += f'<p class="mc-dk-links">{lk}</p>'
     eerst = sorted(s for s in sessies if dkey(docentnaam(s[3])) == k)
     if eerst:
         filt = f'masterclasses.html?docent={urllib.parse.quote(eerst[0][4]["docent"].replace(" Trainer en Opleider", ""))}#mc-filter'

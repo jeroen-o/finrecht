@@ -27,8 +27,14 @@
   },
   "horsthuis": {
     "naam": "Jasper Horsthuis",
-    "rol": "Directeur De Scheidingsdeskundige",
-    "bio": "Drs. Jasper Horsthuis MFP RES is directeur van De Scheidingsdeskundige. Hij werkte de afgelopen jaren mee aan diverse NVHP-masterclasses, die door deelnemers hoog worden gewaardeerd."
+    "rol": "De Scheidingsdeskundige · De Erfrechtdeskundige · Educatie-online",
+    "bio": "Drs. Jasper Horsthuis MFP RES is directeur van De Scheidingsdeskundige en daarnaast verbonden aan De Erfrechtdeskundige en Educatie-online. Hij staat ingeschreven als Register Erkend Scheidingsadviseur en Register Erkend Erfrechtadviseur. Hij werkte de afgelopen jaren mee aan diverse NVHP-masterclasses, die door deelnemers hoog worden gewaardeerd.",
+    "links": [
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/jasper-horsthuis/"
+      ]
+    ]
   },
   "kilkens": {
     "naam": "Jan Kilkens",
@@ -72,9 +78,11 @@
       [
         "Leergang Hypothecair Planner – DFO Opleidingen",
         "https://www.dfo-opleidingen.nl/cursus/leergang-hypothecair-planner"
-      ],
+      ]
+    ],
+    "links": [
       [
-        "kuiper act – trainingen en coaching",
+        "kuiper act",
         "https://www.kuiperact.nl/"
       ]
     ]
