@@ -479,3 +479,5 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 .mcb-t{display:block;min-height:24px;line-height:24px}
 .bd-link{display:inline-block;min-height:24px;line-height:24px}
 @media (max-width:900px){.fr-tag{font-size:12px}}
+.intro-box a{color:#fff;text-decoration:underline;text-underline-offset:2px}
+.intro-box a:hover{color:var(--mint)}
