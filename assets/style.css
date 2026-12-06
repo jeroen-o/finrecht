@@ -502,3 +502,20 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 .search input,.zoekbalk .search input{-webkit-appearance:none;appearance:none;background:#fff;color:var(--text)}
 .search input::-webkit-search-decoration{-webkit-appearance:none}
 .btn-n,.btn-n:visited{color:#fff!important}
+
+/* Deelknoppen (LinkedIn, Facebook, WhatsApp) – geen externe scripts */
+.deel{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 18px}
+.deel-l{font:700 14px/1.2 var(--body);color:var(--navy);margin-right:2px}
+.deel a,.deel button{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:7px 12px;border-radius:4px;border:1px solid transparent;
+  font:700 13.5px/1 var(--body);text-decoration:none;cursor:pointer;color:#fff}
+.deel .deel-li{background:#0a66c2}.deel .deel-li:hover{background:#004182}
+.deel .deel-fb{background:#0b5fcc}.deel .deel-fb:hover{background:#084aa0}
+.deel .deel-wa{background:#1d7a3f}.deel .deel-wa:hover{background:#155c2f}
+.deel .deel-kopie,.deel .deel-native{background:#fff;color:var(--navy);border-color:#cfdde6}
+.deel .deel-kopie:hover,.deel .deel-native:hover{background:var(--soft)}
+.deel button[hidden]{display:none}
+.deel-c{margin:10px 0 0;gap:6px}
+.deel-c a,.deel-c button{min-height:32px;padding:6px 9px}
+.deel-c a span,.deel-c .deel-kopie span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.deel-c .deel-native{display:none}
+@media (max-width:640px){.deel a span{display:none}.deel a,.deel button{padding:8px 11px;min-height:40px}}

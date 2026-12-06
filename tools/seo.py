@@ -171,6 +171,8 @@ def verwerk(fn):
     s = re.sub(r'\n?<!--seo-->.*?<!--/seo-->', '', s, flags=re.S)
     s = re.sub(r'\s*<link rel="canonical"[^>]*>', '', s)
     url = SITE if fn == 'index.html' else SITE + fn
+    ogf = 'assets/img/og/' + fn.replace('.html', '.png')
+    og_img = SITE + ogf if os.path.exists(ogf) else OG_IMG
 
     titel = kaal(re.search(r'<title>(.*?)</title>', s, re.S).group(1))
     m = re.search(r'<meta name="description" content="([^"]*)">', s)
@@ -209,7 +211,7 @@ def verwerk(fn):
         graph.append({'@type': 'NewsArticle', '@id': url + '#artikel', 'mainEntityOfPage': url, 'url': url,
                       'headline': a['titel'][:110], 'description': oms, 'inLanguage': 'nl-NL',
                       'datePublished': a['editie'], 'dateModified': a['editie'], 'articleSection': a['categorie'],
-                      'image': [OG_IMG], 'author': {'@id': SITE + '#org'}, 'publisher': {'@id': SITE + '#org'},
+                      'image': [og_img], 'author': {'@id': SITE + '#org'}, 'publisher': {'@id': SITE + '#org'},
                       'isBasedOn': [u for _, u in a.get('bronnen', [])],
                       'about': a['categorie'],
                       'abstract': kaal(a['lead'])})
@@ -235,14 +237,14 @@ def verwerk(fn):
             f'<meta property="og:title" content="{esc(titel)}">\n'
             f'<meta property="og:description" content="{esc(oms)}">\n'
             f'<meta property="og:url" content="{url}">\n'
-            f'<meta property="og:image" content="{OG_IMG}">\n'
+            f'<meta property="og:image" content="{og_img}">\n'
             '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
             f'<meta property="og:image:alt" content="{NAAM} – Wetten voor de financiële dienstverlening">\n'
             + extra_meta +
             '<meta name="twitter:card" content="summary_large_image">\n'
             f'<meta name="twitter:title" content="{esc(titel)}">\n'
             f'<meta name="twitter:description" content="{esc(oms)}">\n'
-            f'<meta name="twitter:image" content="{OG_IMG}">\n'
+            f'<meta name="twitter:image" content="{og_img}">\n'
             '<link rel="sitemap" type="application/xml" href="/sitemap.xml">\n'
             + ld({'@context': 'https://schema.org', '@graph': graph}) +
             '\n<!--/seo-->')
