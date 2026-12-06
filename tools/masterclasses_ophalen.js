@@ -57,6 +57,7 @@ const BASE = 'https://mc.hypothecairplanner.nl/';
       }
     } catch (e) {}
   }
+  if (!cursussen.length) { console.error('Geen cursussen opgehaald – data.json niet overschreven'); await b.close(); process.exit(1); }
   fs.writeFileSync(path.join(ROOT, 'masterclasses/data.json'),
     JSON.stringify({ opgehaald: new Date().toISOString(), bron: BASE, cursussen }, null, 1));
   console.log(cursussen.length, 'cursussen,', cursussen.reduce((n, c) => n + (c.rijen || []).length, 0), 'data,',
