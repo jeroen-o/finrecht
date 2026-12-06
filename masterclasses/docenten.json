@@ -61,7 +61,17 @@
   "pothoven": {
     "naam": "Eric Pothoven",
     "rol": "Fiscaal trainer bij Lindenhaeghe",
-    "bio": "Eric Pothoven is ervaren financieel adviseur en geeft en schrijft sinds 2019 de fiscale trainingen bij Lindenhaeghe. Hij is specialist in de eigenwoningregeling en de draagplichtovereenkomst, en adviseert zelf ook nog actief over hypotheken."
+    "bio": "Eric Pothoven is ervaren financieel adviseur en geeft en schrijft sinds 2019 de fiscale trainingen bij Lindenhaeghe. Hij is specialist in de eigenwoningregeling en de draagplichtovereenkomst, en adviseert zelf ook nog actief over hypotheken.",
+    "links": [
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/ericpothoven/"
+      ],
+      [
+        "Draagplicht.nl",
+        "https://www.draagplicht.nl/home"
+      ]
+    ]
   },
   "korrel": {
     "naam": "Jasper Korrel",
