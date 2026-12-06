@@ -132,7 +132,7 @@ for a in arts:
 <div class="intro-box"><p class="kicker">{esc(a['categorie'])}</p><p>{a['lead']}</p><p class="meta">{datum_nl(a['datum'])} · Bron: {esc(a['bronnaam'])}</p></div>
 {deelknoppen(fn, a['titel'], kaal(a['lead']))}
 {comp}
-<div class="card prose nw-body">{ICO_NIEUWS}{''.join(f'<p>{p}</p>' if not p.startswith('<') else p for p in a['tekst'])}</div>
+<div class="card prose nw-body">{ICO_NIEUWS}{''.join(f'<p>{p}</p>' if not p.startswith('<') else re.sub(r'<(/?)h3>', r'<\1h2 class="nw-sub">', p) for p in a['tekst'])}</div>
 {f'<div class="card nw-adv">{ICO_CHECK}<h2 class="card-t">Wat betekent dit voor de adviseur?</h2><ul>{advies}</ul></div>' if advies else ''}
 <div class="card">{ICO_LINK}<h2 class="card-t">Bronnen</h2><ul class="bron-lijst">{bronnen}</ul>{VERANTWOORDING}</div>
 <div class="card"><h2 class="card-t">Meer NVHP Nieuws</h2><ul class="bron-lijst">{gerel_html}</ul></div>

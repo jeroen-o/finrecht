@@ -43,10 +43,10 @@ PAGINAS = {
     'belastingplan-2027.html': ('Belastingplan 2027: wijzigingen voor hypotheek- en financieel advies | FINrecht.nl',
                                 'Wijzigingen uit het Belastingplan 2027 voor hypotheek- en financieel advies: eigen woning, box 1, box 2, box 3 en schenken, met status per maatregel en links naar belastingdienst.nl.',
                                 'Belastingplan 2027', '0.9'),
-    'normen-2027.html': ('Normen-overzicht 2027: leennormen, NHG, eigen woning, box 3, schenken | FINrecht.nl',
+    'normen-2027.html': ('Normen 2027: leennormen, NHG, box 3, schenken | FINrecht.nl',
                          'Normen en bedragen 2026 en 2027 voor de hypothecair planner: leennormen, NHG-kostengrens, eigen woning, box 1, box 3, schenk- en erfbelasting, AOW en pensioen. Met status en bron per regel.',
                          'Normen 2027', '0.9'),
-    'kifid-uitspraken.html': ('Kifid-uitspraken voor de hypotheekadviseur, met duiding | FINrecht.nl',
+    'kifid-uitspraken.html': ('Kifid-uitspraken hypotheekadvies, met duiding | FINrecht.nl',
                               'Kifid-uitspraken over hypotheekadvies met duiding: zorgplicht, aflossingsvrij, renteaanpassing, oversluiten, ORV, scheiding en kosten. Wat kan de Hypothecair Planner ervan leren?',
                               'Kifid-uitspraken', '0.9'),
     'wettenbundel.html': ('NVHP Wettenbundel 2027 – Wetgeving Financiële Dienstverlening | FINrecht.nl',
@@ -172,6 +172,23 @@ def mc_ld():
 
 
 # ---- per pagina ----
+def laad(p):
+    try:
+        return json.load(open(p, encoding='utf-8'))
+    except Exception:
+        return None
+
+
+KIFID = laad('kifid/uitspraken.json')
+if KIFID:
+    KIFID['uitspraken'].sort(key=lambda u: u['datum'], reverse=True)
+NORMEN = laad('normen/data.json')
+
+
+def kifid_id(u):
+    return ('cvb-' if u['instantie'].startswith('Commissie van Beroep') else 'gc-') + re.sub(r'[^a-z0-9]+', '-', u['nummer'].lower()).strip('-')
+
+
 def verwerk(fn):
     s = open(fn, encoding='utf-8').read()
     s = re.sub(r'\n?<!--seo-->.*?<!--/seo-->', '', s, flags=re.S)
@@ -197,7 +214,7 @@ def verwerk(fn):
             ed = max(a['editie'] for a in ARTS.values())
             o = f'Wekelijks actueel nieuws voor de Hypothecair Planner (editie {ed}): NVHP-standpunten, branchenieuws, Kennisgroepen Belastingdienst en praktijktips.'
         oms = o or oms
-        page = {'@type': 'CollectionPage' if fn in ('alfabet.html', 'afkortingen.html', 'nvhp-nieuws.html', 'masterclasses.html') else 'WebPage',
+        page = {'@type': 'CollectionPage' if fn in ('alfabet.html', 'afkortingen.html', 'nvhp-nieuws.html', 'masterclasses.html', 'kifid-uitspraken.html') else 'WebPage',
                 '@id': url + '#pagina', 'url': url, 'name': titel, 'description': oms, 'inLanguage': 'nl-NL',
                 'isPartOf': {'@id': SITE + '#website'}, 'dateModified': gitdatum(fn)}
         graph.append(page)
@@ -209,6 +226,22 @@ def verwerk(fn):
                 {'@type': 'ListItem', 'position': i + 1, 'url': SITE + f, 'name': a['titel']} for i, (f, a) in enumerate(arts)]}
         if fn == 'masterclasses.html':
             graph.extend(mc_ld())
+        if fn == 'kifid-uitspraken.html' and KIFID:
+            page['dateModified'] = KIFID['peildatum']
+            page['about'] = ['Kifid', 'hypotheekadvies', 'zorgplicht', 'klachtenbehandeling financiële dienstverlening']
+            page['mainEntity'] = {'@type': 'ItemList', 'numberOfItems': len(KIFID['uitspraken']), 'itemListElement': [
+                {'@type': 'ListItem', 'position': i + 1, 'url': url + '#' + kifid_id(u),
+                 'name': f"Kifid {u['nummer']}: {u['titel']}",
+                 'description': kort(' '.join(u.get('lessen', [])), 300)} for i, u in enumerate(KIFID['uitspraken'])]}
+        if fn == 'normen-2027.html' and NORMEN:
+            page['dateModified'] = NORMEN['peildatum']
+            bronnen = sorted({b[1] for g in NORMEN['groepen'] for r in g['rijen'] for b in r.get('bronnen', [])})
+            graph.append({'@type': 'Dataset', '@id': url + '#dataset', 'name': 'Normen en bedragen 2026 en 2027 voor hypotheek- en financieel advies',
+                          'description': oms, 'url': url, 'inLanguage': 'nl-NL', 'temporalCoverage': '2026/2027',
+                          'spatialCoverage': 'Nederland', 'dateModified': NORMEN['peildatum'],
+                          'creator': {'@id': SITE + '#org'}, 'publisher': {'@id': SITE + '#org'},
+                          'isAccessibleForFree': True, 'isBasedOn': bronnen,
+                          'variableMeasured': [r['norm'] for g in NORMEN['groepen'] for r in g['rijen']]})
     elif fn in ARTS:
         a = ARTS[fn]
         ogtype = 'article'
@@ -285,8 +318,9 @@ open('robots.txt', 'w', encoding='utf-8').write(
 L = [f'# {NAAM}', '',
      '> Naslagsite met wetten en regelgeving voor de financiële dienstverlening en de Hypothecair Planner: '
      'Wft, BGfo, Wwft, belastingen (eigen woning, box 1/2/3, schenken en erven), pensioen, toeslagen en sociale zekerheid, '
-     'met directe links naar de officiële tekst op wetten.overheid.nl. Daarnaast wekelijks NVHP Nieuws, het Belastingplan 2027 '
-     'en een actueel overzicht van NVHP-masterclasses.', '',
+     'met directe links naar de officiële tekst op wetten.overheid.nl. Daarnaast wekelijks NVHP Nieuws, het Belastingplan 2027, '
+     'een normen-overzicht 2026/2027 (leennormen, NHG, eigen woning, box 1/3, schenken en erven, AOW), Kifid-uitspraken over hypotheekadvies '
+     'met lessen voor de adviseur, en een actueel overzicht van NVHP-masterclasses.', '',
      'Taal: Nederlands. De informatie is geen advies; raadpleeg altijd de actuele wettekst (zie de disclaimer).', '',
      '## Hoofdpagina\'s', '']
 for fn in PAGINAS:
@@ -297,6 +331,17 @@ if ARTS:
     L += ['', '## NVHP Nieuws (laatste editie)', '']
     for fn, a in sorted(ARTS.items(), key=lambda kv: (kv[1]['editie'], kv[1].get('volgorde', 0)), reverse=True)[:20]:
         L.append(f"- [{a['titel']}]({SITE}{fn}): {kort(a['lead'], 200)} ({a['editie']}, {a['categorie']})")
+if NORMEN:
+    L += ['', f"## Normen 2026 en 2027 (stand {NORMEN['peildatum']}; status geldt voor 2027)", '']
+    for g in NORMEN['groepen']:
+        for r in g['rijen']:
+            L.append(f"- {r['norm']}: 2026 {r.get('w2026', '–')}; 2027 {r.get('w2027', '–')} ({r.get('status', 'onbekend')}). "
+                     f"Bron: {', '.join(b[1] for b in r.get('bronnen', [])[:2])} – {SITE}normen-2027.html#{g['id']}")
+if KIFID:
+    L += ['', f"## Kifid-uitspraken over hypotheekadvies, met lessen voor de adviseur (stand {KIFID['peildatum']})", '']
+    for u in KIFID['uitspraken']:
+        L.append(f"- [Kifid {u['nummer']} ({u['datum']}, {u['instantie']}, {u['uitkomst']}): {u['titel']}]({SITE}kifid-uitspraken.html#{kifid_id(u)}): "
+                 f"{kort(u['oordeel'], 220)} Les: {kort(u['lessen'][0], 200) if u.get('lessen') else ''}")
 mcs = mc_ld()
 if mcs:
     L += ['', '## Masterclasses (aankomend)', '',
