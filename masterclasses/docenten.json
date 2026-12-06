@@ -51,7 +51,13 @@
   "kilkens": {
     "naam": "Jan Kilkens",
     "rol": "Trainer bij Steyn en Allberg",
-    "bio": "Jan Kilkens is opgegroeid in de financiële dienstverlening en werkt als trainer bij Steyn en Allberg. Hij verzorgt masterclasses over klantaandacht, de Leidraad en AFM-normen, en financiering buiten de gedragscode."
+    "bio": "Jan Kilkens is opgegroeid in de financiële dienstverlening en werkt als trainer bij Steyn en Allberg. Hij verzorgt masterclasses over klantaandacht, de Leidraad en AFM-normen, en financiering buiten de gedragscode.",
+    "links": [
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/jan-kilkens-cfp%C2%AE-78b20145/"
+      ]
+    ]
   },
   "paalman": {
     "naam": "Frank Paalman",
