@@ -5,90 +5,95 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FINrecht.nl - Wetten voor de financiële dienstverlening - Zoeken in alle wetten</title>
 <meta name="description" content="FINrecht.nl – overzicht van wetten en regelgeving voor de financiële dienstverlening (Wft, BGfo, Wwft, belastingen, pensioen, sociale zekerheid) met directe links naar wetten.overheid.nl.">
-<link rel="icon" href="assets/img/favicon.png">
+<link rel="icon" href="assets/img/finrecht-icoon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700&family=Ruda:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20261206b">
+<link rel="stylesheet" href="assets/style.css?v=20261206g">
 </head>
 <body>
 <a class="skip" href="#inhoud">Naar inhoud</a>
 <header class="site-head">
   <div class="head-in">
-    <a class="logo" href="index.html"><img src="assets/img/nvhp-logo.png" alt="NVHP – Nederlandse Vereniging van Hypothecair Planners. Voor een hypotheek die klopt" width="598" height="376"></a>
+    <a class="logo fr-logo" href="index.html" aria-label="FINrecht.nl – home"><img src="assets/img/finrecht-icoon.svg" alt="" width="52" height="52"><span class="fr-txt"><span class="fr-word">FIN<span>recht</span><em>.nl</em></span><span class="fr-tag">Wetten voor de financiële dienstverlening</span></span></a>
     <input type="checkbox" id="navtoggle" class="navtoggle" aria-label="Menu openen">
     <label for="navtoggle" class="burger" aria-hidden="true"><span></span><span></span><span></span></label>
     <div class="head-r">
       <div class="head-top">
-        <form class="search" action="zoeken-in-alle-wetten.html" method="get" role="search">
-          <input type="search" name="q" placeholder="Zoeken in alle wetten" aria-label="Zoeken in alle wetten">
+        <form class="search" id="zoeker" action="zoeken-in-alle-wetten.html" method="get" role="search" autocomplete="off">
+          <input type="search" name="q" id="zoeker-q" placeholder="Zoek wet, afkorting, BWBR of link…" aria-label="Zoek in alle wetten en links" aria-autocomplete="list" aria-controls="zoeker-res" aria-expanded="false">
           <button type="submit" aria-label="Zoeken"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3a7 7 0 015.6 11.2l5.1 5.1-1.4 1.4-5.1-5.1A7 7 0 1110 3zm0 2a5 5 0 100 10 5 5 0 000-10z"/></svg></button>
+          <div class="zoeker-res" id="zoeker-res" role="listbox" hidden></div>
         </form>
         <a class="btn" href="https://www.hypothecairplanner.nl/adviseur/lidmaatschap/lid-worden" target="_blank" rel="noopener">Lid worden NVHP<svg class="chev" width="8" height="14" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
       </div>
-      <nav class="mainnav" aria-label="Hoofdmenu"><ul><li><a href="index.html">Home</a></li><li><a href="alfabet.html">Alfabet</a></li><li><a href="afkortingen.html">Afkortingen</a></li><li><a href="zoeken-in-alle-wetten.html" class="active" aria-current="page">Zoeken in alle wetten</a></li><li><a href="disclaimer.html">Disclaimer</a></li><li><a href="https://open.overheid.nl/documenten/c3d48c04-1009-4ffe-a54b-cebf13427ab5/file" target="_blank" rel="noopener">Wijzigingen belastingen 2026</a></li></ul></nav>
+      <nav class="mainnav" aria-label="Hoofdmenu"><ul><li><a href="index.html">Home</a></li><li><a href="alfabet.html">Alfabet</a></li><li><a href="afkortingen.html">Afkortingen</a></li><li><a href="zoeken-in-alle-wetten.html" class="active" aria-current="page">Zoeken</a></li><li><a href="belastingplan-2027.html">Belastingplan 2027</a></li><li><a href="disclaimer.html">Disclaimer</a></li><li><a href="https://open.overheid.nl/documenten/c3d48c04-1009-4ffe-a54b-cebf13427ab5/file" target="_blank" rel="noopener">Wijzigingen 2026</a></li></ul></nav>
     </div>
   </div>
 </header>
-<div class="hero">
-  <div class="hero-txt">
-    <p class="kicker">FINrecht.nl</p>
-    <p class="hero-title">Wetten voor de financiële dienstverlening</p>
-  </div>
-  <div class="hero-img" role="img" aria-label="Burgerlijk Wetboek op een houten tafel"></div>
-</div>
-<div class="crumbs"><div class="wrap"><a href="index.html">Home</a><span class="sep">/</span><span>Zoeken in alle wetten</span></div></div>
+<div class="crumbs"><div class="wrap"><a href="index.html">FINrecht.nl</a><span class="sep">/</span><span>Zoeken in alle wetten</span></div></div>
 <main id="inhoud">
-<section class="band intro"><div class="wrap">
-<h1>Zoeken in alle wetten</h1><p>Vul je zoekopdracht in onderstaande balk in en krijg je antwoord uit het wetboek.</p>
-<div class="slogan"><p class="slogan-t">Voor een hypotheek die <span class="nw">kl<span class="hart" aria-hidden="true">&#9829;</span><span class="sr">o</span>pt</span></p><p class="slogan-s">Nederlandse Vereniging van Hypothecair Planners</p></div>
-<div class="card search-card"><script async src="https://cse.google.com/cse.js?cx=37e8c3c082d4b4d08"></script><div class="gcse-search"></div></div>
+<section class="band top"><div class="wrap">
+<h1>Zoeken in alle wetten</h1>
+<div class="intro-box"><p class="kicker">Zoeken</p><p>Vul je zoekopdracht in onderstaande balk in en krijg je antwoord uit het wetboek.</p></div>
+<div class="card wet"><span class="ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></span><h2 class="card-t">Resultaten uit alle links op FINrecht.nl</h2><p class="card-sub" id="zoek-status">Typ bovenaan in het zoekveld om alle wetten, afkortingen en links te doorzoeken.</p><ol class="zoek-lijst" id="zoek-lijst"></ol></div>
+<div class="card search-card"><span class="ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span><h2 class="card-t">Zoeken in de wetteksten (Google)</h2><p class="card-sub">Doorzoekt de volledige tekst van wetten.overheid.nl.</p><script async src="https://cse.google.com/cse.js?cx=37e8c3c082d4b4d08"></script><div class="gcse-searchresults-only" data-queryParameterName="q"></div></div>
 </div></section>
 <section class="band">
   <div class="wrap">
-    <h2 class="sec-title">NVHP – Wettenbundel</h2>
     <div class="card bundle">
       <div class="cover"><img src="assets/img/img-4a7797b2.jpg" alt="Omslag Wetgeving Financiële Dienstverlening 2026" width="450"></div>
-      <div class="bundle-txt"><h3>Essentieel naslagwerk voor de financiële sector</h3><p>Wetgeving Financiële Dienstverlening 2026 biedt een compleet en actueel overzicht van de Nederlandse wet- en regelgeving per 1 januari 2026. Dankzij de logische structuur, verhelderende margeteksten en een uitgebreid trefwoordenregister vindt de gebruiker razendsnel de benodigde informatie.<br><br><strong>Waarom dit boek onmisbaar is:</strong></p><ul><li><p><strong>Actueel:</strong> Volledig bijgewerkt naar de stand van zaken op 1 januari 2026.</p></li><li><p><strong>Gebruiksvriendelijk:</strong> Ontworpen voor snelheid en precisie in de dagelijkse praktijk.</p></li><li><p><strong>Breed inzetbaar:</strong> De ideale gids voor hypothecair planners, hypotheekadviseurs, financieel adviseurs, planners en studenten. Ook voor FFP, SEH en NVHP leden.</p></li></ul><p>Voor leden van de NVHP en Hypothecair planners is dit werk een onmisbaar instrument in de dagelijkse adviespraktijk. Het biedt de juridische zekerheid die nodig is om klanten van een hoogwaardig en up-to-date advies te voorzien.<br><br>Direct bestellen en gratis verzending &amp; thuisbezorgd.</p>
+      <div>
+        <p class="kicker k-grey">Naslagwerk</p>
+        <h2 class="card-h">NVHP – Wettenbundel 2026</h2>
+        <p class="lead">Essentieel naslagwerk voor de financiële sector</p>
+        <p>Wetgeving Financiële Dienstverlening 2026 biedt een compleet en actueel overzicht van de Nederlandse wet- en regelgeving per 1 januari 2026. Dankzij de logische structuur, verhelderende margeteksten en een uitgebreid trefwoordenregister vindt de gebruiker razendsnel de benodigde informatie.<br><br><strong>Waarom dit boek onmisbaar is:</strong></p><ul><li><p><strong>Actueel:</strong> Volledig bijgewerkt naar de stand van zaken op 1 januari 2026.</p></li><li><p><strong>Gebruiksvriendelijk:</strong> Ontworpen voor snelheid en precisie in de dagelijkse praktijk.</p></li><li><p><strong>Breed inzetbaar:</strong> De ideale gids voor hypothecair planners, hypotheekadviseurs, financieel adviseurs, planners en studenten. Ook voor FFP, SEH en NVHP leden.</p></li></ul><p>Voor leden van de NVHP en Hypothecair planners is dit werk een onmisbaar instrument in de dagelijkse adviespraktijk. Het biedt de juridische zekerheid die nodig is om klanten van een hoogwaardig en up-to-date advies te voorzien.<br><br>Direct bestellen en gratis verzending &amp; thuisbezorgd.</p>
 
-        <p><a class="btn" href="https://www.managementboek.nl/lijsten/nederlandse_vereniging_van_hypothecair_planners__nvhp_/financiele_dienstverlening" target="_blank" rel="noopener">Wettenbundel bestellen<svg class="chev" width="8" height="14" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></p>
+        <p><a class="btn-n" href="https://www.managementboek.nl/lijsten/nederlandse_vereniging_van_hypothecair_planners__nvhp_/financiele_dienstverlening" target="_blank" rel="noopener">Wettenbundel bestellen <span aria-hidden="true">&rarr;</span></a></p>
       </div>
     </div>
-    <div class="card mint">
-      <h3>€ 35,- extra korting</h3>
+    <div class="card gold">
+      <p class="kicker k-grey">Voorinschrijving</p>
+      <h2 class="card-h">€ 35,- extra korting</h2>
       <p>Ontvang € 35,- extra korting en maak gebruik van de voor inschrijving. <br><br>Stuur een mail naar <a href="mailto:info@hypothecairplanner.nl">info@hypothecairplanner.nl</a> met als onderwerp - <em><strong>Wettenbundel Voorinschrijving.</strong></em> <br>Je ontvangt dan van ons een nota met € 35,- extra korting.</p>
     </div>
-  </div>
-</section>
-<section class="band light">
-  <div class="wrap">
-    <h2 class="sec-title">Word ook Hypothecair Planner!</h2>
-    <h3 class="sub">Klaar voor de volgende stap? Zo word je lid!</h3>
-    <p>Wat goed dat je de ambitie hebt om jezelf te kronen tot dé expert in je vakgebied. Het traject naar de titel Erkend Hypothecair Planner (EHP) is een investering in jezelf waar jij (en jouw klant!) direct de vruchten van plukt.</p>
-    <h3 class="sub">Volg de opleiding</h3>
-    <p>De basis van jouw meesterschap ligt bij de opleiding. Hier leer je alles wat verder gaat dan de standaard Wft-kost: van complexe fiscaliteit en huwelijksvermogensrecht tot diepgaande financiële planning. Je kunt de leergang volgen bij een van onze drie gerenommeerde opleidingsinstituten:</p>
-    <div class="opl-grid"><div class="opl"><h4>DFO Opleidingen</h4><p>Leergang Hypothecair Planner</p><a class="btn" href="https://www.dfo-opleidingen.nl/cursus/leergang-hypothecair-planner" target="_blank" rel="noopener">Bekijk de leergang<svg class="chev" width="8" height="14" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div><div class="opl"><h4>Impact Opleidingen</h4><p>Leergang Hypothecair Planner</p><a class="btn" href="https://www.impact.nu/opleiding/leergang-hypothecair-planner" target="_blank" rel="noopener">Bekijk de leergang<svg class="chev" width="8" height="14" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div><div class="opl"><h4>Lindenhaeghe</h4><p>Leergang Hypothecair Planner</p><a class="btn" href="https://lindenhaeghe.nl/hypotheken/leergang-hypothecair-planner" target="_blank" rel="noopener">Bekijk de leergang<svg class="chev" width="8" height="14" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div></div>
-    <p class="c"><a class="btn" href="https://www.hypothecairplanner.nl/adviseur/lidmaatschap/lid-worden" target="_blank" rel="noopener">Lid worden<svg class="chev" width="8" height="14" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></p>
+    <div class="card">
+      <p class="kicker k-grey">Meedoen</p>
+      <h2 class="card-h">Word ook Hypothecair Planner!</h2>
+      <h3 class="mini">Klaar voor de volgende stap? Zo word je lid!</h3>
+      <p>Wat goed dat je de ambitie hebt om jezelf te kronen tot dé expert in je vakgebied. Het traject naar de titel Erkend Hypothecair Planner (EHP) is een investering in jezelf waar jij (en jouw klant!) direct de vruchten van plukt.</p>
+      <h3 class="mini">Volg de opleiding</h3>
+      <p>De basis van jouw meesterschap ligt bij de opleiding. Hier leer je alles wat verder gaat dan de standaard Wft-kost: van complexe fiscaliteit en huwelijksvermogensrecht tot diepgaande financiële planning. Je kunt de leergang volgen bij een van onze drie gerenommeerde opleidingsinstituten:</p>
+      <div class="opl-grid"><div class="opl"><h3>DFO Opleidingen</h3><p>Leergang Hypothecair Planner</p><a class="btn-n" href="https://www.dfo-opleidingen.nl/cursus/leergang-hypothecair-planner" target="_blank" rel="noopener">Bekijk de leergang <span aria-hidden="true">&rarr;</span></a></div><div class="opl"><h3>Impact Opleidingen</h3><p>Leergang Hypothecair Planner</p><a class="btn-n" href="https://www.impact.nu/opleiding/leergang-hypothecair-planner" target="_blank" rel="noopener">Bekijk de leergang <span aria-hidden="true">&rarr;</span></a></div><div class="opl"><h3>Lindenhaeghe</h3><p>Leergang Hypothecair Planner</p><a class="btn-n" href="https://lindenhaeghe.nl/hypotheken/leergang-hypothecair-planner" target="_blank" rel="noopener">Bekijk de leergang <span aria-hidden="true">&rarr;</span></a></div></div>
+      <p><a class="btn-n" href="https://www.hypothecairplanner.nl/adviseur/lidmaatschap/lid-worden" target="_blank" rel="noopener">Lid worden van de NVHP <span aria-hidden="true">&rarr;</span></a></p>
+    </div>
+    <p class="note">Mist u een wet of heeft u een aanvulling die andere adviseurs kunnen gebruiken? Laat het weten via <a href="mailto:info@hypothecairplanner.nl">info@hypothecairplanner.nl</a>.</p>
+    <div class="slogan"><p class="slogan-t">Voor een hypotheek die <span class="nw">kl<span class="hart" aria-hidden="true">&#9829;</span><span class="sr">o</span>pt</span></p><p class="slogan-s">Nederlandse Vereniging van Hypothecair Planners</p></div>
   </div>
 </section>
 </main>
 <footer class="site-foot">
-  <div class="wrap foot-in">
-    <div>
-      <p class="foot-h">Nederlandse Vereniging van Hypothecair Planners</p>
-      <p>Met een Hypothecair Planner wordt uw hypotheek een financieel plan met een persoonlijk karakter. Voor een hypotheek die kl<span class="hart" aria-hidden="true">&#9829;</span><span class="sr">o</span>pt!</p>
-      <p><a href="disclaimer.html">Disclaimer</a></p>
-    </div>
-    <div class="foot-r">
-      <p class="foot-h">Meer weten over de NVHP of andere vragen?</p>
-      <p><a href="mailto:info@hypothecairplanner.nl">info@hypothecairplanner.nl</a><br>De Wel 14-16,<br>3871 MV Hoevelaken<br><a href="tel:+31332542012">033 – 2542012</a></p>
+  <div class="wrap">
+    <a href="https://www.hypothecairplanner.nl" target="_blank" rel="noopener" class="foot-logo-a"><img class="foot-logo" src="assets/img/nvhp-logo-wit.png" alt="NVHP – Nederlandse Vereniging van Hypothecair Planners" width="300" height="189"></a>
+    <div class="foot-in">
+      <div>
+        <p class="foot-h">Nederlandse Vereniging van Hypothecair Planners</p>
+        <p>Met een Hypothecair Planner wordt uw hypotheek een financieel plan met een persoonlijk karakter. Voor een hypotheek die kl<span class="hart" aria-hidden="true">&#9829;</span><span class="sr">o</span>pt!</p>
+        <p><a href="disclaimer.html">Disclaimer</a></p>
+      </div>
+      <div class="foot-r">
+        <p class="foot-h">Meer weten over de NVHP of andere vragen?</p>
+        <p><a href="mailto:info@hypothecairplanner.nl">info@hypothecairplanner.nl</a><br>De Wel 14-16,<br>3871 MV Hoevelaken<br><a href="tel:+31332542012">033 – 2542012</a></p>
+      </div>
     </div>
   </div>
   <div class="foot-wave" aria-hidden="true">
-    <svg width="1400" height="160" viewBox="0 0 1400 160" preserveAspectRatio="none"><path d="M0 160V90C220 20 470 10 700 80V160Z" fill="#6dad97"/><path d="M380 160C620 70 1000 40 1400 70V160Z" fill="#4b7289"/></svg>
-    <svg class="houses" width="130" height="69" viewBox="0 0 120 64" aria-hidden="true"><path d="M0 64V22L18 4l18 18v42zM40 64V30l14-14 14 14v34zM72 64V38l10-10 10 10v26z"/></svg>
+    <svg width="1400" height="170" viewBox="0 0 1400 170" preserveAspectRatio="none"><path d="M0 170V120C200 30 480 20 760 170Z" fill="#6dad97"/><path d="M500 170C760 90 1100 70 1400 95V170Z" fill="#4b7289"/></svg>
+    <svg class="houses" width="230" height="122" viewBox="0 0 120 64" aria-hidden="true"><path d="M0 64V22L18 4l18 18v42zM40 64V30l14-14 14 14v34zM72 64V38l10-10 10 10v26z"/></svg>
   </div>
   <p class="copy">© 2026 FINrecht.nl – een initiatief van de NVHP</p>
 </footer>
+<script src="assets/zoekindex.js?v=20261206g"></script>
+<script src="assets/zoeker.js?v=20261206g"></script>
 </body>
 </html>
