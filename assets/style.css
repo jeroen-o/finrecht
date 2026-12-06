@@ -439,3 +439,18 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 @media (max-width:960px){.mc-filter{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:560px){.mc-filter{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media print{.mc-filter{display:none}}
+/* Onze docenten */
+.mc-dk-intro{margin:-6px 0 16px;color:#5a6d7c;font-size:14px}
+.mc-dk{margin:0;display:flex;flex-direction:column;scroll-margin-top:220px}
+.mc-dk:target{box-shadow:0 0 0 3px var(--mint)}
+.mc-dk-kop{display:flex;align-items:center;gap:16px;margin:-22px -20px 14px;padding:16px 20px;background:var(--soft);border-bottom:1px solid var(--line)}
+.mc-dk-kop .mc-foto{width:84px;height:84px;font-size:26px}
+.mc-dk-kop h3{font:700 18px/1.25 var(--body);color:var(--navy);margin:0}
+.mc-dk-rol{margin:3px 0 0!important;font-size:13px;color:#5a6d7c}
+.mc-dk-bio{font-size:14px;margin:0 0 12px}
+.mc-dk-sub{font:700 12px/1 var(--body);text-transform:uppercase;letter-spacing:.04em;color:var(--navy);margin:4px 0 6px!important}
+.mc-dk-lijst{margin:0 0 4px;padding-left:18px;font-size:14px}
+.mc-dk-lijst li{margin:3px 0}
+.mc-dk-lijst a,.mc-dn a{color:var(--navy)}
+.mc-dk .mc-vlg{margin-top:auto!important;padding-top:10px}
+.mc-dk .mc-vlg a{color:var(--navy);font-weight:700}

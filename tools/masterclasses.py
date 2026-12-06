@@ -157,6 +157,10 @@ var q=new URLSearchParams(location.search);sel.forEach(function(s){var v=q.get(s
 </script>'''
 planning = ''.join(rows) if rows else '<p>Er zijn op dit moment geen geplande data bekend. Kijk op het <a href="https://mc.hypothecairplanner.nl/" target="_blank" rel="noopener">opleidingsportaal</a>.</p>'
 
+def dkey(naam):
+    w = [slug(x) for x in naam.split() if len(x) > 2]
+    return w[-1] if w else slug(naam)
+
 # ---- alle masterclasses ----
 kaarten = []
 for c in sorted(cur, key=lambda c: c['titel'].lower()):
@@ -167,10 +171,41 @@ for c in sorted(cur, key=lambda c: c['titel'].lower()):
   <h3 class="mc-kt">{esc(c['titel'])}</h3>
   <p class="mc-punten"><span>{esc(c.get('pe') or '1')} PE-punt NVHP</span><span>SEH {esc(c.get('seh') or 'op aanvraag')}</span><span>{prijs(c.get('prijs'))}</span></p>
   <p class="mc-oms">{esc(kort(c))}</p>
-  <div class="mc-docent">{avatar(naam) if naam else ''}<div><p class="mc-dn">{esc(naam) or 'Docent op aanvraag'}</p><p class="mc-dl">Docent</p></div></div>
+  <div class="mc-docent">{avatar(naam) if naam else ''}<div><p class="mc-dn">{f'<a href="#docent-{dkey(naam)}">{esc(naam)}</a>' if naam else 'Docent op aanvraag'}</p><p class="mc-dl">Docent</p></div></div>
   <p class="mc-vlg">{vlg}</p>
   <p class="mc-act"><a class="btn" href="{esc(c['url'])}" target="_blank" rel="noopener">Meer informatie en inschrijven &rarr;</a></p>
 </article>''')
+
+# ---- onze docenten ----
+DOC = {k: v for k, v in json.load(open('masterclasses/docenten.json', encoding='utf-8')).items() if isinstance(v, dict)}
+groep = {}
+for c in cur:
+    n = docentnaam(c)
+    if not n:
+        continue
+    g = groep.setdefault(dkey(n), {'namen': [], 'cursussen': [], 'tekst': ''})
+    g['namen'].append(n)
+    g['cursussen'].append(c)
+    if not g['tekst']:
+        g['tekst'] = re.split(r'\n\s*\n|\d PE[ -]punt|\d NVHP punt', (c.get('docent') or '').strip())[0].strip()
+dkaarten = []
+for k, g in sorted(groep.items(), key=lambda kv: (DOC.get(kv[0], {}).get('naam') or kv[1]['namen'][0]).split()[-1].lower()):
+    info = DOC.get(k, {})
+    naam = info.get('naam') or min(g['namen'], key=len)
+    bio = info.get('bio') or g['tekst'] or 'Informatie op aanvraag.'
+    mcs = ''.join(f'<li><a href="#{slug(c["titel"])}">{esc(c["titel"])}</a></li>' for c in sorted(g['cursussen'], key=lambda c: c['titel'].lower()))
+    eerst = sorted(s for s in sessies if dkey(docentnaam(s[3])) == k)
+    vlg = f'Eerstvolgende: {eerst[0][0].day} {MAANDEN[eerst[0][0].month - 1]} – {esc(eerst[0][4]["locatie"])}' if eerst else 'Nog geen nieuwe data gepland'
+    filt = f'masterclasses.html?docent={urllib.parse.quote(eerst[0][4]["docent"].replace(" Trainer en Opleider", ""))}#mc-filter' if eerst else ''
+    dkaarten.append(f'''<article class="card mc-dk" id="docent-{k}">
+  <div class="mc-dk-kop">{avatar(naam).replace('width="56" height="56"', 'width="84" height="84"')}<div><h3>{esc(naam)}</h3><p class="mc-dk-rol">{esc(info.get('rol', 'Docent'))}</p></div></div>
+  <p class="mc-dk-bio">{esc(bio)}</p>
+  <p class="mc-dk-sub">Masterclasses ({len(g['cursussen'])})</p><ul class="mc-dk-lijst">{mcs}</ul>
+  <p class="mc-vlg">{vlg}{f' · <a href="{filt}">Bekijk data</a>' if filt else ''}</p>
+</article>''')
+DOCENTEN = f'''<h2 class="sec-title mc-alle" id="docenten">Onze docenten</h2>
+<p class="mc-dk-intro">De masterclasses worden gegeven door ervaren praktijkspecialisten, geselecteerd door de Commissie Masterclasses van de NVHP.</p>
+<div class="mc-grid mc-dk-grid">{''.join(dkaarten)}</div>'''
 
 opg = dt.datetime.fromisoformat(data['opgehaald'].replace('Z', '+00:00')).date()
 body = f'''<h1>Masterclasses</h1>
@@ -180,7 +215,8 @@ body = f'''<h1>Masterclasses</h1>
 {FILTER if rows else ''}{planning}</div>
 {FILTER_JS if rows else ''}
 <h2 class="sec-title mc-alle">Alle masterclasses</h2>
-<div class="mc-grid">{''.join(kaarten)}</div>'''
+<div class="mc-grid">{''.join(kaarten)}</div>
+{DOCENTEN}'''
 
 T = open('disclaimer.html', encoding='utf-8').read()
 HEAD, rest = T.split('<main id="inhoud">', 1)
@@ -201,6 +237,11 @@ for c in cur:
     meta = f"Masterclass · {docentnaam(c) or 'docent op aanvraag'}" + (f" · eerstvolgende {nxt[0][0].day} {MAANDEN[nxt[0][0].month - 1][:3]} {nxt[0][1]}" if nxt else '')
     plaatsen = ' '.join(sorted({r['locatie'] for r in c.get('rijen', [])}))
     idx.append({'t': 'Masterclass ' + c['titel'], 'd': kort(c)[:200] + ' ' + docentnaam(c) + ' ' + plaatsen + ' PE opleiding cursus training', 'u': f"masterclasses.html#{slug(c['titel'])}", 'c': meta, 'p': 'masterclasses'})
+for k, g in groep.items():
+    info = DOC.get(k, {})
+    naam = info.get('naam') or min(g['namen'], key=len)
+    idx.append({'t': 'Docent ' + naam, 'd': (info.get('bio') or g['tekst'])[:200] + ' ' + ' '.join(c['titel'] for c in g['cursussen']) + ' trainer masterclass',
+                'u': f'masterclasses.html#docent-{k}', 'c': 'Docent · ' + info.get('rol', 'Masterclasses'), 'p': 'masterclasses'})
 open('assets/zoekindex.js', 'w', encoding='utf-8').write('window.FR_INDEX=' + json.dumps(idx, ensure_ascii=False, separators=(',', ':')) + ';\n')
 
 # ---- data voor roulerende banner (assets/mc-banner-data.js) ----
