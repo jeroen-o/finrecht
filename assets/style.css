@@ -74,7 +74,7 @@ h1{font:700 32px/1.15 var(--head);text-transform:uppercase;color:var(--navy);mar
   box-shadow:0 1px 3px rgba(0,0,0,.05);padding:22px 20px 20px;margin-bottom:18px}
 .card.gold{border-top-color:var(--gold)}
 .ico{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--navy);margin-bottom:12px}
-.card-t{font:500 18px/1.3 var(--body);color:var(--navy);margin:0 0 4px}
+.card-t{font:700 18px/1.3 var(--body);color:var(--navy);margin:0 0 4px}
 .card-sub{color:var(--muted);font-size:13px;margin:0 0 6px}
 .card-h{font:700 17px/1.3 var(--head);text-transform:uppercase;color:var(--navy);margin:0 0 12px}
 .mini{font:700 14px/1.4 var(--body);color:var(--navy);margin:18px 0 4px}
