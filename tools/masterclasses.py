@@ -189,22 +189,37 @@ for c in cur:
     if not g['tekst']:
         g['tekst'] = re.split(r'\n\s*\n|\d PE[ -]punt|\d NVHP punt', (c.get('docent') or '').strip())[0].strip()
 dkaarten = []
+# docenten uit docenten.json die (nu) alleen een opleiding geven, ook tonen
+for k, v in DOC.items():
+    if k not in groep and (v.get('opleidingen') or v.get('toon')):
+        groep[k] = {'namen': [v.get('naam', k)], 'cursussen': [], 'tekst': ''}
 for k, g in sorted(groep.items(), key=lambda kv: (DOC.get(kv[0], {}).get('naam') or kv[1]['namen'][0]).split()[-1].lower()):
     info = DOC.get(k, {})
     naam = info.get('naam') or min(g['namen'], key=len)
     bio = info.get('bio') or g['tekst'] or 'Informatie op aanvraag.'
-    mcs = ''.join(f'<li><a href="#{slug(c["titel"])}">{esc(c["titel"])}</a></li>' for c in sorted(g['cursussen'], key=lambda c: c['titel'].lower()))
+    blok = ''
+    if g['cursussen']:
+        mcs = ''.join(f'<li><a href="#{slug(c["titel"])}">{esc(c["titel"])}</a></li>' for c in sorted(g['cursussen'], key=lambda c: c['titel'].lower()))
+        blok += f'<p class="mc-dk-sub">Masterclasses ({len(g["cursussen"])})</p><ul class="mc-dk-lijst">{mcs}</ul>'
+    if info.get('opleidingen'):
+        ops = ''.join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}</a></li>' if u else f'<li>{esc(t)}</li>' for t, u in info['opleidingen'])
+        blok += f'<p class="mc-dk-sub">Opleiding</p><ul class="mc-dk-lijst">{ops}</ul>'
     eerst = sorted(s for s in sessies if dkey(docentnaam(s[3])) == k)
-    vlg = f'Eerstvolgende: {eerst[0][0].day} {MAANDEN[eerst[0][0].month - 1]} – {esc(eerst[0][4]["locatie"])}' if eerst else 'Nog geen nieuwe data gepland'
-    filt = f'masterclasses.html?docent={urllib.parse.quote(eerst[0][4]["docent"].replace(" Trainer en Opleider", ""))}#mc-filter' if eerst else ''
+    if eerst:
+        filt = f'masterclasses.html?docent={urllib.parse.quote(eerst[0][4]["docent"].replace(" Trainer en Opleider", ""))}#mc-filter'
+        vlg = f'Eerstvolgende masterclass: {eerst[0][0].day} {MAANDEN[eerst[0][0].month - 1]} – {esc(eerst[0][4]["locatie"])} · <a href="{filt}">Bekijk data</a>'
+    elif g['cursussen']:
+        vlg = 'Nog geen nieuwe masterclassdata gepland'
+    else:
+        vlg = 'Geeft op dit moment geen masterclass'
     dkaarten.append(f'''<article class="card mc-dk" id="docent-{k}">
   <div class="mc-dk-kop">{avatar(naam).replace('width="56" height="56"', 'width="84" height="84"')}<div><h3>{esc(naam)}</h3><p class="mc-dk-rol">{esc(info.get('rol', 'Docent'))}</p></div></div>
   <p class="mc-dk-bio">{esc(bio)}</p>
-  <p class="mc-dk-sub">Masterclasses ({len(g['cursussen'])})</p><ul class="mc-dk-lijst">{mcs}</ul>
-  <p class="mc-vlg">{vlg}{f' · <a href="{filt}">Bekijk data</a>' if filt else ''}</p>
+  {blok}
+  <p class="mc-vlg">{vlg}</p>
 </article>''')
 DOCENTEN = f'''<h2 class="sec-title mc-alle" id="docenten">Onze docenten</h2>
-<p class="mc-dk-intro">De masterclasses worden gegeven door ervaren praktijkspecialisten, geselecteerd door de Commissie Masterclasses van de NVHP.</p>
+<p class="mc-dk-intro">De masterclasses en de opleiding tot Hypothecair Planner worden gegeven door ervaren praktijkspecialisten, geselecteerd door de NVHP.</p>
 <div class="mc-grid mc-dk-grid">{''.join(dkaarten)}</div>'''
 
 opg = dt.datetime.fromisoformat(data['opgehaald'].replace('Z', '+00:00')).date()

@@ -1,13 +1,64 @@
 {
-  "toelichting": "Korte redactionele beschrijving per docent, gesleuteld op achternaam (kleine letters). Gebaseerd op de docentinformatie op mc.hypothecairplanner.nl. Ontbreekt een docent, dan wordt de tekst van het opleidingsportaal gebruikt.",
-  "timmermans": {"naam": "Rob Timmermans", "rol": "Directeur Impact Groep", "bio": "Rob Timmermans is directeur van de Impact Groep, waaronder Impact Financiële Opleidingen, Impact Examens en Impact Kennis vallen. Hij is master in financial planning en heeft ruim 30 jaar praktijkervaring in de financiële branche. Zijn kracht: complexe wet- en regelgeving begrijpelijk en direct toepasbaar maken."},
-  "londema": {"naam": "Monique Londema", "rol": "Trainer en opleider", "bio": "Monique Londema is professional op het gebied van totale financiële planning, met hypothecaire planning als specialisme. Zij verzorgt een breed aanbod aan masterclasses, van betaalbaarheid en NBI/CBI tot beleggen, samenwonen en de positie van de langstlevende."},
-  "gunneman": {"naam": "Reinier Gunneman", "rol": "Financieel adviseur en AI-trainer", "bio": "Reinier Gunneman is al jaren lid van de NVHP en werkzaam in financieel advies, hypothecaire planning en echtscheidingsadvies. Hij heeft honderden adviseurs getraind in het praktisch inzetten van AI in hun dagelijkse werk."},
-  "horsthuis": {"naam": "Jasper Horsthuis", "rol": "Directeur De Scheidingsdeskundige", "bio": "Drs. Jasper Horsthuis MFP RES is directeur van De Scheidingsdeskundige. Hij werkte de afgelopen jaren mee aan diverse NVHP-masterclasses, die door deelnemers hoog worden gewaardeerd."},
-  "kilkens": {"naam": "Jan Kilkens", "rol": "Trainer bij Steyn en Allberg", "bio": "Jan Kilkens is opgegroeid in de financiële dienstverlening en werkt als trainer bij Steyn en Allberg. Hij verzorgt masterclasses over klantaandacht, de Leidraad en AFM-normen, en financiering buiten de gedragscode."},
-  "paalman": {"naam": "Frank Paalman", "rol": "Docent bij Impact", "bio": "Frank Paalman is als docent verbonden aan Impact. Hij verzorgt onder meer de masterclasses over de nieuwe pensioenwet, senioren en overwaarde, en hypotheken en vermogen in box 3."},
-  "pothoven": {"naam": "Eric Pothoven", "rol": "Fiscaal trainer bij Lindenhaeghe", "bio": "Eric Pothoven is ervaren financieel adviseur en geeft en schrijft sinds 2019 de fiscale trainingen bij Lindenhaeghe. Hij is specialist in de eigenwoningregeling en de draagplichtovereenkomst, en adviseert zelf ook nog actief over hypotheken."},
-  "korrel": {"naam": "Jasper Korrel", "rol": "Zakelijk Inkomen", "bio": "Jasper Korrel werkt bij Zakelijk Inkomen en is gespecialiseerd in de inkomensbepaling van zelfstandige ondernemers voor de hypotheekaanvraag."},
-  "glebbeek": {"naam": "Martine Glebbeek", "rol": "RegisterExecuteur bij De Erfenisdeskundige", "bio": "Martine Glebbeek is RegisterExecuteur bij De Erfenisdeskundige. Zij helpt klanten bij het voorbereiden van hun nalatenschap (estate planning) en bij het afwikkelen van nalatenschappen."},
-  "houdt": {"naam": "Harry van Houdt", "rol": "Eigenaar Nederlandse Planners Associatie", "bio": "Harry van Houdt is eigenaar van de Nederlandse Planners Associatie en professional in totale financiële planning. Hij is gespecialiseerd in echtscheidingen, complexe pensioenvraagstukken, estate planning en vermogensplanning."}
+  "toelichting": "Korte redactionele beschrijving per docent, gesleuteld op achternaam (kleine letters). Gebaseerd op de docentinformatie op mc.hypothecairplanner.nl. Ontbreekt een docent, dan wordt de tekst van het opleidingsportaal gebruikt. Docenten die (nu) alleen de opleiding geven: voeg 'opleidingen': [[titel, url]] toe; ze verschijnen dan ook bij Onze docenten.",
+  "timmermans": {
+    "naam": "Rob Timmermans",
+    "rol": "Directeur Impact Groep",
+    "bio": "Rob Timmermans is directeur van de Impact Groep, waaronder Impact Financiële Opleidingen, Impact Examens en Impact Kennis vallen. Hij is master in financial planning en heeft ruim 30 jaar praktijkervaring in de financiële branche. Zijn kracht: complexe wet- en regelgeving begrijpelijk en direct toepasbaar maken."
+  },
+  "londema": {
+    "naam": "Monique Londema",
+    "rol": "Trainer en opleider",
+    "bio": "Monique Londema is professional op het gebied van totale financiële planning, met hypothecaire planning als specialisme. Zij verzorgt een breed aanbod aan masterclasses, van betaalbaarheid en NBI/CBI tot beleggen, samenwonen en de positie van de langstlevende."
+  },
+  "gunneman": {
+    "naam": "Reinier Gunneman",
+    "rol": "Financieel adviseur en AI-trainer",
+    "bio": "Reinier Gunneman is al jaren lid van de NVHP en werkzaam in financieel advies, hypothecaire planning en echtscheidingsadvies. Hij heeft honderden adviseurs getraind in het praktisch inzetten van AI in hun dagelijkse werk."
+  },
+  "horsthuis": {
+    "naam": "Jasper Horsthuis",
+    "rol": "Directeur De Scheidingsdeskundige",
+    "bio": "Drs. Jasper Horsthuis MFP RES is directeur van De Scheidingsdeskundige. Hij werkte de afgelopen jaren mee aan diverse NVHP-masterclasses, die door deelnemers hoog worden gewaardeerd."
+  },
+  "kilkens": {
+    "naam": "Jan Kilkens",
+    "rol": "Trainer bij Steyn en Allberg",
+    "bio": "Jan Kilkens is opgegroeid in de financiële dienstverlening en werkt als trainer bij Steyn en Allberg. Hij verzorgt masterclasses over klantaandacht, de Leidraad en AFM-normen, en financiering buiten de gedragscode."
+  },
+  "paalman": {
+    "naam": "Frank Paalman",
+    "rol": "Docent bij Impact",
+    "bio": "Frank Paalman is als docent verbonden aan Impact. Hij verzorgt onder meer de masterclasses over de nieuwe pensioenwet, senioren en overwaarde, en hypotheken en vermogen in box 3."
+  },
+  "pothoven": {
+    "naam": "Eric Pothoven",
+    "rol": "Fiscaal trainer bij Lindenhaeghe",
+    "bio": "Eric Pothoven is ervaren financieel adviseur en geeft en schrijft sinds 2019 de fiscale trainingen bij Lindenhaeghe. Hij is specialist in de eigenwoningregeling en de draagplichtovereenkomst, en adviseert zelf ook nog actief over hypotheken."
+  },
+  "korrel": {
+    "naam": "Jasper Korrel",
+    "rol": "Zakelijk Inkomen",
+    "bio": "Jasper Korrel werkt bij Zakelijk Inkomen en is gespecialiseerd in de inkomensbepaling van zelfstandige ondernemers voor de hypotheekaanvraag."
+  },
+  "glebbeek": {
+    "naam": "Martine Glebbeek",
+    "rol": "RegisterExecuteur bij De Erfenisdeskundige",
+    "bio": "Martine Glebbeek is RegisterExecuteur bij De Erfenisdeskundige. Zij helpt klanten bij het voorbereiden van hun nalatenschap (estate planning) en bij het afwikkelen van nalatenschappen."
+  },
+  "houdt": {
+    "naam": "Harry van Houdt",
+    "rol": "Eigenaar Nederlandse Planners Associatie",
+    "bio": "Harry van Houdt is eigenaar van de Nederlandse Planners Associatie en professional in totale financiële planning. Hij is gespecialiseerd in echtscheidingen, complexe pensioenvraagstukken, estate planning en vermogensplanning."
+  },
+  "kuiper": {
+    "naam": "René Kuiper",
+    "rol": "Docent opleiding Hypothecair Planner",
+    "bio": "René Kuiper is docent bij de opleiding tot Hypothecair Planner. Hij geeft op dit moment geen NVHP-masterclass.",
+    "opleidingen": [
+      [
+        "Leergang Hypothecair Planner",
+        ""
+      ]
+    ]
+  }
 }
