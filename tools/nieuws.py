@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """FINrecht.nl – NVHP Nieuws generator.
 
-Redactienorm: per week (publicatiedatum) minimaal 4 en maximaal 8 berichten;
+Redactienorm: per week (publicatiedatum) minimaal 4 en maximaal 10 berichten;
 het script meldt afwijkingen.
 
 Bouwt uit nieuws/artikelen.json:
@@ -167,7 +167,7 @@ for (j, w), lijst in sorted(weken.items(), reverse=True):
     blokken.append(f'<section class="nw-week" id="{wid}" aria-labelledby="{wid}-t"><h2 class="sec-title" id="{wid}-t">Week {w} <span class="nw-wk-dat">{weekbereik(j, w)} · {n} {"bericht" if n == 1 else "berichten"}</span></h2><div class="nw-grid">{items}</div></section>')
     weeknav.append(f'<a href="#{wid}">Week {w}<span> ({n})</span></a>')
 # ---- norm: 4 t/m 8 berichten per week (lopende week alleen max. 8) ----
-MIN_WEEK, MAX_WEEK = 4, 8
+MIN_WEEK, MAX_WEEK = 4, 10
 huidige = dt.date.today().isocalendar()[:2]
 if weken:
     eerste = dt.date.fromisocalendar(*min(weken), 1)
