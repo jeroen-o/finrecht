@@ -113,7 +113,8 @@ STAPPEN = [
      'Meer informatie: ' + a('theorie', 'theorie-examen') + ' en ' + a('praktijk', 'praktijkexamen') + '.'),
     ('Schrijf je in bij de NVHP', 'Met het Diploma Leergang Hypothecair Planner schrijf je je in in het register en voer je de beschermde titel Erkend Hypothecair Planner. '
      'Contributie 2026: € 352 per jaar. ' + a('lid', 'Lid worden van de NVHP') + '.'),
-    ('Blijf bij', 'Als Erkend Hypothecair Planner volg je jaarlijks verplicht opleidingen en trainingen, bijvoorbeeld de <a href="masterclasses.html">NVHP Masterclasses</a>.'),
+    ('Blijf bij', 'Als Erkend Hypothecair Planner volg je jaarlijks verplicht opleidingen en trainingen, bijvoorbeeld de <a href="masterclasses.html">NVHP Masterclasses</a>. '
+     '<strong>Geen Hypothecair Planner of geen NVHP-lid? Ook dan ben je welkom:</strong> iedere hypotheek- of financieel professional kan zich inschrijven.'),
 ]
 
 ONDERWERPEN = [
