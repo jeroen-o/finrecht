@@ -76,7 +76,13 @@
   "houdt": {
     "naam": "Harry van Houdt",
     "rol": "Eigenaar Nederlandse Planners Associatie",
-    "bio": "Harry van Houdt is eigenaar van de Nederlandse Planners Associatie en professional in totale financiële planning. Hij is gespecialiseerd in echtscheidingen, complexe pensioenvraagstukken, estate planning en vermogensplanning."
+    "bio": "Harry van Houdt is eigenaar van de Nederlandse Planners Associatie en professional in totale financiële planning. Hij is gespecialiseerd in echtscheidingen, complexe pensioenvraagstukken, estate planning en vermogensplanning.",
+    "links": [
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/harry-van-houdt-mfp-cfp%C2%AE-rlp%C2%AE-2806751/"
+      ]
+    ]
   },
   "kuiper": {
     "naam": "René Kuiper",
