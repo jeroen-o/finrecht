@@ -3,7 +3,13 @@
   "timmermans": {
     "naam": "Rob Timmermans",
     "rol": "Directeur Impact Groep",
-    "bio": "Rob Timmermans is directeur van de Impact Groep, waaronder Impact Financiële Opleidingen, Impact Examens en Impact Kennis vallen. Hij is master in financial planning en heeft ruim 30 jaar praktijkervaring in de financiële branche. Zijn kracht: complexe wet- en regelgeving begrijpelijk en direct toepasbaar maken."
+    "bio": "Rob Timmermans is directeur van de Impact Groep, waaronder Impact Financiële Opleidingen, Impact Examens en Impact Kennis vallen. Hij is master in financial planning en heeft ruim 30 jaar praktijkervaring in de financiële branche. Zijn kracht: complexe wet- en regelgeving begrijpelijk en direct toepasbaar maken.",
+    "links": [
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/rob-timmermans-mfp-b02a0121/"
+      ]
+    ]
   },
   "londema": {
     "naam": "Monique Londema",
