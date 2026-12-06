@@ -101,7 +101,7 @@ FAQ = [
      'Ja. De lesdagen zijn verspreid over enkele maanden, zodat je de leergang naast je werk als adviseur kunt volgen. Reken wel op een flinke studielast tussen de lesdagen door.'),
     ('Hoe houd ik mijn kennis als Hypothecair Planner actueel?',
      'Erkend Hypothecair Planners volgen jaarlijks verplicht opleidingen en trainingen. De NVHP organiseert daarvoor masterclasses over actuele thema\'s; die zijn ook open voor '
-     'adviseurs die (nog) geen Hypothecair Planner zijn.'),
+     'hypotheek- en financieel professionals die (nog) geen Hypothecair Planner zijn.'),
 ]
 
 STAPPEN = [

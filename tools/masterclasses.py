@@ -233,8 +233,8 @@ DOCENTEN = f'''<h2 class="sec-title mc-alle" id="docenten">Onze docenten</h2>
 WAAROM = """<section class="mc-waarom" aria-labelledby="mc-waarom-t">
 <h2 class="sec-title" id="mc-waarom-t">Waarom deelnemen aan een masterclass?</h2>
 <div class="mc-grid mc-w-grid">
-<div class="card mc-w"><h3 class="mc-w-t">Ook voor adviseurs die (nog) geen Hypothecair Planner zijn</h3>
-<p>De masterclasses staan open voor iedere hypotheek- en financieel adviseur, ook als je geen Erkend Hypothecair Planner of NVHP-lid bent. Je schrijft je in via het <a href="https://mc.hypothecairplanner.nl/" target="_blank" rel="noopener">NVHP-opleidingsportaal</a> door je gegevens in te vullen. NVHP-leden loggen in en schrijven zich direct in.</p>
+<div class="card mc-w"><h3 class="mc-w-t">Ook voor professionals die (nog) geen Hypothecair Planner zijn</h3>
+<p>De masterclasses staan open voor iedere hypotheek- en financieel professional, ook als je geen Erkend Hypothecair Planner of NVHP-lid bent. Je schrijft je in via het <a href="https://mc.hypothecairplanner.nl/" target="_blank" rel="noopener">NVHP-opleidingsportaal</a> door je gegevens in te vullen. NVHP-leden loggen in en schrijven zich direct in.</p>
 <p>Een masterclass is ook een goede kennismaking met hypothecaire planning en met de opleiding tot Erkend Hypothecair Planner. Zie ook de <a href="syllabus.html">syllabus van de leergang</a>.</p>
 <p><a class="btn-n" href="https://mc.hypothecairplanner.nl/" target="_blank" rel="noopener">Naar het opleidingsportaal</a></p></div>
 <div class="card mc-w"><h3 class="mc-w-t">Wat levert het je op?</h3><ul class="mc-w-l">
@@ -249,7 +249,7 @@ WAAROM = """<section class="mc-waarom" aria-labelledby="mc-waarom-t">
 
 opg = dt.datetime.fromisoformat(data['opgehaald'].replace('Z', '+00:00')).date()
 body = f'''<h1>Masterclasses</h1>
-<div class="intro-box"><p class="kicker">Permanente educatie</p><p>De masterclasses van de NVHP houden de kennis en vaardigheden van de Erkend Hypothecair Planner op peil. Om de titel in 2027 te mogen blijven voeren, volg je in 2026 minimaal drie verschillende masterclasses.</p><p><strong>Geen Hypothecair Planner of geen NVHP-lid? Ook dan ben je welkom:</strong> iedere hypotheek- of financieel adviseur kan zich inschrijven.</p><p class="meta">Bijgewerkt: {opg.day} {MAANDEN[opg.month - 1]} {opg.year} · {len(sessies)} geplande data · {len(cur)} masterclasses</p></div>
+<div class="intro-box"><p class="kicker">Permanente educatie</p><p>De masterclasses van de NVHP houden de kennis en vaardigheden van de Erkend Hypothecair Planner op peil. Om de titel in 2027 te mogen blijven voeren, volg je in 2026 minimaal drie verschillende masterclasses.</p><p><strong>Geen Hypothecair Planner of geen NVHP-lid? Ook dan ben je welkom:</strong> iedere hypotheek- of financieel professional kan zich inschrijven.</p><p class="meta">Bijgewerkt: {opg.day} {MAANDEN[opg.month - 1]} {opg.year} · {len(sessies)} geplande data · {len(cur)} masterclasses</p></div>
 <div class="status-bar" role="note"><p><strong>Let op:</strong> beschikbaarheid en data wijzigen dagelijks. Inschrijven gaat altijd via het <a href="https://mc.hypothecairplanner.nl/" target="_blank" rel="noopener">NVHP-opleidingsportaal</a>; NVHP-leden kunnen daar inloggen; wie geen lid is, schrijft zich in door zijn of haar gegevens in te vullen.</p></div>
 <div class="card"><span class="ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></span><h2 class="card-t">Aankomende masterclasses</h2>
 {FILTER if rows else ''}{planning}</div>
