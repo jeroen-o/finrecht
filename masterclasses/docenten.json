@@ -62,7 +62,13 @@
   "paalman": {
     "naam": "Frank Paalman",
     "rol": "Docent bij Impact",
-    "bio": "Frank Paalman is als docent verbonden aan Impact. Hij verzorgt onder meer de masterclasses over de nieuwe pensioenwet, senioren en overwaarde, en hypotheken en vermogen in box 3."
+    "bio": "Frank Paalman is als docent verbonden aan Impact. Hij verzorgt onder meer de masterclasses over de nieuwe pensioenwet, senioren en overwaarde, en hypotheken en vermogen in box 3.",
+    "links": [
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/frank-paalman-b08ab8/"
+      ]
+    ]
   },
   "pothoven": {
     "naam": "Eric Pothoven",
