@@ -1,0 +1,144 @@
+#!/usr/bin/env python3
+"""FINrecht.nl – NVHP Nieuws generator.
+
+Bouwt uit nieuws/artikelen.json:
+  - nvhp-nieuws.html            (overzicht, per week gegroepeerd, nieuwste eerst)
+  - nieuws-<slug>.html           (één pagina per artikel)
+  - nieuws-items in assets/zoekindex.js (zoekbalk)
+
+Header (met zoekbalk), menu en footer worden overgenomen uit disclaimer.html,
+zodat alle pagina's dezelfde opmaak houden. Geen build-stap of externe diensten.
+
+Gebruik:  python3 tools/nieuws.py
+"""
+import datetime as dt
+import html
+import json
+import os
+import re
+
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(R)
+
+MAANDEN = ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus',
+           'september', 'oktober', 'november', 'december']
+SITE = 'https://finrecht.nl/'
+
+
+def datum_nl(d):
+    d = dt.date.fromisoformat(d)
+    return f'{d.day} {MAANDEN[d.month - 1]} {d.year}'
+
+
+def esc(s):
+    return html.escape(s, quote=True)
+
+
+def kaal(s):
+    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s))).strip()
+
+
+# ---- sjabloon uit bestaande pagina ----
+T = open('disclaimer.html', encoding='utf-8').read()
+HEAD, rest = T.split('<main id="inhoud">', 1)
+FOOT = rest[rest.index('\n<section class="band">'):]
+
+
+def zet_head(titel, omschrijving, canonical):
+    h = re.sub(r'<title>.*?</title>', f'<title>{esc(titel)}</title>', HEAD, flags=re.S)
+    h = re.sub(r'<meta name="description" content="[^"]*">',
+               f'<meta name="description" content="{esc(omschrijving)}">', h)
+    h = re.sub(r'\s*<link rel="canonical"[^>]*>', '', h)
+    h = h.replace('</head>', f'<link rel="canonical" href="{SITE}{canonical}">\n</head>', 1)
+    # menu: NVHP Nieuws actief
+    h = h.replace(' class="active" aria-current="page"', '')
+    h = h.replace('<a href="nvhp-nieuws.html">', '<a href="nvhp-nieuws.html" class="active" aria-current="page">')
+    return h
+
+
+def pagina(titel, omschrijving, fn, body):
+    p = zet_head(titel, omschrijving, fn) + '<main id="inhoud">\n<section class="band top"><div class="wrap">\n' + \
+        body + '\n</div></section>' + FOOT
+    open(fn, 'w', encoding='utf-8').write(p)
+
+
+ICO_NIEUWS = '<span class="ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14H6a2 2 0 01-2-2z"/><path d="M17 8h3v9a2 2 0 01-2 2"/><path d="M7 9h7M7 12h7M7 15h4"/></svg></span>'
+ICO_CHECK = '<span class="ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>'
+ICO_LINK = '<span class="ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1"/><path d="M14 10a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1"/></svg></span>'
+
+VERANTWOORDING = ('<p class="nw-verantw">Dit bericht is een redactionele samenvatting, samengesteld met behulp van AI op basis van de '
+                  'genoemde openbare bronnen. Het is geen advies. Controleer altijd de oorspronkelijke bron en de actuele wet- en regelgeving. '
+                  'Zie ook de <a href="disclaimer.html">disclaimer</a>.</p>')
+
+data = json.load(open('nieuws/artikelen.json', encoding='utf-8'))
+arts = sorted(data['artikelen'], key=lambda a: (a['datum'], a.get('volgorde', 0)), reverse=True)
+
+# ---- artikelpagina's ----
+for a in arts:
+    fn = f"nieuws-{a['slug']}.html"
+    bronnen = ''.join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(l)}</a></li>' for l, u in a['bronnen'])
+    advies = ''.join(f'<li>{x}</li>' for x in a.get('adviseur', []))
+    comp = f'<div class="status-bar" role="note"><p><strong>Compliance:</strong> {a["compliance"]}</p></div>' if a.get('compliance') else ''
+    gerel = [b for b in arts if b is not a and b['categorie'] == a['categorie']][:3] or \
+            [b for b in arts if b is not a][:3]
+    gerel_html = ''.join(f'<li><a href="nieuws-{b["slug"]}.html">{esc(b["titel"])}</a></li>' for b in gerel)
+    body = f'''<p class="nw-terug"><a href="nvhp-nieuws.html">&larr; Alle NVHP Nieuws</a></p>
+<h1>{esc(a['titel'])}</h1>
+<div class="intro-box"><p class="kicker">{esc(a['categorie'])}</p><p>{a['lead']}</p><p class="meta">{datum_nl(a['datum'])} · Bron: {esc(a['bronnaam'])}</p></div>
+{comp}
+<div class="card prose nw-body">{ICO_NIEUWS}{''.join(f'<p>{p}</p>' if not p.startswith('<') else p for p in a['tekst'])}</div>
+{f'<div class="card nw-adv">{ICO_CHECK}<h2 class="card-t">Wat betekent dit voor de adviseur?</h2><ul>{advies}</ul></div>' if advies else ''}
+<div class="card">{ICO_LINK}<h2 class="card-t">Bronnen</h2><ul class="bron-lijst">{bronnen}</ul>{VERANTWOORDING}</div>
+<div class="card"><h2 class="card-t">Meer NVHP Nieuws</h2><ul class="bron-lijst">{gerel_html}</ul></div>'''
+    pagina(f"{a['titel']} - NVHP Nieuws - FINrecht.nl", kaal(a['lead'])[:300], fn, body)
+
+# ---- overzicht ----
+weken = {}
+for a in arts:
+    j, w, _ = dt.date.fromisoformat(a['editie']).isocalendar()
+    weken.setdefault((j, w, a['editie']), []).append(a)
+blokken = []
+for (j, w, ed), lijst in sorted(weken.items(), reverse=True):
+    items = ''.join(f'''<article class="nw-item">
+  <p class="nw-cat"><span>{esc(a['categorie'])}</span> · {datum_nl(a['datum'])}</p>
+  <h3><a href="nieuws-{a['slug']}.html">{esc(a['titel'])}</a></h3>
+  <p>{a['lead']}</p>
+  <p class="nw-bron">Bron: {esc(a['bronnaam'])}</p>
+</article>''' for a in lijst)
+    blokken.append(f'<section class="nw-week"><h2 class="sec-title">Week {w} – {j}</h2><div class="nw-grid">{items}</div></section>')
+cats = sorted({a['categorie'] for a in arts})
+filt = '<div class="nw-filter" role="group" aria-label="Filter op onderwerp"><button type="button" class="on" data-cat="">Alles</button>' + \
+       ''.join(f'<button type="button" data-cat="{esc(c)}">{esc(c)}</button>' for c in cats) + '</div>'
+script = '''<script>
+(function(){var b=document.querySelectorAll('.nw-filter button');b.forEach(function(k){k.addEventListener('click',function(){
+var c=k.getAttribute('data-cat');b.forEach(function(x){x.classList.toggle('on',x===k)});
+document.querySelectorAll('.nw-item').forEach(function(i){i.hidden=c&&i.querySelector('.nw-cat span').textContent!==c});
+document.querySelectorAll('.nw-week').forEach(function(s){s.hidden=!s.querySelector('.nw-item:not([hidden])')});});});})();
+</script>'''
+body = f'''<h1>NVHP Nieuws</h1>
+<div class="intro-box"><p class="kicker">NVHP Nieuws</p><p>Elke week de belangrijkste ontwikkelingen voor de Hypothecair Planner: standpunten en persberichten van de NVHP, nieuws uit de branche, fiscale standpunten van de Kennisgroepen van de Belastingdienst en praktijktips.</p><p class="meta">Laatste editie: {datum_nl(max(a['editie'] for a in arts))}</p></div>
+{filt}
+{''.join(blokken)}
+{VERANTWOORDING}
+{script}'''
+pagina('NVHP Nieuws - FINrecht.nl',
+       'Wekelijks actueel nieuws voor de Hypothecair Planner: NVHP-standpunten, branchenieuws, Kennisgroepen Belastingdienst en praktijktips.',
+       'nvhp-nieuws.html', body)
+
+# ---- zoekindex bijwerken ----
+zi = open('assets/zoekindex.js', encoding='utf-8').read()
+idx = json.loads(zi[zi.index('['):zi.rindex(']') + 1])
+idx = [r for r in idx if not r.get('p', '').startswith('nieuws')]
+idx.append({'t': 'NVHP Nieuws', 'd': 'Wekelijks nieuws voor de Hypothecair Planner', 'u': 'nvhp-nieuws.html', 'c': 'NVHP Nieuws', 'p': 'nieuws'})
+for a in arts:
+    idx.append({'t': a['titel'], 'd': kaal(a['lead']) + ' ' + a['categorie'], 'u': f"nieuws-{a['slug']}.html",
+                'c': 'NVHP Nieuws · ' + datum_nl(a['datum']), 'p': 'nieuws'})
+open('assets/zoekindex.js', 'w', encoding='utf-8').write(
+    'window.FR_INDEX=' + json.dumps(idx, ensure_ascii=False, separators=(',', ':')) + ';\n')
+
+# ---- verweesde artikelpagina's opruimen ----
+geldig = {f"nieuws-{a['slug']}.html" for a in arts}
+for f in os.listdir('.'):
+    if f.startswith('nieuws-') and f.endswith('.html') and f not in geldig:
+        os.remove(f)
+print(f'{len(arts)} artikelen, {len(weken)} week/weken, zoekindex {len(idx)}')

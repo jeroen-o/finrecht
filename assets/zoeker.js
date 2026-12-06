@@ -5,7 +5,6 @@
   var form = document.getElementById('zoeker');
   var input = document.getElementById('zoeker-q');
   var box = document.getElementById('zoeker-res');
-  var head = document.querySelector('.site-head');
   if (!input) return;
 
   var norm = function (s) {
@@ -100,12 +99,4 @@
   var q0 = new URLSearchParams(location.search).get('q');
   if (q0) { input.value = q0; toon(); input.focus(); }
 
-  // Sticky header compacter bij scrollen
-  if (head) {
-    var tik = false;
-    window.addEventListener('scroll', function () {
-      if (tik) return; tik = true;
-      requestAnimationFrame(function () { head.classList.toggle('klein', window.scrollY > 60); tik = false; });
-    }, { passive: true });
-  }
 })();

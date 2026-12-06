@@ -1,0 +1,255 @@
+{
+  "toelichting": "Bron voor NVHP Nieuws. Elke week 10 nieuwe artikelen toevoegen met dezelfde 'editie'-datum (maandag van die week). Daarna: python3 tools/nieuws.py",
+  "artikelen": [
+    {
+      "slug": "2026-12-07-provisieverbod-uitbestedingsvergoeding-nazorg",
+      "editie": "2026-12-07", "volgorde": 10,
+      "datum": "2026-11-30",
+      "categorie": "NVHP-standpunt",
+      "titel": "NVHP wil ruimte voor transparante vergoeding van nazorg door adviseurs",
+      "lead": "De NVHP vraagt de AFM om een gerichtere uitleg van het provisieverbod, zodat geldverstrekkers adviseurs transparant kunnen vergoeden voor onderhoud en nazorg. 89% van de geraadpleegde leden steunt dat.",
+      "bronnaam": "InFinance en VVP, 30 november 2026",
+      "tekst": [
+        "Het provisieverbod is ingevoerd om verkeerde prikkels bij de verkoop van onder meer hypotheken weg te nemen. Volgens NVHP-voorzitter Mark de Bruijn is daarbij nauwelijks nagedacht over de fase ná het passeren van de hypotheek. Juist die fase is inmiddels cruciaal geworden.",
+        "De Bruijn verwacht dat het belang van onderhoud en nazorg verder toeneemt door de uitwerking van de Wet toekomst pensioenen (Wtp) en de kaders vanuit het ECB-toezicht op banken. Hij vindt het niet uit te leggen dat aanbieders voor proactief klantcontact wel callcenters mogen inzetten, maar onder de huidige uitleg geen gekwalificeerde adviseurs onder toezicht via uitbesteding mogen betalen.",
+        "De NVHP brengt dit standpunt ook bij de AFM in. Het pleidooi is onderdeel van een ledenraadpleging over vier actuele thema’s; 89% van de deelnemende leden is voor een transparante uitbestedingsvergoeding voor onderhoud en nazorg."
+      ],
+      "adviseur": [
+        "Het provisieverbod geldt onverkort: er is (nog) géén ruimte om vergoedingen van geldverstrekkers voor nazorg aan te nemen.",
+        "Leg nu al vast welke nazorg je levert en hoe die wordt beloond (abonnement, uurtarief of vaste fee) in de Overeenkomst tot Dienstverlening.",
+        "Houd de reactie van de AFM in de gaten; een andere uitleg vraagt vrijwel zeker aanpassing van dienstverleningsdocument en beloningsbeleid."
+      ],
+      "compliance": "Dit is een pleidooi van de NVHP, geen gewijzigde regel. Wie vooruitloopt op een andere uitleg van het provisieverbod loopt een direct toezichtsrisico (art. 86c Wft e.v.).",
+      "bronnen": [
+        ["InFinance – NVHP pleit voor uitbestedingsvergoeding voor nazorg", "https://infinance.nl/artikel/nvhp-pleit-voor-uitbestedingsvergoeding-voor-nazorg/"],
+        ["VVP – Provisieverbod herzien", "https://vvponline.nl/nieuws/provisieverbod-herzien/"],
+        ["NVHP in de pers", "https://www.hypothecairplanner.nl/adviseur/publicaties/brochures/nvhp-de-pers"]
+      ]
+    },
+    {
+      "slug": "2026-12-07-ledenraadpleging-fundering-belastinggegevens-alternatieve-aanbieders",
+      "editie": "2026-12-07", "volgorde": 9,
+      "datum": "2026-11-30",
+      "categorie": "NVHP-standpunt",
+      "titel": "Ledenraadpleging: 93% wil informatieplicht over fundering al bij oriëntatie",
+      "lead": "Uit de NVHP-ledenraadpleging blijkt brede steun voor een verplichte funderingsinformatie voor kopers en voor toezicht op alternatieve aanbieders. Over toegang van geldverstrekkers tot belastinggegevens zijn de leden verdeeld.",
+      "bronnaam": "InFinance, 30 november 2026",
+      "tekst": [
+        "<h3>Fundering: informatie vóór de koop</h3>",
+        "93% van de leden vindt dat kopers al in de oriëntatiefase verplicht informatie moeten krijgen over de fundering, vergelijkbaar met het energielabel. 6% is neutraal, 1% tegen. Volgens de NVHP kunnen onverwachte herstelkosten oplopen tot boven € 100.000, waardoor vooral recente kopers het risico lopen dat hun hypotheekschuld boven de woningwaarde uitkomt.",
+        "<h3>Belastinggegevens: verdeeld</h3>",
+        "Rechtstreekse toegang van geldverstrekkers tot belastinggegevens van aanvragers zou hypotheekfraude moeten tegengaan. 38% van de leden is voor, 31% neutraal en 32% tegen. Als compromis wordt toegang alleen bij een vermoeden van fraude genoemd.",
+        "<h3>Alternatieve aanbieders onder toezicht</h3>",
+        "68% wil dat alternatieve financiers onder toezicht komen (23% neutraal, 10% tegen). Beperkingen op aflossingsvrij lenen en strengere normen rond pensionering drijven consumenten naar andere oplossingen. De NVHP ziet daar solide partijen, maar ook constructies die vragen oproepen, en vreest reputatieschade voor de gereguleerde sector."
+      ],
+      "adviseur": [
+        "Bespreek funderingsrisico standaard vóór het bod; wacht niet op het taxatierapport.",
+        "Wees bij klanten die uitwijken naar niet-gereguleerde financiers expliciet over het ontbreken van Wft-bescherming en leg dat vast.",
+        "Volg de discussie over databronnen: toegang tot belastinggegevens kan het aanvraag- en verificatieproces ingrijpend veranderen."
+      ],
+      "bronnen": [
+        ["InFinance – NVHP pleit voor uitbestedingsvergoeding voor nazorg (incl. uitkomsten ledenraadpleging)", "https://infinance.nl/artikel/nvhp-pleit-voor-uitbestedingsvergoeding-voor-nazorg/"]
+      ]
+    },
+    {
+      "slug": "2026-12-07-vaknotitie-van-transactie-naar-klantbegeleiding",
+      "editie": "2026-12-07", "volgorde": 8,
+      "datum": "2026-10-27",
+      "categorie": "Branche",
+      "titel": "Vaknotitie NVHP: hypotheekadvies verschuift van transactie naar klantbegeleiding",
+      "lead": "In de vaknotitie ‘Fundamentele veranderingen bij hypotheken’ verwacht de NVHP strengere kredietvoorwaarden en meer monitoring tijdens de looptijd, mede door het prudentiële ECB-toezicht. Dat raakt adviesproces, bedrijfsvoering en beloning.",
+      "bronnaam": "NVHP-vaknotitie en InFinance, 27 oktober 2026",
+      "tekst": [
+        "De NVHP verwacht dat geldverstrekkers tijdens de looptijd veel meer letten op inkomensontwikkeling, pensioenopbouw, woningwaarde en onderhoud. Als mogelijke aanscherpingen noemt de vereniging lagere maximale aflossingsvrije percentages, een maximale leeftijd waarop de lening moet zijn afgelost en financiering onder 100% van de woningwaarde.",
+        "Belangrijk: het gaat om verwachtingen en mogelijke uitwerkingen, niet om maatregelen die al zijn ingevoerd. Banken zullen de toezichtsnormen bovendien verschillend invullen, waardoor de verschillen in acceptatiebeleid groter worden. Bestaande klanten merken dat vooral bij een wijziging van hun hypotheek, bijvoorbeeld na een relatiebreuk.",
+        "Tijdens de NVHP-hackathon van 19 oktober over hypotheken en pensioen werd geconcludeerd dat veel kantoren hun bedrijfsvoering nog niet hebben ingericht op intensieve begeleiding gedurende de looptijd. De NVHP voorziet spanning tussen geldverstrekkers die die begeleiding zelf willen doen en adviseurs die de regie willen houden. De vereniging gaat in overleg met geldverstrekkers en richt een klankbordgroep in."
+      ],
+      "adviseur": [
+        "Breng in kaart welke klanten een aflossingsvrij deel hebben dat rond of na de AOW-leeftijd doorloopt.",
+        "Richt een vast nazorgproces in (periodieke check op inkomen, pensioen, woningwaarde en onderhoud) en leg de afspraken vast.",
+        "Houd rekening met grotere verschillen tussen geldverstrekkers bij oversluiten, verhogen of ontslag hoofdelijke aansprakelijkheid."
+      ],
+      "compliance": "De genoemde aanscherpingen zijn verwachtingen van de NVHP. Presenteer ze niet als vaststaand beleid aan klanten.",
+      "bronnen": [
+        ["NVHP – Vaknotitie Fundamentele veranderingen bij hypotheken (leden)", "https://www.hypothecairplanner.nl/system/files/2026-10/261023NVHPFundamenteleveranderingenHypotheek.pdf"],
+        ["InFinance – NVHP: verschuiving van hypotheektransactie naar klantbegeleiding", "https://infinance.nl/artikel/nvhp-verschuiving-van-hypotheektransactie-naar-klantbegeleiding/"],
+        ["NVHP – Nieuws voor de branche", "https://www.hypothecairplanner.nl/adviseur/publicaties/nieuws-branche"]
+      ]
+    },
+    {
+      "slug": "2026-12-07-renteherziening-lage-rente-2019-2021",
+      "editie": "2026-12-07", "volgorde": 7,
+      "datum": "2026-10-27",
+      "categorie": "Praktijk",
+      "titel": "Renteherziening: klanten met 10 jaar rentevast tegen 2% of minder tijdig benaderen",
+      "lead": "Klanten die tussen 2019 en 2021 een rentevaste periode van tien jaar afsloten tegen 2% of lager, krijgen bij renteherziening te maken met aanzienlijk hogere lasten. Volgens de NVHP spelen banken en adviseurs daar nog niet op grote schaal proactief op in.",
+      "bronnaam": "NVHP-vaknotitie via InFinance, 27 oktober 2026",
+      "tekst": [
+        "De rentevaste perioden die in de jaren van historisch lage rente zijn afgesloten, lopen vanaf 2029 af. Voor deze groep kan de maandlast bij renteherziening fors stijgen. De NVHP wijst erop dat een proactieve aanpak nu nog grotendeels ontbreekt.",
+        "Wie tijdig begint, heeft meer opties: extra aflossen binnen de boetevrije ruimte, rentemiddeling of vervroegd verlengen, een andere verdeling van leningdelen, of een herziening van de financiële planning rond pensioen en inkomen.",
+        "De NVHP geeft de gevolgen voor onderhoud en nazorg prioriteit binnen haar commissies."
+      ],
+      "adviseur": [
+        "Filter je klantenbestand op rentevaste perioden die tussen 2029 en 2031 aflopen en een rente van 2% of lager.",
+        "Bereken de maandlast bij de huidige rente en bespreek die ruim van tevoren; let op de boetevrije aflossingsruimte per jaar.",
+        "Bij rentemiddeling: vergelijk de opslag met de verwachte besparing en leg de afweging vast."
+      ],
+      "compliance": "Een rentescenario of berekening van toekomstige maandlasten is geen voorspelling. Vermeld de uitgangspunten en vermijd een garantie van besparing.",
+      "bronnen": [
+        ["InFinance – NVHP: verschuiving van hypotheektransactie naar klantbegeleiding", "https://infinance.nl/artikel/nvhp-verschuiving-van-hypotheektransactie-naar-klantbegeleiding/"]
+      ]
+    },
+    {
+      "slug": "2026-12-07-funderingsrisico-in-het-adviesgesprek",
+      "editie": "2026-12-07", "volgorde": 6,
+      "datum": "2026-12-06",
+      "categorie": "Fundering",
+      "titel": "Funderingsrisico: de klasse komt pas bij de taxatie, het gesprek hoort vóór het bod",
+      "lead": "Sinds 1 april 2026 staat de funderingsrisicoklasse A tot en met E in elk taxatierapport. Omdat de taxatie pas na de koopovereenkomst komt, ligt de taak van de adviseur vóór het bod.",
+      "bronnaam": "NVHP-thema Funderingsrisico’s in het hypotheekadvies",
+      "tekst": [
+        "Banken vragen sinds 1 april 2026 bij de hypotheekaanvraag een taxatierapport met expliciete aandacht voor funderingsrisico. Bij klasse D of E is financieren vaak niet of alleen met voldoende eigen middelen mogelijk. Komt de klasse pas bij de taxatie op tafel, dan is de koopovereenkomst getekend en de bedenktijd van drie dagen soms al verstreken.",
+        "Het funderingsrisicorapport van FunderMaps toont de klasse, de betrouwbaarheid daarvan en wat in het bouwblok bekend is. Het is géén funderingsonderzoek. Vóór het bod is het rapport te verkrijgen via de verkopend makelaar of taxateur, of rechtstreeks bij FunderMaps (na zakelijke verificatie, circa € 25 per pand excl. btw).",
+        "Herstel kost veel: de AFM noemt gemiddeld € 92.000, maar per object loopt het uiteen van circa € 27.800 (ondiepe fundering) tot circa € 150.200 (houten palen). Een QuickScan van circa € 350 is de goedkoopste vervolgstap. Voor eigenaren zonder reguliere financiering is er het Fonds Duurzaam Funderingsherstel (uitvoering SVn); dat is niet bedoeld voor aankoop.",
+        "De NVHP en Vastgoed Nederland werken in een gezamenlijke projectgroep aan de praktische gevolgen, zoals de informatievoorziening aan kopers, de Overeenkomst tot Dienstverlening en de dekking van de beroepsaansprakelijkheidsverzekering."
+      ],
+      "adviseur": [
+        "Vraag bij elke aankoop vóór het bod het funderingsrisicorapport op en kijk naar klasse én betrouwbaarheid.",
+        "Adviseer bij klasse C, D of E – of bij bouwjaar vóór 1970 met signalen – een QuickScan vóór het bod.",
+        "Vraag bij doorstromers ook het rapport op van de woning die verkocht wordt.",
+        "Leg het gesprek vast, ook als de klant afziet van onderzoek; gebruik een bandbreedte voor herstelkosten, geen enkel gemiddelde."
+      ],
+      "compliance": "Niet bespreken of vastleggen van een bekend funderingsrisico raakt de zorgplicht (art. 4:24a Wft) en kan tot aansprakelijkheid leiden. Check of je beroepsaansprakelijkheidsverzekering dit dekt.",
+      "bronnen": [
+        ["NVHP – Funderingsrisico’s in het hypotheekadvies", "https://www.hypothecairplanner.nl/themas/funderingsrisicos-het-hypotheekadvies"],
+        ["NVHP – Persbericht projectgroep Funderingsrisico (met Vastgoed Nederland)", "https://www.hypothecairplanner.nl/sites/default/files/2026-06/NVHP%20-%20260428%20-%20Persbericht%20Projectgroep%20Funderingsrisico.pdf"],
+        ["Fonds Duurzaam Funderingsherstel", "https://www.funderingsherstelfonds.nl"]
+      ]
+    },
+    {
+      "slug": "2026-12-07-overwaarde-benutten-afm-tips",
+      "editie": "2026-12-07", "volgorde": 5,
+      "datum": "2026-12-06",
+      "categorie": "Toezicht",
+      "titel": "Overwaarde benutten: AFM waarschuwt voor constructies buiten de Wft",
+      "lead": "De AFM ziet steeds meer producten waarmee woningeigenaren – vaak ouderen – overwaarde vrijmaken. Een deel daarvan valt buiten de Wet op het financieel toezicht. De NVHP benadrukt het belang van goed advies.",
+      "bronnaam": "NVHP-nieuws ‘Overwaarde benutten? Let goed op’",
+      "tekst": [
+        "Naast een verhoging of tweede hypotheek bij de eigen geldverstrekker gaat het steeds vaker om alternatieve constructies: een deel van de woning verkopen aan een andere partij, erfpacht of sale-and-leaseback. Aanbieders daarvan vallen doorgaans niet onder de Wft, waardoor consumenten minder beschermd zijn en de AFM geen toezicht houdt.",
+        "De AFM geeft consumenten acht tips: neem de tijd, vergelijk mogelijkheden, denk aan de lange termijn, controleer de AFM-vergunning, informeer de hypotheekverstrekker, lees de voorwaarden kritisch, laat de woningwaarde onafhankelijk vaststellen en meld signalen bij de AFM.",
+        "De NVHP waarschuwde haar leden eerder al dat sale-and-leaseback grote financiële risico’s kan meebrengen. In een terug te kijken webinar behandelden NVHP-bestuurslid Jeroen Oversteegen en publicist Kapé Breukelaar dit onderwerp. De NVHP pleit daarnaast voor actualisering van de regelgeving rond nieuwe financieringsconstructies, zoals verkoop onder opschortende voorwaarden."
+      ],
+      "adviseur": [
+        "Zet bij een vraag over overwaarde altijd de gereguleerde opties (verhogen, verzilverhypotheek) naast de alternatieven.",
+        "Controleer of de aanbieder een AFM-vergunning heeft en of de huidige geldverstrekker toestemming moet geven.",
+        "Leg vast dat je de klant hebt gewezen op het ontbreken van Wft-bescherming bij alternatieve constructies."
+      ],
+      "compliance": "Adviseren over of bemiddelen in een constructie buiten de Wft valt mogelijk buiten de dekking van je vergunning en BAV. Ga na of je hier überhaupt mag adviseren.",
+      "bronnen": [
+        ["NVHP – Overwaarde benutten? Let goed op", "https://www.hypothecairplanner.nl/nieuws/overwaarde-benutten-let-goed-op"],
+        ["NVHP – Throw back: let goed op constructies m.b.t. verzilveren overwaarde (webinar)", "https://www.hypothecairplanner.nl/nieuws/throw-back-let-goed-op-constructies-mbt-verzilveren-overwaarde"],
+        ["NVHP – Kritisch op opkomst nieuwe financieringsconstructies", "https://cdn.flxml.eu/m-cc6d2a9c57f836fc8f819e2d68ee888a2def72f7c65c8720"]
+      ]
+    },
+    {
+      "slug": "2026-12-07-kennisgroep-lijfrente-omzetten-en-overlijden",
+      "editie": "2026-12-07", "volgorde": 4,
+      "datum": "2026-12-01",
+      "categorie": "Kennisgroepen Belastingdienst",
+      "titel": "Kennisgroep: ingegane oudedagslijfrente geruisloos om te zetten; erfgenamen zetten lijfrenterekening voort",
+      "lead": "Twee nieuwe of bijgewerkte standpunten over lijfrente: een al ingegane levenslange oudedagslijfrenteverzekering kan geruisloos worden omgezet, en bij overlijden vóór de eerste termijn gaat het recht over op de erfgenamen.",
+      "bronnaam": "Kennisgroepen Belastingdienst, 1 december en 26 november 2026",
+      "tekst": [
+        "<h3>KG:070:2026:9 – omzetten ingegane oudedagslijfrente</h3>",
+        "Een levenslange oudedagslijfrenteverzekering waaruit al termijnen zijn ontvangen, kan op grond van art. 3.134 lid 1 Wet IB 2001 geruisloos worden omgezet in een andere ingaande oudedagslijfrente bij een bank of verzekeraar. Er is dan geen sprake van negatieve uitgaven en geen revisierente; het oude fiscale regime loopt door.",
+        "In de casus zijn al zeventien jaar termijnen uitgekeerd sinds de AOW-leeftijd. De minimale uitkeringsduur van een lijfrenterekening is dan vijf jaar als de termijnen per jaar binnen het bedrag van art. 3.126a lid 4 onderdeel a onder 3° blijven, en drie jaar als ze daarboven uitkomen.",
+        "<h3>KG:070:2023:3 – overlijden vóór de eerste termijn</h3>",
+        "Is contractueel een ingangsdatum vóór het overlijden afgesproken, dan gelden de termijnen als ingegaan, ook als de eerste termijn nog niet is uitbetaald. Het recht op de resterende termijnen gaat op grond van art. 3.126a lid 6 Wet IB 2001 over op de erfgenamen of legatarissen, die de reeks op dezelfde wijze voortzetten. Het standpunt is per 26 november 2026 bijgewerkt."
+      ],
+      "adviseur": [
+        "Bij klanten met een lopende oudedagslijfrente: een omzetting naar een lijfrenterekening kan ruimte geven, mits de minimale uitkeringsduur wordt gerespecteerd.",
+        "Leg bij lijfrenterekeningen de ingangsdatum contractueel vast; dat bepaalt de positie van de erfgenamen.",
+        "Betrek dit bij het pensioen- en nabestaandenadvies, vooral rond de AOW-leeftijd."
+      ],
+      "bronnen": [
+        ["KG:070:2026:9 – Omzetten al ingegane levenslange oudedagslijfrenteverzekering", "https://kennisgroepen.belastingdienst.nl/publicaties/kg07020269-omzetten-al-ingegane-levenslange-oudedagslijfrenteverzekering-in-andere-ingaande-oudedagslijfrente/"],
+        ["KG:070:2023:3 – Genieter van termijnen uit lijfrenterekening overlijdt voordat eerste termijn is uitgekeerd", "https://kennisgroepen.belastingdienst.nl/publicaties/kg07020233-genieter-van-termijnen-uit-lijfrenterekening-overlijdt-voordat-eerste-termijn-is-uitgekeerd/"],
+        ["Kennisgroepen Belastingdienst – nieuws", "https://kennisgroepen.belastingdienst.nl/nieuws/"]
+      ]
+    },
+    {
+      "slug": "2026-12-07-kennisgroep-box3-certificaten-stak",
+      "editie": "2026-12-07", "volgorde": 3,
+      "datum": "2026-11-20",
+      "categorie": "Kennisgroepen Belastingdienst",
+      "titel": "Kennisgroep: certificaten van een STAK in box 3 zijn een vorderingsrecht",
+      "lead": "Certificaten van een stichting administratiekantoor worden in box 3 niet doorgekeken naar het onderliggende vermogen. Ze vallen als vorderingsrecht onder ‘overige bezittingen’. Bij buitenlandse belastingplichtigen tellen ze in box 3 niet mee.",
+      "bronnaam": "Kennisgroepen Belastingdienst, 20 november 2026",
+      "tekst": [
+        "<h3>KG:202:2026:16 – certificaten van een STAK</h3>",
+        "In de casus houdt de STAK beleggingen, onroerende zaken (geen eigen woning), kunst en liquide middelen; alle voordelen en waardeveranderingen komen toe aan de certificaathouders. De Kennisgroep oordeelt dat het certificaat in box 3 een vorderingsrecht is. De achterliggende vermogensbestanddelen worden niet pro rata aan de certificaathouder toegerekend; het certificaat valt in de categorie ‘overige bezittingen’.",
+        "<h3>KG:202:2026:17 – buitenlandse belastingplichtigen</h3>",
+        "Voor buitenlandse belastingplichtigen telt in box 3 alleen een beperkte reeks Nederlandse bezittingen mee (art. 7.7 Wet IB 2001). Omdat de certificaathouder een vorderingsrecht heeft, valt het certificaat daar niet onder – ook niet als de STAK uitsluitend Nederlandse onroerende zaken houdt."
+      ],
+      "adviseur": [
+        "Bij klanten met vastgoed of beleggingen via een STAK: de waardering en de vermogenscategorie in box 3 wijken af van direct bezit.",
+        "Dit is relevant voor de keuze tussen direct bezit en certificering bij schenken en vermogensplanning; schakel bij twijfel een fiscalist in.",
+        "Let op de afbakening: het standpunt geldt niet bij een afgezonderd particulier vermogen, samenwerkingsverband of transparante stichting."
+      ],
+      "bronnen": [
+        ["KG:202:2026:16 – Certificaten van een STAK in box 3", "https://kennisgroepen.belastingdienst.nl/publicaties/kg202202616-certificaten-van-een-stak-in-box-3/"],
+        ["KG:202:2026:17 – Gecertificeerde onroerende zaken bij buitenlandse belastingplichtigen en box 3", "https://kennisgroepen.belastingdienst.nl/publicaties/kg202202617-behandeling-gecertificeerde-onroerende-zaken-bij-buitenlandse-belastingplichtigen-en-box-3/"]
+      ]
+    },
+    {
+      "slug": "2026-12-07-belastingplan-2027-stand-van-zaken",
+      "editie": "2026-12-07", "volgorde": 2,
+      "datum": "2026-12-06",
+      "categorie": "Fiscaal",
+      "titel": "Belastingplan 2027: Tweede Kamer akkoord, Eerste Kamer stemt in december",
+      "lead": "Het pakket Belastingplan 2027 is op 12 november 2026 door de Tweede Kamer aangenomen. Voor de eigen woning gaat het maximale aftrektarief naar 38,02% en blijft het eigenwoningforfait 0,35%. De Eerste Kamer moet nog stemmen.",
+      "bronnaam": "FINrecht.nl-overzicht Belastingplan 2027",
+      "tekst": [
+        "Na amendementen in de Tweede Kamer daalt het tarief van de eerste schijf box 1 naar 35,84% en dat van de tweede schijf naar 38,02%. Omdat het maximale aftrektarief voor de hypotheekrente aan de tweede schijf is gekoppeld, wordt dat ook 38,02%.",
+        "In box 2 gaan de tarieven tijdelijk (2027 t/m 2030) omlaag naar 23,5% en 29%. In box 3 blijft het forfaitaire stelsel in 2027 en 2028 gelden; het stelsel op basis van werkelijk rendement is uitgesteld naar 1 januari 2029.",
+        "De grens voor de startersvrijstelling in de overdrachtsbelasting gaat naar € 615.000. Het tarief voor overige woningen (tweede woning, verhuur) gaat naar verwachting van 8% naar 7%; dat is nog een voorstel.",
+        "Een volledig overzicht met de status per maatregel staat op de pagina <a href=\"belastingplan-2027.html\">Belastingplan 2027</a>."
+      ],
+      "adviseur": [
+        "Reken in adviezen voor 2027 met de TK-cijfers, maar vermeld dat ze nog niet definitief zijn.",
+        "Pas na Staatsblad-publicatie de rekenparameters in je adviessoftware aan.",
+        "Box 3: het uitstel tot 2029 geeft klanten met een tweede woning of beleggingen nog twee jaar onder het huidige stelsel."
+      ],
+      "compliance": "Tarieven zijn nog niet definitief (Eerste Kamer). Gebruik ze niet als vaststaand gegeven in adviesrapporten zonder voorbehoud; bedragen die nog niet bekend zijn: op aanvraag.",
+      "bronnen": [
+        ["FINrecht.nl – Wijzigingen belastingplan 2027", "https://finrecht.nl/belastingplan-2027.html"],
+        ["Rijksfinanciën – fiscale sleuteltabel Belastingplan 2027", "https://www.rijksfinancien.nl/sites/default/files/bestanden/belastingplan-2027/pakket-belastingplan-2027/Fiscale-sleuteltabel-2027-incl-correctie-tarieven-energiebelasting-zelfstandigenaftrek.pdf"],
+        ["Eerste Kamer", "https://www.eerstekamer.nl"]
+      ]
+    },
+    {
+      "slug": "2026-12-07-draagplicht-fiscaal-paspoort",
+      "editie": "2026-12-07", "volgorde": 1,
+      "datum": "2026-12-06",
+      "categorie": "Praktijk",
+      "titel": "Draagplicht.nl: stappenplan Fiscaal Paspoort voor samen kopen met een verschillend eigenwoningverleden",
+      "lead": "Wanneer partners met een verschillende eigenwoningreserve, overgangsrecht of aflossingsstand samen kopen, wordt de fiscale opbouw snel complex. Het Fiscaal Paspoort op Draagplicht.nl helpt die situatie stap voor stap in kaart te brengen.",
+      "bronnaam": "Draagplicht.nl",
+      "tekst": [
+        "Het Fiscaal Paspoort (versie 3.77) volgt zes stappen: klant en woning, eigenwoningreserve, overgangsrecht, aflossingsstand, overzicht en het paspoort zelf. Op basis van de samenlevingsvorm – van ongehuwd samenwonend tot gehuwd in (beperkte) gemeenschap van goederen – geeft het aan of een draagplichtovereenkomst mogelijk is.",
+        "Per aanvrager worden eigendomsaandeel, fiscaal schuldaandeel, eigen middelen en kosten koper vastgelegd. Zo wordt zichtbaar welk deel van de nieuwe lening per partner binnen de eigenwoningregeling valt.",
+        "Draagplicht.nl is het platform van trainer Eric Pothoven, die adviseurs en notarissen opleidt in draagplichtovereenkomsten, vergoedingsrechten en de eigenwoningregeling."
+      ],
+      "adviseur": [
+        "Leg bij samen kopen per partner de eigenwoningreserve, het overgangsrecht (BEWS) en de aflossingsstand vast.",
+        "Stem de draagplichtverdeling af met de notaris en leg die vast in samenlevingscontract of huwelijkse voorwaarden.",
+        "Gebruik een hulpmiddel als controle, niet als vervanging van de eigen fiscale beoordeling."
+      ],
+      "compliance": "Het Fiscaal Paspoort is een hulpmiddel van een derde partij. De verantwoordelijkheid voor een juiste fiscale vastlegging in het dossier blijft bij de adviseur.",
+      "bronnen": [
+        ["Draagplicht.nl – Fiscaal Paspoort 3.77", "https://www.draagplicht.nl/fiscaal-paspoort-3-77"],
+        ["Draagplicht.nl – Home", "https://www.draagplicht.nl/home"]
+      ]
+    }
+  ]
+}

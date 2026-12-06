@@ -179,12 +179,7 @@ h1{font:700 32px/1.15 var(--head);text-transform:uppercase;color:var(--navy);mar
 
 /* Sticky header */
 .site-head{position:sticky;top:0;z-index:50;transition:box-shadow .2s}
-.site-head.klein{box-shadow:0 2px 12px rgba(35,71,101,.12)}
 .site-head .logo img{transition:width .2s}
-.site-head.klein .logo img{width:110px}
-.site-head.klein .logo{padding-top:2px}
-.site-head.klein .head-r{gap:12px}
-.site-head.klein .head-in{padding-top:8px}
 
 /* Zoeker bovenaan */
 .search{position:relative;overflow:visible;width:340px}
@@ -211,7 +206,6 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
   .navtoggle:checked ~ .head-r .mainnav{display:block}
   .search{width:100%}
   .zoeker-res{left:-1px;right:-1px;width:auto}
-  .site-head.klein .logo img{width:100px}
 }
 
 /* FINrecht-logo in de header */
@@ -222,11 +216,7 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 .fr-word span{font-weight:500}
 .fr-word em{font-style:normal;color:var(--mint-d)}
 .fr-tag{font:500 11.5px/1.3 var(--body);color:var(--muted);margin-top:5px;letter-spacing:.2px}
-.site-head.klein .fr-logo img{width:40px;height:40px}
-.site-head.klein .fr-word{font-size:24px}
-.site-head.klein .fr-tag{display:none}
-.site-head .logo.fr-logo img,.site-head.klein .logo.fr-logo img{width:52px}
-.site-head.klein .logo.fr-logo img{width:40px}
+.site-head .logo.fr-logo img{width:52px}
 
 /* NVHP-logo in de footer */
 .foot-logo-a{display:inline-block}
@@ -278,7 +268,6 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 
 /* Brede zoekbalk onder de header (vervangt kruimelpad) */
 .zoekbalk{background:var(--navy);padding:14px 0;margin-top:14px}
-.site-head.klein .zoekbalk{margin-top:6px;padding:10px 0}
 .zoekbalk .search{width:100%;max-width:none;border:0;border-radius:4px;align-items:center;gap:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.12)}
 .zoekbalk .search > svg{width:20px;height:20px;fill:var(--muted);flex:none;margin:0 4px 0 16px}
 .zoekbalk .search input{padding:14px 14px 13px 10px;font-size:16px;border-radius:4px}
@@ -305,3 +294,31 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 .az-groep{break-inside:avoid-column;margin-bottom:14px;scroll-margin-top:190px}
 .az-l{font:700 20px/1 var(--head)!important;color:var(--mint-d)!important;margin:0 0 4px!important;padding-bottom:6px;border-bottom:2px solid var(--mint)}
 .az-groep li{break-inside:avoid}
+
+/* Belastingdienst-link per onderdeel */
+.bd-link{display:table;margin-top:4px;font-size:12.5px;font-weight:500;color:var(--navy);text-decoration:none;border-bottom:1px solid var(--mint)}
+.bd-link::after{content:" \2197";font-size:11px}
+.bd-link:hover{color:var(--mint-d)}
+/* NVHP Nieuws */
+.nw-filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.nw-filter button{font:500 13px/1 var(--body);border:1px solid #cfdde6;background:#fff;color:var(--navy);padding:8px 12px;border-radius:20px;cursor:pointer}
+.nw-filter button.on,.nw-filter button:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+.nw-week{margin:0 0 28px}
+.nw-week .sec-title{margin-bottom:14px}
+.nw-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.nw-item{background:#fff;border:1px solid #e3eaef;border-top:3px solid var(--mint);border-radius:4px;padding:18px 18px 14px;display:flex;flex-direction:column}
+.nw-item h3{font:500 17px/1.3 var(--body);margin:6px 0 8px}
+.nw-item h3 a{color:var(--navy);text-decoration:none}
+.nw-item h3 a:hover{text-decoration:underline}
+.nw-item p{margin:0 0 8px;font-size:14px}
+.nw-cat{font-size:12px!important;color:#6b7f8f;text-transform:uppercase;letter-spacing:.04em}
+.nw-cat span{color:var(--mint-d);font-weight:700}
+.nw-bron{margin-top:auto!important;font-size:12.5px!important;color:#6b7f8f}
+.nw-terug{margin:0 0 10px}
+.nw-terug a{color:var(--navy);font-size:14px}
+.nw-body h3{font:500 17px/1.3 var(--body);color:var(--navy);margin:18px 0 6px}
+.nw-body h3:first-of-type{margin-top:0}
+.nw-adv ul{margin:8px 0 0;padding-left:20px}
+.nw-adv li{margin:6px 0}
+.nw-verantw{font-size:12.5px;color:#6b7f8f;margin:14px 0 0}
+@media (max-width:760px){.nw-grid{grid-template-columns:1fr}}
