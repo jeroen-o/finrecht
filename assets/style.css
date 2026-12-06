@@ -538,3 +538,30 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
   .nm-tab td[data-l]::before{content:attr(data-l) ": ";font-weight:400;color:var(--muted);font-size:12px}
 }
 @media print{.nm-tools{display:none}}
+/* kifid-uitspraken */
+.kf-tools{margin:0 0 16px}
+.kf-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.kf-chip{min-height:32px;padding:4px 12px;border:1px solid var(--line);border-radius:16px;background:#fff;color:var(--navy);font:inherit;font-size:13px;cursor:pointer}
+.kf-chip span{color:var(--muted)}
+.kf-chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.kf-chip[aria-pressed="true"] span{color:#d6e2ec}
+.kf-zoek{display:flex;flex-wrap:wrap;gap:8px}
+#kf-filter,#kf-uitk{-webkit-appearance:none;appearance:none;background:#fff;border:1px solid #8a96a3;border-radius:4px;padding:8px 10px;font:inherit;font-size:14px;min-height:40px}
+#kf-filter{flex:1 1 240px;max-width:420px}
+#kf-uitk{padding-right:28px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23234765' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 10px center}
+.kf-teller{font-size:13px;color:var(--muted);margin:8px 0 0}
+.card.kf{scroll-margin-top:16px}
+.kf-u{border-top:1px solid #edf0f2;padding:16px 0 4px;scroll-margin-top:16px}
+.kf-u:first-of-type{border-top:0}
+.kf-meta{font-size:13px;color:var(--muted);margin:0 0 4px}
+.kf-meta .tag{margin-right:6px}
+.kf-t{font-size:18px;line-height:1.3;color:var(--navy);margin:4px 0 8px}
+.kf-u p{margin:0 0 8px}
+.kf-les{background:#eef7f2;border-left:3px solid #80c7a4;padding:10px 14px;margin:10px 0}
+.kf-les-t{font-weight:700;color:var(--navy);margin:0 0 4px!important}
+.kf-les ul{margin:0;padding-left:20px}
+.kf-les li{margin:2px 0}
+.kf-normen{display:flex;flex-wrap:wrap;gap:6px}
+.kf-norm{font-size:12px;background:#e3eef8;color:var(--navy);padding:2px 8px;border-radius:3px}
+@media print{.kf-tools{display:none}.kf-u{break-inside:avoid}}
+@media (min-width:901px){.mainnav ul{gap:4px 12px}.mainnav a{font-size:13px}}

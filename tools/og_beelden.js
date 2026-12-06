@@ -46,6 +46,8 @@ function html({ kicker, titel, sub }) {
     sub: `Editie ${datumNl(laatste)} · ${data.length} berichten · finrecht.nl`, altijd: true });
   taken.push({ bestand: 'normen-2027.png', kicker: 'Normen 2026 en 2027', titel: 'Normen-overzicht voor de Hypothecair Planner',
     sub: 'Leennormen · NHG · eigen woning · box 3 · schenken · finrecht.nl' });
+  taken.push({ bestand: 'kifid-uitspraken.png', kicker: 'Kifid-uitspraken', titel: 'Wat leert de hypotheekadviseur van Kifid?',
+    sub: 'Uitspraken met duiding · finrecht.nl' });
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1200, height: 630 } });
   let n = 0;
