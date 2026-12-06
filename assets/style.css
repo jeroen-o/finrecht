@@ -1,0 +1,95 @@
+:root{
+  --navy:#234765;
+  --text:#212121;
+  --dark:#3a3a3a;
+  --rule:#e8e8e8;
+  --link:#1155cc;
+  --wrap:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--text);font:15px/1.7 Bitter,Georgia,serif}
+img{max-width:100%;height:auto}
+a{color:var(--link)}
+
+/* Topbalk */
+.topbar{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff;display:flex;align-items:center;gap:24px;padding:0 28px;min-height:56px}
+.brand{display:flex;align-items:center;gap:16px;color:#fff;text-decoration:none;font:400 20px/1.2 Montserrat,sans-serif;min-width:0;flex:1 1 0}
+.brand img{height:40px;width:auto;flex:none}
+.brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar nav ul{list-style:none;margin:0;padding:0;display:flex}
+.topbar nav a{display:block;padding:16px 13px;color:#fff;text-decoration:none;font:16px/24px Bitter,serif;white-space:nowrap;border-bottom:4px solid transparent}
+.topbar nav a:hover{background:rgba(255,255,255,.08)}
+.topbar nav a.active{border-bottom-color:#fff}
+.navtoggle,.burger{display:none}
+
+/* Banners */
+.hero{height:284px;background-size:cover;background-position:center}
+.footer-hero{height:520px}
+
+/* Inhoud */
+.band{padding:24px 0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}
+h1{font:700 45px/1.25 Lato,Montserrat,sans-serif;color:var(--navy);margin:0 0 12px}
+h1 a{color:inherit}
+h1.ruled,h1.c{border-top:4px solid var(--rule);border-bottom:4px solid var(--rule);padding:10px 0}
+h1.c{font-family:Montserrat,sans-serif;text-align:center}
+h3{font:700 16px/1.5 Arial,Helvetica,sans-serif;color:var(--text);margin:24px 0 8px}
+h4{font:700 18px/1.4 Montserrat,sans-serif;margin:18px 0 2px}
+main ul{padding-left:20px;list-style:square}
+main li p{margin:0;padding:12px 0;font:14px/1.5 Arial,Helvetica,sans-serif}
+main li p strong{font-weight:700}
+.c{text-align:center}
+.btn{display:inline-block;min-width:364px;max-width:100%;padding:6px 24px;background:var(--navy);color:#fff!important;text-decoration:none;border-radius:4px;font:15px/22px Bitter,serif}
+.btn:hover{filter:brightness(1.2)}
+
+/* Voettekst-blokken */
+.split{display:grid;grid-template-columns:1fr 1.4fr;gap:36px;align-items:start;margin-top:40px}
+.split .cover img{width:100%}
+.split ul{list-style:square}
+.split li p{font:15px/2 Bitter,serif;padding:2px 0}
+.split .btn{display:block;min-width:0;text-align:center}
+.korting h2{font:700 32px/1.3 Bitter,serif;margin:0 0 4px}
+.dark{background:var(--dark);color:#fff;padding:32px 0 80px}
+.dark a{color:#fff}
+.dark h1{color:#fff;font-family:Montserrat,sans-serif;border-top:4px solid #2c2c2c;border-bottom:4px solid #2c2c2c;padding:10px 0}
+.dark h3{font:700 18px/1.5 Bitter,serif;color:#fff;margin-top:16px}
+.dark h3{margin-bottom:4px}
+.dark h3 + p{font-family:Bitter,serif;margin-top:0}
+.dark,.dark p{font-family:Montserrat,sans-serif;font-size:15px;line-height:1.3}
+.dark li{margin:4px 0}
+.contact{grid-template-columns:1fr 365px;margin-top:70px}
+.contact p:first-child strong{font-size:18px}
+.logo-r img{width:365px;display:block}
+
+/* Google zoekbalk */
+.gcse-search,.gsc-control-cse{font-family:Bitter,serif!important}
+
+@media (max-width:1280px){
+  .navtoggle{display:block;position:absolute;opacity:0;width:44px;height:44px;right:16px;top:6px;margin:0;cursor:pointer;z-index:2}
+  .burger{display:flex;flex-direction:column;gap:5px;padding:10px;margin-left:auto}
+  .burger span{display:block;width:24px;height:3px;background:#fff;border-radius:2px}
+  .topbar{flex-wrap:wrap;padding:0 16px}
+  .topbar nav{flex-basis:100%;display:none}
+  .navtoggle:checked ~ nav{display:block}
+  .topbar nav ul{flex-direction:column;padding-bottom:8px}
+  .topbar nav a{padding:10px 4px;border-bottom:0;border-left:4px solid transparent}
+  .topbar nav a.active{border-left-color:#fff}
+}
+@media (max-width:760px){
+  body{font-size:14px}
+  .brand{font-size:15px}
+  .brand img{height:32px}
+  .hero{height:150px}
+  .footer-hero{height:200px}
+  h1{font-size:28px}
+  .split,.contact{grid-template-columns:1fr}
+  .btn{min-width:0;width:100%}
+  .logo-r img{width:100%;max-width:365px}
+  .korting h2{font-size:24px}
+}
+@media print{
+  .topbar,.hero,footer{display:none}
+}
+.gsc-control-cse,.gsc-control-cse *{box-sizing:content-box}
+.gsc-control-cse{padding:0!important;border:0!important;background:transparent!important}
