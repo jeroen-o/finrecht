@@ -52,6 +52,9 @@ PAGINAS = {
     'kifid-uitspraken.html': ('Kifid-uitspraken hypotheekadvies, met duiding | FINrecht.nl',
                               'Kifid-uitspraken over hypotheekadvies met duiding: zorgplicht, aflossingsvrij, renteaanpassing, oversluiten, ORV, scheiding en kosten. Wat kan de Hypothecair Planner ervan leren?',
                               'Kifid-uitspraken', '0.9'),
+    'opleiding-hypothecair-planner.html': ('Opleiding hypotheekadviseur: word Erkend Hypothecair Planner | FINrecht.nl',
+                                           'Opleiding hypotheekadviseur op hbo-niveau: van Wft Hypothecair Krediet naar Erkend Hypothecair Planner. Leergang (10 lesdagen), examen, kosten, startdata en de drie opleidingsinstituten op een rij.',
+                                           'Opleiding Hypothecair Planner', '0.9'),
     'wettenbundel.html': ('NVHP Wettenbundel 2027 – Wetgeving Financiële Dienstverlening | FINrecht.nl',
                           'NVHP Wettenbundel 2027: Wetgeving Financiële Dienstverlening, compleet naslagwerk per 1 januari 2027 voor de financieel adviseur en Hypothecair Planner.',
                           'Wettenbundel', '0.6'),
@@ -183,6 +186,7 @@ def laad(p):
 
 
 KIFID = laad('kifid/uitspraken.json')
+OPLEIDING = laad('opleiding/ld.json')
 if KIFID:
     KIFID['uitspraken'].sort(key=lambda u: u['datum'], reverse=True)
 NORMEN = laad('normen/data.json')
@@ -236,6 +240,12 @@ def verwerk(fn):
                 {'@type': 'ListItem', 'position': i + 1, 'url': url + '#' + kifid_id(u),
                  'name': f"Kifid {u['nummer']}: {u['titel']}",
                  'description': kort(' '.join(u.get('lessen', [])), 300)} for i, u in enumerate(KIFID['uitspraken'])]}
+        if fn == 'opleiding-hypothecair-planner.html' and OPLEIDING:
+            page['dateModified'] = OPLEIDING['peildatum']
+            page['about'] = ['opleiding hypotheekadviseur', 'Erkend Hypothecair Planner', 'Leergang Hypothecair Planner', 'Wft Hypothecair Krediet']
+            page['audience'] = {'@type': 'Audience', 'audienceType': 'hypotheekadviseurs en financieel adviseurs'}
+            page['isBasedOn'] = OPLEIDING['bronnen']
+            graph.extend(OPLEIDING['graph'])
         if fn == 'normen-2027.html' and NORMEN:
             page['dateModified'] = NORMEN['peildatum']
             bronnen = sorted({b[1] for g in NORMEN['groepen'] for r in g['rijen'] for b in r.get('bronnen', [])})
@@ -323,7 +333,8 @@ L = [f'# {NAAM}', '',
      'Wft, BGfo, Wwft, belastingen (eigen woning, box 1/2/3, schenken en erven), pensioen, toeslagen en sociale zekerheid, '
      'met directe links naar de officiële tekst op wetten.overheid.nl. Daarnaast wekelijks NVHP Nieuws, het Belastingplan 2027, '
      'een normen-overzicht 2026/2027 (leennormen, NHG, eigen woning, box 1/3, schenken en erven, AOW), Kifid-uitspraken over hypotheekadvies '
-     'met lessen voor de adviseur, en een actueel overzicht van NVHP-masterclasses.', '',
+     'met lessen voor de adviseur, en een actueel overzicht van NVHP-masterclasses, plus uitleg over de opleiding tot hypotheekadviseur en Erkend Hypothecair Planner '
+     '(Leergang Hypothecair Planner, examen, kosten en opleidingsinstituten).', '',
      'Taal: Nederlands. De informatie is geen advies; raadpleeg altijd de actuele wettekst (zie de disclaimer).', '',
      '## Hoofdpagina\'s', '']
 for fn in PAGINAS:
@@ -340,6 +351,11 @@ if NORMEN:
         for r in g['rijen']:
             L.append(f"- {r['norm']}: 2026 {r.get('w2026', '–')}; 2027 {r.get('w2027', '–')} ({r.get('status', 'onbekend')}). "
                      f"Bron: {', '.join(b[1] for b in r.get('bronnen', [])[:2])} – {SITE}normen-2027.html#{g['id']}")
+if OPLEIDING:
+    L += ['', f"## Opleiding hypotheekadviseur / Erkend Hypothecair Planner (stand {OPLEIDING['peildatum']})", '',
+          f"Pagina: {SITE}opleiding-hypothecair-planner.html", '']
+    for q in next(g for g in OPLEIDING['graph'] if g['@type'] == 'FAQPage')['mainEntity']:
+        L.append(f"- {q['name']} {q['acceptedAnswer']['text']}")
 if KIFID:
     L += ['', f"## Kifid-uitspraken over hypotheekadvies, met lessen voor de adviseur (stand {KIFID['peildatum']})", '']
     for u in KIFID['uitspraken']:

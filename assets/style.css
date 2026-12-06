@@ -610,3 +610,34 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 .bp26-fig figcaption{font-size:13px;color:var(--muted);margin-top:6px}
 .bp26-colofon{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:28px}
 @media (max-width:700px){.bp26-toc ol{columns:1}.bp26-tab{font-size:13px}.bp26 h2{font-size:21px}}
+/* opleiding */
+.op-kern{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 18px}
+.op-kern>div{background:#fff;border:1px solid #dfe6ee;border-radius:10px;padding:14px 16px}
+.op-kern strong{display:block;font-size:28px;line-height:1.1;color:#234765}
+.op-kern span{font-size:14px;color:#4a5a6a}
+.op-stappen{counter-reset:st;list-style:none;padding:0;margin:0}
+.op-stappen li{counter-increment:st;position:relative;padding:0 0 14px 52px;margin:0 0 14px;border-bottom:1px solid #e6ebf1}
+.op-stappen li:last-child{border-bottom:0;margin:0;padding-bottom:0}
+.op-stappen li::before{content:counter(st);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:#234765;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.op-stappen h3{margin:4px 0 4px;font-size:18px}
+.op-stappen p{margin:0}
+.op-lijst li{margin:0 0 6px}
+.op-twee{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.op-tab td,.op-tab th{vertical-align:top;text-align:left}
+.op-faq details{border-bottom:1px solid #e6ebf1;padding:10px 0}
+.op-faq summary{cursor:pointer;list-style-position:outside}
+.op-faq summary h3{display:inline;font-size:17px;margin:0}
+.op-faq details p{margin:8px 0 0}
+@media (max-width:760px){.op-kern{grid-template-columns:1fr 1fr}.op-twee{grid-template-columns:1fr}.op-stappen li{padding-left:46px}}
+@media (min-width:961px){.mainnav ul{gap:4px 9px}}
+.op-tab td,.op-tab thead th{white-space:normal;text-align:left}
+.op-tab tbody th{font-weight:700;color:var(--navy);width:22%}
+.op-tab thead td{background:var(--navy)}
+@media (max-width:760px){
+.op-inst,.op-inst tbody,.op-inst tr,.op-inst th,.op-inst td{display:block;width:auto}
+.op-inst thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.op-inst tr{border:1px solid #dfe6ee;border-radius:8px;padding:8px 12px;margin:0 0 10px}
+.op-inst tbody th{border:0;padding:4px 0;font-size:16px}
+.op-inst td{border:0;padding:3px 0}
+.op-inst td::before{content:attr(data-l) ": ";font-weight:700;color:var(--navy)}}
+@media (max-width:760px){.op-inst caption{display:block}.op-inst tbody th{width:auto}}
