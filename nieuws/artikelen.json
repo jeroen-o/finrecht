@@ -2,8 +2,8 @@
   "toelichting": "Bron voor NVHP Nieuws. Elke week 10 nieuwe artikelen toevoegen met dezelfde 'editie'-datum (maandag van die week). Daarna: python3 tools/nieuws.py",
   "artikelen": [
     {
-      "slug": "2026-12-07-provisieverbod-uitbestedingsvergoeding-nazorg",
-      "editie": "2026-12-07", "volgorde": 10,
+      "slug": "2026-12-06-provisieverbod-uitbestedingsvergoeding-nazorg",
+      "editie": "2026-12-06", "volgorde": 10,
       "datum": "2026-11-30",
       "categorie": "NVHP-standpunt",
       "titel": "NVHP wil ruimte voor transparante vergoeding van nazorg door adviseurs",
@@ -27,8 +27,8 @@
       ]
     },
     {
-      "slug": "2026-12-07-ledenraadpleging-fundering-belastinggegevens-alternatieve-aanbieders",
-      "editie": "2026-12-07", "volgorde": 9,
+      "slug": "2026-12-06-ledenraadpleging-fundering-belastinggegevens-alternatieve-aanbieders",
+      "editie": "2026-12-06", "volgorde": 9,
       "datum": "2026-11-30",
       "categorie": "NVHP-standpunt",
       "titel": "Ledenraadpleging: 93% wil informatieplicht over fundering al bij oriëntatie",
@@ -52,8 +52,8 @@
       ]
     },
     {
-      "slug": "2026-12-07-vaknotitie-van-transactie-naar-klantbegeleiding",
-      "editie": "2026-12-07", "volgorde": 8,
+      "slug": "2026-12-06-vaknotitie-van-transactie-naar-klantbegeleiding",
+      "editie": "2026-12-06", "volgorde": 8,
       "datum": "2026-10-27",
       "categorie": "Branche",
       "titel": "Vaknotitie NVHP: hypotheekadvies verschuift van transactie naar klantbegeleiding",
@@ -77,8 +77,8 @@
       ]
     },
     {
-      "slug": "2026-12-07-renteherziening-lage-rente-2019-2021",
-      "editie": "2026-12-07", "volgorde": 7,
+      "slug": "2026-12-06-renteherziening-lage-rente-2019-2021",
+      "editie": "2026-12-06", "volgorde": 7,
       "datum": "2026-10-27",
       "categorie": "Praktijk",
       "titel": "Renteherziening: klanten met 10 jaar rentevast tegen 2% of minder tijdig benaderen",
@@ -100,8 +100,8 @@
       ]
     },
     {
-      "slug": "2026-12-07-funderingsrisico-in-het-adviesgesprek",
-      "editie": "2026-12-07", "volgorde": 6,
+      "slug": "2026-12-06-funderingsrisico-in-het-adviesgesprek",
+      "editie": "2026-12-06", "volgorde": 6,
       "datum": "2026-12-06",
       "categorie": "Fundering",
       "titel": "Funderingsrisico: de klasse komt pas bij de taxatie, het gesprek hoort vóór het bod",
@@ -127,8 +127,8 @@
       ]
     },
     {
-      "slug": "2026-12-07-overwaarde-benutten-afm-tips",
-      "editie": "2026-12-07", "volgorde": 5,
+      "slug": "2026-12-06-overwaarde-benutten-afm-tips",
+      "editie": "2026-12-06", "volgorde": 5,
       "datum": "2026-12-06",
       "categorie": "Toezicht",
       "titel": "Overwaarde benutten: AFM waarschuwt voor constructies buiten de Wft",
@@ -152,8 +152,8 @@
       ]
     },
     {
-      "slug": "2026-12-07-kennisgroep-lijfrente-omzetten-en-overlijden",
-      "editie": "2026-12-07", "volgorde": 4,
+      "slug": "2026-12-06-kennisgroep-lijfrente-omzetten-en-overlijden",
+      "editie": "2026-12-06", "volgorde": 4,
       "datum": "2026-12-01",
       "categorie": "Kennisgroepen Belastingdienst",
       "titel": "Kennisgroep: ingegane oudedagslijfrente geruisloos om te zetten; erfgenamen zetten lijfrenterekening voort",
@@ -178,8 +178,8 @@
       ]
     },
     {
-      "slug": "2026-12-07-kennisgroep-box3-certificaten-stak",
-      "editie": "2026-12-07", "volgorde": 3,
+      "slug": "2026-12-06-kennisgroep-box3-certificaten-stak",
+      "editie": "2026-12-06", "volgorde": 3,
       "datum": "2026-11-20",
       "categorie": "Kennisgroepen Belastingdienst",
       "titel": "Kennisgroep: certificaten van een STAK in box 3 zijn een vorderingsrecht",
@@ -202,8 +202,8 @@
       ]
     },
     {
-      "slug": "2026-12-07-belastingplan-2027-stand-van-zaken",
-      "editie": "2026-12-07", "volgorde": 2,
+      "slug": "2026-12-06-belastingplan-2027-stand-van-zaken",
+      "editie": "2026-12-06", "volgorde": 2,
       "datum": "2026-12-06",
       "categorie": "Fiscaal",
       "titel": "Belastingplan 2027: Tweede Kamer akkoord, Eerste Kamer stemt in december",
@@ -228,8 +228,8 @@
       ]
     },
     {
-      "slug": "2026-12-07-draagplicht-fiscaal-paspoort",
-      "editie": "2026-12-07", "volgorde": 1,
+      "slug": "2026-12-06-draagplicht-fiscaal-paspoort",
+      "editie": "2026-12-06", "volgorde": 1,
       "datum": "2026-12-06",
       "categorie": "Praktijk",
       "titel": "Draagplicht.nl: stappenplan Fiscaal Paspoort voor samen kopen met een verschillend eigenwoningverleden",
