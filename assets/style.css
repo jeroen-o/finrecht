@@ -565,3 +565,9 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 .kf-norm{font-size:12px;background:#e3eef8;color:var(--navy);padding:2px 8px;border-radius:3px}
 @media print{.kf-tools{display:none}.kf-u{break-inside:avoid}}
 @media (min-width:901px){.mainnav ul{gap:4px 12px}.mainnav a{font-size:13px}}
+@media (max-width:700px){
+  .nm-tab,.nm-tab tbody{display:block;width:100%}
+  .nm-tab tr{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .nm-tab td{min-width:0;overflow-wrap:anywhere}
+  .nm-tab td:nth-child(4){grid-column:1/-1}
+}
