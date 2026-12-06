@@ -35,7 +35,13 @@
   "gunneman": {
     "naam": "Reinier Gunneman",
     "rol": "Financieel adviseur en AI-trainer",
-    "bio": "Reinier Gunneman is al jaren lid van de NVHP en werkzaam in financieel advies, hypothecaire planning en echtscheidingsadvies. Hij heeft honderden adviseurs getraind in het praktisch inzetten van AI in hun dagelijkse werk."
+    "bio": "Reinier Gunneman is al jaren lid van de NVHP en werkzaam in financieel advies, hypothecaire planning en echtscheidingsadvies. Hij heeft honderden adviseurs getraind in het praktisch inzetten van AI in hun dagelijkse werk.",
+    "links": [
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/reinier-gunneman-6765544/"
+      ]
+    ]
   },
   "horsthuis": {
     "naam": "Jasper Horsthuis",
