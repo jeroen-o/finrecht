@@ -13,7 +13,26 @@
   var esc = function (s) {
     return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; });
   };
-  DATA.forEach(function (r) { r._s = norm(r.t + ' ' + r.d + ' ' + r.c + ' ' + r.u); r._t = norm(r.t); });
+  var prep = function (r) { r._s = norm(r.t + ' ' + r.d + ' ' + r.c + ' ' + r.u + ' ' + (r.k || '')); r._t = norm(r.t); };
+  DATA.forEach(prep);
+
+  // Syllabus-index (groot) pas laden bij eerste gebruik van de zoekbalk
+  var SRC = (document.currentScript && document.currentScript.src) || '';
+  var sylStatus = 0;
+  function laadSyllabus() {
+    if (sylStatus) return;
+    sylStatus = 1;
+    var sc = document.createElement('script');
+    sc.src = SRC.replace(/zoeker\.js/, 'zoekindex-syllabus.js') || 'assets/zoekindex-syllabus.js';
+    sc.async = true;
+    sc.onload = function () {
+      sylStatus = 2;
+      (window.FR_SYL || []).forEach(function (r) { prep(r); DATA.push(r); });
+      if (input.value.trim()) toon();
+    };
+    sc.onerror = function () { sylStatus = 3; };
+    document.head.appendChild(sc);
+  }
 
   function zoek(q) {
     var woorden = norm(q).split(/\s+/).filter(Boolean);
@@ -67,7 +86,7 @@
     if (!q) { sluit(); return; }
     var res = zoek(q);
     var html = '<div class="zr-kop">' + (res.length ? res.length + (res.length === 1 ? ' resultaat' : ' resultaten') : 'Geen links gevonden') +
-      ' voor “' + esc(q) + '”</div>';
+      ' voor “' + esc(q) + '”' + (sylStatus === 1 ? ' · syllabus wordt geladen…' : '') + '</div>';
     html += res.slice(0, 60).map(function (r) { return item(r, q); }).join('');
     html += '<a class="zr-alles" target="_blank" rel="noopener" href="https://www.google.com/search?q=' +
       encodeURIComponent('site:wetten.overheid.nl ' + q) + '">Zoek “' + esc(q) + '” in de volledige wetteksten op wetten.overheid.nl &rarr;</a>';
@@ -76,8 +95,9 @@
     input.setAttribute('aria-expanded', 'true');
   }
 
-  input.addEventListener('input', toon);
-  input.addEventListener('focus', function () { if (input.value.trim()) toon(); });
+  input.addEventListener('input', function () { laadSyllabus(); toon(); });
+  input.addEventListener('pointerenter', laadSyllabus);
+  input.addEventListener('focus', function () { laadSyllabus(); if (input.value.trim()) toon(); });
   input.addEventListener('keydown', function (e) {
     if (box.hidden) return;
     var items = box.querySelectorAll('.zr-item a, .zr-alles');
@@ -97,6 +117,6 @@
 
   // Oude links met ?q= ondersteunen
   var q0 = new URLSearchParams(location.search).get('q');
-  if (q0) { input.value = q0; toon(); input.focus(); }
+  if (q0) { input.value = q0; laadSyllabus(); toon(); input.focus(); }
 
 })();
