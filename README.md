@@ -6,7 +6,7 @@ Live: https://finrecht.nl (GitHub Pages, custom domain via `CNAME`).
 ## Pagina's
 - `index.html` – wettenoverzicht per rubriek
 - `alfabet.html`, `afkortingen.html`
-- `zoeken-in-alle-wetten.html` – resultaten uit alle links + Google-zoeken in wetteksten
+- `zoeken-in-alle-wetten.html` – doorverwijzing (zoeken zit nu in de zoekbalk bovenaan elke pagina)
 - `belastingplan-2027.html` – wijzigingen Belastingplan 2027 met status per maatregel
 - `disclaimer.html`
 

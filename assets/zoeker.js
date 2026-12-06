@@ -1,12 +1,10 @@
-/* FINrecht.nl – directe zoeker over alle wetten en links (geen externe diensten, geen opslag) */
+/* FINrecht.nl – zoekbalk over alle wetten en links (geen opslag, geen externe diensten nodig) */
 (function () {
   'use strict';
   var DATA = window.FR_INDEX || [];
   var form = document.getElementById('zoeker');
   var input = document.getElementById('zoeker-q');
   var box = document.getElementById('zoeker-res');
-  var lijst = document.getElementById('zoek-lijst');      // alleen op de zoekpagina
-  var status = document.getElementById('zoek-status');
   var head = document.querySelector('.site-head');
   if (!input) return;
 
@@ -53,68 +51,54 @@
     return out + (open ? '</mark>' : '');
   }
 
-  function kortUrl(u) {
-    return u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
-  }
+  var kortUrl = function (u) { return u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''); };
 
-  function item(r, q, tag) {
+  function item(r, q) {
     var ext = /^https?:/.test(r.u);
-    return '<' + tag + ' class="zr-item" role="option"><a href="' + esc(r.u) + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '>' +
+    return '<div class="zr-item" role="option"><a href="' + esc(r.u) + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '>' +
       '<span class="zr-t">' + markeer(r.t, q) + '</span>' +
-      '<span class="zr-m">' + esc(r.c) + ' · <span class="zr-u">' + markeer(kortUrl(r.u), q) + '</span></span></a></' + tag + '>';
+      '<span class="zr-m">' + esc(r.c) + ' · <span class="zr-u">' + markeer(kortUrl(r.u), q) + '</span></span></a></div>';
   }
 
   var actief = -1;
-  function toonDropdown() {
+  function sluit() { box.hidden = true; input.setAttribute('aria-expanded', 'false'); }
+  function toon() {
     var q = input.value.trim();
-    var res = zoek(q);
     actief = -1;
-    if (!q) { box.hidden = true; input.setAttribute('aria-expanded', 'false'); return; }
-    var html = res.slice(0, 8).map(function (r) { return item(r, q, 'div'); }).join('');
-    if (!res.length) html = '<div class="zr-leeg">Geen links gevonden voor “' + esc(q) + '”. Druk op Enter om in de wetteksten te zoeken.</div>';
-    html += '<a class="zr-alles" href="zoeken-in-alle-wetten.html?q=' + encodeURIComponent(q) + '">' +
-      (res.length > 8 ? 'Toon alle ' + res.length + ' resultaten' : 'Zoek ook in de wetteksten') + ' &rarr;</a>';
+    if (!q) { sluit(); return; }
+    var res = zoek(q);
+    var html = '<div class="zr-kop">' + (res.length ? res.length + (res.length === 1 ? ' resultaat' : ' resultaten') : 'Geen links gevonden') +
+      ' voor “' + esc(q) + '”</div>';
+    html += res.slice(0, 60).map(function (r) { return item(r, q); }).join('');
+    html += '<a class="zr-alles" target="_blank" rel="noopener" href="https://www.google.com/search?q=' +
+      encodeURIComponent('site:wetten.overheid.nl ' + q) + '">Zoek “' + esc(q) + '” in de volledige wetteksten op wetten.overheid.nl &rarr;</a>';
     box.innerHTML = html;
     box.hidden = false;
     input.setAttribute('aria-expanded', 'true');
   }
 
-  function toonLijst() {
-    if (!lijst) return;
-    var q = input.value.trim();
-    var res = zoek(q);
-    lijst.innerHTML = res.map(function (r) { return item(r, q, 'li'); }).join('');
-    status.textContent = !q ? 'Typ bovenaan in het zoekveld om alle wetten, afkortingen en links te doorzoeken.'
-      : res.length ? res.length + (res.length === 1 ? ' resultaat' : ' resultaten') + ' voor “' + q + '”'
-      : 'Geen links gevonden voor “' + q + '”. Bekijk hieronder de resultaten uit de wetteksten.';
-  }
-
-  input.addEventListener('input', function () { lijst ? toonLijst() : toonDropdown(); });
-  input.addEventListener('focus', function () { if (!lijst && input.value.trim()) toonDropdown(); });
+  input.addEventListener('input', toon);
+  input.addEventListener('focus', function () { if (input.value.trim()) toon(); });
   input.addEventListener('keydown', function (e) {
-    if (lijst || box.hidden) return;
+    if (box.hidden) return;
     var items = box.querySelectorAll('.zr-item a, .zr-alles');
+    if (!items.length) return;
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
       e.preventDefault();
       actief = (actief + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length;
       items.forEach(function (a, i) { a.classList.toggle('on', i === actief); });
       items[actief].scrollIntoView({ block: 'nearest' });
-    } else if (e.key === 'Enter' && actief > -1) {
-      e.preventDefault(); items[actief].click();
+    } else if (e.key === 'Enter') {
+      e.preventDefault(); items[actief > -1 ? actief : 0].click();
     } else if (e.key === 'Escape') {
-      box.hidden = true; input.setAttribute('aria-expanded', 'false');
+      sluit(); input.blur();
     }
   });
-  document.addEventListener('click', function (e) {
-    if (!form.contains(e.target)) { box.hidden = true; input.setAttribute('aria-expanded', 'false'); }
-  });
+  document.addEventListener('click', function (e) { if (!form.contains(e.target)) sluit(); });
 
-  // Zoekpagina: vraag uit de URL overnemen
-  if (lijst) {
-    var q0 = new URLSearchParams(location.search).get('q');
-    if (q0) input.value = q0;
-    toonLijst();
-  }
+  // Oude links met ?q= ondersteunen
+  var q0 = new URLSearchParams(location.search).get('q');
+  if (q0) { input.value = q0; toon(); input.focus(); }
 
   // Sticky header compacter bij scrollen
   if (head) {

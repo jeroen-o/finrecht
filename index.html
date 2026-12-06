@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700&family=Ruda:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20261206h">
+<link rel="stylesheet" href="assets/style.css?v=20261206i">
 </head>
 <body>
 <a class="skip" href="#inhoud">Naar inhoud</a>
@@ -20,18 +20,22 @@
     <label for="navtoggle" class="burger" aria-hidden="true"><span></span><span></span><span></span></label>
     <div class="head-r">
       <div class="head-top">
-        <form class="search" id="zoeker" action="zoeken-in-alle-wetten.html" method="get" role="search" autocomplete="off">
-          <input type="search" name="q" id="zoeker-q" placeholder="Zoek wet, afkorting, BWBR of link…" aria-label="Zoek in alle wetten en links" aria-autocomplete="list" aria-controls="zoeker-res" aria-expanded="false">
-          <button type="submit" aria-label="Zoeken"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3a7 7 0 015.6 11.2l5.1 5.1-1.4 1.4-5.1-5.1A7 7 0 1110 3zm0 2a5 5 0 100 10 5 5 0 000-10z"/></svg></button>
-          <div class="zoeker-res" id="zoeker-res" role="listbox" hidden></div>
-        </form>
         <a class="btn" href="https://www.hypothecairplanner.nl/adviseur/lidmaatschap/lid-worden" target="_blank" rel="noopener">Lid worden NVHP<svg class="chev" width="8" height="14" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
       </div>
-      <nav class="mainnav" aria-label="Hoofdmenu"><ul><li><a href="index.html" class="active" aria-current="page">Home</a></li><li><a href="alfabet.html">Alfabet</a></li><li><a href="afkortingen.html">Afkortingen</a></li><li><a href="zoeken-in-alle-wetten.html">Zoeken</a></li><li><a href="belastingplan-2027.html">Belastingplan 2027</a></li><li><a href="https://open.overheid.nl/documenten/c3d48c04-1009-4ffe-a54b-cebf13427ab5/file" target="_blank" rel="noopener">Wijzigingen 2026</a></li></ul></nav>
+      <nav class="mainnav" aria-label="Hoofdmenu"><ul><li><a href="index.html" class="active" aria-current="page">Home</a></li><li><a href="alfabet.html">Alfabet</a></li><li><a href="afkortingen.html">Afkortingen</a></li><li><a href="belastingplan-2027.html">Belastingplan 2027</a></li><li><a href="https://open.overheid.nl/documenten/c3d48c04-1009-4ffe-a54b-cebf13427ab5/file" target="_blank" rel="noopener">Belastingplan 2026</a></li></ul></nav>
+    </div>
+  </div>
+  <div class="zoekbalk">
+    <div class="wrap">
+      <form class="search" id="zoeker" role="search" autocomplete="off" onsubmit="return false">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3a7 7 0 015.6 11.2l5.1 5.1-1.4 1.4-5.1-5.1A7 7 0 1110 3zm0 2a5 5 0 100 10 5 5 0 000-10z"/></svg>
+        <input type="search" id="zoeker-q" placeholder="Zoek in alle wetten en links: wetnaam, afkorting, BWBR-nummer of URL…" aria-label="Zoek in alle wetten en links" aria-autocomplete="list" aria-controls="zoeker-res" aria-expanded="false">
+        <div class="zoeker-res" id="zoeker-res" role="listbox" hidden></div>
+      </form>
     </div>
   </div>
 </header>
-<div class="crumbs"><div class="wrap"><a href="https://www.hypothecairplanner.nl/adviseur" target="_blank" rel="noopener">NVHP Adviseur</a><span class="sep">/</span><span>FINrecht.nl</span></div></div>
+
 <main id="inhoud">
 <section class="band top"><div class="wrap">
 <h1>Wetten voor de financiële dienstverlening</h1>
@@ -46,7 +50,6 @@
 <div class="card wet"><span class="ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></span><h2 class="card-t">Buitenland</h2><ul><li><p><strong>Boek 10. Internationaal privaatrecht:</strong> <a target="_blank" rel="noopener" href="https://wetten.overheid.nl/BWBR0030068">BWBR0030068</a></p></li><li><p><strong>Europese Erfrechtverordening </strong><strong> - </strong><strong>650/2012</strong> <strong>:</strong> <a target="_blank" rel="noopener" href="https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32012R0650">Link naar EU-tekst</a>  <strong>of de Nederlandse</strong><a target="_blank" rel="noopener" href="https://wetten.overheid.nl/BWBR0035741">Uitvoeringswet</a>)</p></li><li><p><strong>Besluit voorkoming dubbele belasting - BES:</strong> <a target="_blank" rel="noopener" href="https://wetten.overheid.nl/BWBR0029674/2011-03-05/#Hoofdstuk1_Artikel1">BWBR0029674</a></p></li><li><p><strong>Loonheffingen, extraterritoriale werknemers; 30%-regeling:</strong> <a target="_blank" rel="noopener" href="https://wetten.overheid.nl/BWBR0033855/2013-09-12">BWBR0033855</a></p></li></ul><p><strong><br></strong><strong>OVERGANGSRECHTEN</strong></p><ul><li><p><strong>Wet aanpassing wettelijke gemeenschap van goederen</strong><strong> - </strong><strong>2012:</strong> <a target="_blank" rel="noopener" href="https://wetten.overheid.nl/BWBR0029955">BWBR0029955</a></p></li><li><p><strong>Besluit overgangsrecht transitievergoeding:</strong> <a target="_blank" rel="noopener" href="https://wetten.overheid.nl/BWBR0036595/2020-01-01">BWBR0036595</a></p></li><li><p><strong>Wet beperking gemeenschap van goederen </strong><strong>- </strong><strong>2018:</strong> <a target="_blank" rel="noopener" href="https://wetten.overheid.nl/BWBR0039474">BWBR0039474</a></p></li><li><p><strong>Wet herziening partneralimentatie </strong><strong>vanaf </strong><strong>2020:</strong> <a target="_blank" rel="noopener" href="https://wetten.overheid.nl/BWBR0042499/2020-01-01">BWBR0042499</a></p></li></ul></div>
 <div class="card wet"><span class="ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></span><h2 class="card-t">Overige info en hulpmiddelen</h2><ul><li><p><strong>Verzamelbesluit kapitaalverzekeringen, SEW en BEW: </strong><a target="_blank" rel="noopener" href="https://wetten.overheid.nl/BWBR0050034/">BWBR0050034</a></p></li><li><p><strong>Revisierente berekenen;</strong> Lees meer-&gt;</p></li><li><p><strong>Aftrek lijfrentepremie</strong><strong> berekenen;</strong> <a target="_blank" rel="noopener" href="https://www.belastingdienst.nl/wps/wcm/connect/nl/aftrek-en-kortingen/content/hulpmiddel-lijfrentepremie-2016-en-daarna">Lees meer-&gt;</a></p></li><li><p><strong>Hoeveel moet ik aflossen op mijn annuïteitenlening voor hypotheekrenteaftrek?: </strong><a target="_blank" rel="noopener" href="https://www.belastingdienst.nl/wps/wcm/connect/nl/koopwoning/content/hulpmiddel-aflossingsverplichting-annuiteitenlening-berekenen">Belastingdienst</a></p></li><li><p><strong>Jaarruimte berekenen:</strong> <a target="_blank" rel="noopener" href="https://www.belastingdienst.nl/wps/wcm/connect/nl/aftrek-en-kortingen/content/hoe-bereken-ik-mijn-jaarruimte">Belastingdienst</a></p></li><li><p><strong>Financieringslast percentages:</strong> <a target="_blank" rel="noopener" href="https://wetten.overheid.nl/BWBR0032503/#Paragraaf4">https://wetten.overheid.nl/BWBR0032503/#Paragraaf4</a> </p></li><li><p><strong>Overlevingstafel:</strong> <a target="_blank" rel="noopener" href="https://www.cbs.nl/nl-nl/cijfers/detail/70701ned">Deze is te vinden via het CBS</a></p></li><li><p><strong>Opleiding Hypothecair planner: </strong><a target="_blank" rel="noopener" href="https://www.hypothecairplanner.nl/adviseur/lidmaatschap/lid-worden">Lees meer&gt;&gt;</a></p></li><li><p><strong>Masterclasses</strong>: <a target="_blank" rel="noopener" href="https://www.hypothecairplanner.nl/adviseur/kenniscentrum/masterclasses">Bekijk alle masterclasses</a></p></li><li><p><strong>Publicaties:</strong> <a target="_blank" rel="noopener" href="https://www.hypothecairplanner.nl/adviseur/publicaties">Lees meer&gt;&gt;</a></p></li><li><p><strong>Nieuws:</strong> <a target="_blank" rel="noopener" href="https://www.hypothecairplanner.nl/adviseur/publicaties/nieuws">Lees meer&gt;&gt;</a></p></li></ul></div></div>
 <p class="note">Mis je zaken of zijn er wensen om zaken toe te voegen? Stuur een mail naar <a href="mailto:info@hypothecairplanner.nl">info@hypothecairplanner.nl</a>. Dank je wel voor je bijdrage.</p>
-<p class="c"><a class="btn-n" href="zoeken-in-alle-wetten.html">Zoek in alle wetten <span aria-hidden="true">&rarr;</span></a></p>
 </div></section>
 <section class="band">
   <div class="wrap">
@@ -102,7 +105,7 @@
   </div>
   <p class="copy">© 2026 FINrecht.nl – een initiatief van de NVHP</p>
 </footer>
-<script src="assets/zoekindex.js?v=20261206h"></script>
-<script src="assets/zoeker.js?v=20261206h"></script>
+<script src="assets/zoekindex.js?v=20261206i"></script>
+<script src="assets/zoeker.js?v=20261206i"></script>
 </body>
 </html>
