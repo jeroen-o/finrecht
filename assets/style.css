@@ -455,3 +455,4 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 .mc-dk .mc-vlg{margin-top:auto!important;padding-top:10px}
 .mc-dk .mc-vlg a{color:var(--navy);font-weight:700}
 .mc-dk-links{font-size:13px;margin:8px 0 0!important}.mc-dk-links a{color:var(--navy);font-weight:700}
+.mc-li{display:inline-flex;align-items:center;gap:4px;color:#0a66c2;font-weight:700;text-decoration:none}.mc-li:hover{text-decoration:underline}.mc-li svg{flex:none}

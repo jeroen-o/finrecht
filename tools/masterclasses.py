@@ -161,6 +161,12 @@ def dkey(naam):
     w = [slug(x) for x in naam.split() if len(x) > 2]
     return w[-1] if w else slug(naam)
 
+DOC = {k: v for k, v in json.load(open('masterclasses/docenten.json', encoding='utf-8')).items() if isinstance(v, dict)}
+LI_ICO = '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.02-3-1.83-3-1.83 0-2.1 1.43-2.1 2.9V21H9z"/></svg>'
+def linkedin(naam):
+    url = next((u for t, u in DOC.get(dkey(naam), {}).get('links', []) if 'linkedin.com' in u), '')
+    return f' · <a class="mc-li" href="{esc(url)}" target="_blank" rel="noopener" aria-label="LinkedIn van {esc(naam)}">{LI_ICO}LinkedIn</a>' if url else ''
+
 # ---- alle masterclasses ----
 kaarten = []
 for c in sorted(cur, key=lambda c: c['titel'].lower()):
@@ -171,13 +177,12 @@ for c in sorted(cur, key=lambda c: c['titel'].lower()):
   <h3 class="mc-kt">{esc(c['titel'])}</h3>
   <p class="mc-punten"><span>{esc(c.get('pe') or '1')} PE-punt NVHP</span><span>SEH {esc(c.get('seh') or 'op aanvraag')}</span><span>{prijs(c.get('prijs'))}</span></p>
   <p class="mc-oms">{esc(kort(c))}</p>
-  <div class="mc-docent">{avatar(naam) if naam else ''}<div><p class="mc-dn">{f'<a href="#docent-{dkey(naam)}">{esc(naam)}</a>' if naam else 'Docent op aanvraag'}</p><p class="mc-dl">Docent</p></div></div>
+  <div class="mc-docent">{avatar(naam) if naam else ''}<div><p class="mc-dn">{f'<a href="#docent-{dkey(naam)}">{esc(naam)}</a>' if naam else 'Docent op aanvraag'}</p><p class="mc-dl">Docent{linkedin(naam) if naam else ""}</p></div></div>
   <p class="mc-vlg">{vlg}</p>
   <p class="mc-act"><a class="btn" href="{esc(c['url'])}" target="_blank" rel="noopener">Meer informatie en inschrijven &rarr;</a></p>
 </article>''')
 
 # ---- onze docenten ----
-DOC = {k: v for k, v in json.load(open('masterclasses/docenten.json', encoding='utf-8')).items() if isinstance(v, dict)}
 groep = {}
 for c in cur:
     n = docentnaam(c)
