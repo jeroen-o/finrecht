@@ -1,1 +1,659 @@
-{"peildatum":"2026-12-06","uitspraken":[{"nummer":"2025-0001","datum":"2025-03-14","instantie":"Geschillencommissie","thema":"Zorgplicht en advies","partij":"adviseur","uitkomst":"toegewezen","titel":"Proef","feiten":"Proef feiten.","oordeel":"Proef oordeel.","lessen":["Les 1","Les 2"],"normen":["art. 7:401 BW"],"url":"https://www.kifid.nl/"},{"nummer":"2024-0002","datum":"2024-03-14","instantie":"Commissie van Beroep","thema":"Oversluiten en vergoeding","partij":"geldverstrekker","uitkomst":"afgewezen","titel":"Proef 2","feiten":"x","oordeel":"y","lessen":["z"],"normen":[],"url":"https://www.kifid.nl/"}]}
+{
+ "peildatum": "2026-12-06",
+ "uitspraken": [
+  {
+   "nummer": "2025-0906",
+   "datum": "2025-11-12",
+   "instantie": "Geschillencommissie",
+   "thema": "Zorgplicht en advies",
+   "partij": "adviseur",
+   "uitkomst": "afgewezen",
+   "titel": "Te ruim financieringscertificaat: tekortkoming, maar geen schade",
+   "feiten": "De adviseur gaf een financieringscertificaat af met een maximale leencapaciteit die bijna € 100.000 hoger lag dan wat de geldverstrekker uiteindelijk wilde lenen. Een van de aanvragers was ondernemer; de onderneming had een dalende winst en een negatief eigen vermogen. De consumenten vingen het verschil op met eigen middelen.",
+   "oordeel": "Het certificaat beloofde een zorgvuldige berekening. De adviseur had het acceptatiebeleid van de geldverstrekker (bij dalende winst telt alleen het laatste boekjaar) moeten kennen en de meest actuele cijfers moeten opvragen; hij schoot dus tekort. Omdat de consumenten ook bij een juiste berekening niet meer hadden kunnen lenen, is er geen schade en wordt de vordering afgewezen.",
+   "lessen": [
+    "Reken een maximale hypotheek of financieringscertificaat door met de inkomensmethodiek uit het actuele acceptatiebeleid van de beoogde geldverstrekker, zeker bij ondernemersinkomen.",
+    "Vraag vóór afgifte de meest recente cijfers op (eindbalans, lopend boekjaar) en noteer in het dossier welke stukken nog ontbreken.",
+    "Benoem in het certificaat de gebruikte aannames en voorbehouden; een 'met de grootste zorg berekend'-tekst verhoogt de lat."
+   ],
+   "normen": [
+    "art. 7:401 BW"
+   ],
+   "url": "https://www.kifid.nl/media/at2kwtqy/uitspraak-2025-0906-bindend.pdf",
+   "bewijs": "Uitkomst op p. 1: 'Vordering afgewezen'; r.o. 3.2 (certificaat), 3.7–3.9 (tekortkoming), 3.10–3.11 (geen schade)."
+  },
+  {
+   "nummer": "2025-0042",
+   "datum": "2025-06-18",
+   "instantie": "Commissie van Beroep",
+   "thema": "Zorgplicht en advies",
+   "partij": "adviseur",
+   "uitkomst": "gedeeltelijk toegewezen",
+   "titel": "Gebrekkig adviestraject zonder bewezen schade: groter deel advieskosten terug",
+   "feiten": "Een consument verving via de adviseur haar bestaande hypotheek door een nieuwe lening. Zij stelde dat het advies te laat was vastgelegd, niet passend was, dat zij geen alternatieven kon vergelijken en dat niet over arbeidsongeschiktheid was geadviseerd. De Geschillencommissie kende een beperkt bedrag toe; de consument ging in beroep.",
+   "oordeel": "De Commissie van Beroep vond het traject op meerdere punten gebrekkig: onvolledige inventarisatie (onder meer woning, echtscheiding, huwelijkse staat, pensioen), geen inzage in alternatieven ondanks verzoek, te weinig aandacht voor life events en geen analyse en advies over een AOV vóór het sluiten (een standaardmail achteraf volstaat niet). Omdat niet aannemelijk werd dat een passender en gunstiger advies mogelijk was, volgt geen schadevergoeding, maar wel teruggave van een groter deel van de advies- en bemiddelingskosten en het klachtgeld.",
+   "lessen": [
+    "Inventariseer volledig en leg de stukken vast, ook over echtscheiding, huwelijkse staat en pensioen.",
+    "Laat alternatieven (andere aanbieders, rentemiddeling) concreet zien als de klant daarom vraagt, zodat die zelf kan vergelijken.",
+    "Breng werkloosheid, arbeidsongeschiktheid en pensioen met scenario's in beeld en adviseer over een AOV vóór het sluiten van de hypotheek.",
+    "Ook zonder aantoonbare schade kan een gebrekkig proces leiden tot (gedeeltelijke) terugbetaling van de advieskosten."
+   ],
+   "normen": [
+    "art. 7:401 BW"
+   ],
+   "url": "https://www.kifid.nl/media/0hclnz3z/uitspraak-2025-0042-bindend.pdf",
+   "bewijs": "Uitkomst: 'Beroep ten dele gegrond'; r.o. 5.4–5.8 en beslissing (6): uitspraak GC van 29 november 2024 deels vernietigd, hoger bedrag aan kosten plus klachtgeld."
+  },
+  {
+   "nummer": "2025-0830",
+   "datum": "2025-10-22",
+   "instantie": "Geschillencommissie",
+   "thema": "Zorgplicht en advies",
+   "partij": "adviseur",
+   "uitkomst": "afgewezen",
+   "titel": "Termijn financieringsvoorbehoud bewaken blijft taak van de adviseur",
+   "feiten": "Het financieringsvoorbehoud was op verzoek van de consumenten al twee keer verlengd. Door onduidelijke communicatie van de adviseur (onder meer een kort appbericht) dachten zij dat de aanvraag rond was; de termijn verliep zonder waarschuwing en de aanvraag werd daarna afgewezen. Het tekort werd met een onderhandse lening opgevangen.",
+   "oordeel": "Volgens vaste lijn moet de adviseur de termijn van het financieringsvoorbehoud bewaken, waarschuwen als die bijna verloopt en wijzen op de risico's van verlopen en van inroepen. Dat de consumenten het voorbehoud kenden, doet daar niet aan af: tekortkoming. Een vermogensnadeel door de fout kwam echter niet vast te staan (de aangegane lening zelf is geen schade); de vordering wordt afgewezen.",
+   "lessen": [
+    "Registreer elke voorbehoudtermijn in dossier of CRM en waarschuw de klant schriftelijk vóór afloop, ook als je eerder al hebt verlengd.",
+    "Communiceer de status ondubbelzinnig: 'aanvraag ingediend' is iets anders dan 'goedgekeurd' of 'rond'.",
+    "Bespreek bij naderende afloop expliciet de keuze tussen verlengen, inroepen of doorzetten, met de risico's van elke optie."
+   ],
+   "normen": [
+    "art. 7:401 BW"
+   ],
+   "url": "https://www.kifid.nl/media/sexn0mo1/uitspraak-2025-0830.pdf",
+   "bewijs": "Uitkomst: 'Vordering afgewezen'; r.o. 3.3 (vaste lijn financieringsvoorbehoud, met verwijzingen naar eerdere uitspraken), 3.5–3.6 (schadevergelijking)."
+  },
+  {
+   "nummer": "2025-0328",
+   "datum": "2025-04-23",
+   "instantie": "Geschillencommissie",
+   "thema": "Zorgplicht en advies",
+   "partij": "adviseur",
+   "uitkomst": "toegewezen",
+   "titel": "Zonder gespreksnotities verliest de adviseur het bewijsdebat",
+   "feiten": "Een consument die wilde 'downsizen' stelde dat de adviseur in het eerste gesprek had gezegd dat financiering geen probleem zou zijn; een financiering op basis van alleen haar (pensioen)inkomen bleek niet haalbaar. De adviseur betwistte dat, maar leverde ondanks verzoek van Kifid geen gespreksnotities en geen dupliek.",
+   "oordeel": "Op de adviseur rust een verzwaarde motiveringsplicht over wat in gesprekken is besproken, omdat die informatie in zijn domein ligt. Zonder onderbouwing volgde de commissie de lezing van de consument: de adviseur had de mogelijkheden goed in kaart moeten brengen en moeten waarschuwen voor een aanvraag met weinig kans van slagen. De commissie kende een schadevergoeding van bijna € 1.000 toe.",
+   "lessen": [
+    "Maak van elk gesprek, ook het oriëntatiegesprek, gedateerde notities over wat over haalbaarheid is gezegd.",
+    "Doe geen haalbaarheidsuitspraken zonder berekening; benoem een voorlegdossier (bijv. pensioeninkomen) direct als onzeker en leg dat schriftelijk vast.",
+    "Lever in een Kifid-procedure je dossierstukken volledig aan; stilzitten werkt tegen je."
+   ],
+   "normen": [
+    "art. 7:401 BW",
+    "verzwaarde motiveringsplicht"
+   ],
+   "url": "https://www.kifid.nl/media/xsfchn3c/uitspraak-2025-0328-bindend.pdf",
+   "bewijs": "Uitkomst: 'Vordering toegewezen'; r.o. 3.2–3.4 (maatstaf en verzwaarde motiveringsplicht); beslissing: vergoeding van een bedrag onder € 1.000."
+  },
+  {
+   "nummer": "2026-0800",
+   "datum": "2026-08-14",
+   "instantie": "Geschillencommissie",
+   "thema": "Zorgplicht en advies",
+   "partij": "adviseur",
+   "uitkomst": "toegewezen",
+   "titel": "Verkeerde verkoopwaarde, overbruggingslasten en geen AOV-advies: helft advieskosten terug",
+   "feiten": "Bij de aankoop van een nieuwe woning rekende de adviseur met een verkoopwaarde van de oude woning die € 100.000 te hoog was, gaf onjuiste informatie over de maandlasten van de overbruggingshypotheek en adviseerde niet over een arbeidsongeschiktheidsverzekering. De consumenten konden de financiering toch aangaan en vorderden de helft van de advieskosten terug.",
+   "oordeel": "De adviseur voerde alleen aan dat de fout geen financiële gevolgen had en weersprak de overige verwijten niet inhoudelijk; dat het AOV-advies niet was gegeven stond vast. Gelet op zijn verzwaarde motiveringsplicht achtte de commissie de klacht gegrond en wees de gevorderde vergoeding van de helft van de advieskosten toe.",
+   "lessen": [
+    "Controleer invoergegevens zoals de verkoopwaarde vóórdat de klant op basis van je advies een koopbeslissing neemt.",
+    "Geef bij overbrugging een juiste, schriftelijke opstelling van de dubbele maandlasten.",
+    "Behandel het AOV-advies vóór het passeren en volg een gemiste afspraak zelf actief op.",
+    "Ook als de klant geen financiële schade lijdt, kan gebrekkige dienstverlening tot terugbetaling van advieskosten leiden."
+   ],
+   "normen": [
+    "art. 7:401 BW",
+    "verzwaarde motiveringsplicht"
+   ],
+   "url": "https://www.kifid.nl/media/r5jb4gum/uitspraak-2026-0800-bindend.pdf",
+   "bewijs": "Uitkomst: 'Vordering toegewezen'; samenvatting en r.o. 3.1–3.6; beslissing: vergoeding van een bedrag onder € 1.000 (50% advieskosten)."
+  },
+  {
+   "nummer": "2024-0231B",
+   "datum": "2024-07-26",
+   "instantie": "Geschillencommissie",
+   "thema": "Zorgplicht en advies",
+   "partij": "adviseur",
+   "uitkomst": "gedeeltelijk toegewezen",
+   "titel": "Overbruggingskrediet zonder buffer: risico's onvoldoende toegelicht",
+   "feiten": "Consumenten zonder eigen vermogen kregen een overbruggingskrediet geadviseerd, waarbij ook de lasten van de overbrugging werden meegefinancierd. De risico's verwezenlijkten zich en zij konden hun woonlasten niet meer betalen.",
+   "oordeel": "In tussenuitspraak 2024-0231A oordeelde de commissie dat de adviseur onvoldoende had gewezen op de risico's van het overbruggingskrediet en van de financieringsconstructie. In de einduitspraak moest de adviseur de advieskosten met wettelijke rente terugbetalen. De rente over het overbruggingskrediet kwam niet voor zijn rekening: die zorgplichtschending lag vooral bij de geldverstrekker, die in een parallelle zaak al was veroordeeld.",
+   "lessen": [
+    "Toets of de klant de risico's van overbrugging kan dragen (vertraagde verkoop, lagere opbrengst, rentestijging); zonder buffer is extra terughoudendheid nodig.",
+    "Leg de risico's en het scenario 'woning niet tijdig verkocht' schriftelijk vast en bespreek wat er gebeurt als meegefinancierde lasten op zijn.",
+    "Weeg de actuele en redelijkerwijs te verwachten situatie gedurende de looptijd mee, zoals ook de Hypotheekrichtlijn vraagt."
+   ],
+   "normen": [
+    "art. 7:400 lid 1 BW",
+    "art. 7:401 BW",
+    "art. 22 lid 3 Richtlijn 2014/17/EU"
+   ],
+   "url": "https://www.kifid.nl/media/revfic1c/einduitspraak-2024-0231b-bindend-pdf.pdf",
+   "bewijs": "Einduitspraak: uitkomst 'Vordering (gedeeltelijk) toegewezen', r.o. 3.1–3.3 en 4.1. Tussenuitspraak 2024-0231A (15-03-2024), r.o. 3.5–3.7: https://www.kifid.nl/media/wszlmyqg/tussenuitspraak-2024-0231a-bindend-pdf.pdf. Titel op kifid.nl vermeldt '2024-00231B', PDF-tekst '2024-0231B'."
+  },
+  {
+   "nummer": "2025-0026",
+   "datum": "2025-03-28",
+   "instantie": "Commissie van Beroep",
+   "thema": "Zorgplicht en advies",
+   "partij": "adviseur",
+   "uitkomst": "afgewezen",
+   "titel": "Variabele rente op overbrugging: klant moet stukken van de geldverstrekker ook lezen",
+   "feiten": "Een consument verweet de adviseur dat hij haar niet had gewezen op de maandelijks variabele rente van het overbruggingskrediet en op de plicht dat krediet binnen twee jaar af te lossen. De Geschillencommissie wees de vordering af; de consument ging in beroep.",
+   "oordeel": "Ook als wordt aangenomen dat de adviseur niet expliciet op de variabele rente en het risico daarvan wees, mocht hij aannemen dat de consument de informatie van de geldverstrekker had gelezen, waarin voldoende indringende waarschuwingen stonden. Hetzelfde gold voor de aflostermijn. De consument had die stukken niet geraadpleegd; beroep ongegrond.",
+   "lessen": [
+    "Bespreek de kernvoorwaarden van een overbruggingskrediet (rentetype, rentevaste periode, maximale looptijd) toch altijd expliciet en leg dat vast; in deze zaak redde de documentatie van de geldverstrekker de adviseur.",
+    "Wijs de klant aantoonbaar op renteaanbod en offerte en vraag om bevestiging dat die zijn gelezen.",
+    "Verwacht niet dat een erkenning 'niet gewaarschuwd' altijd zonder gevolgen blijft: het hangt af van de kwaliteit van de overige informatie."
+   ],
+   "normen": [
+    "art. 7:401 BW"
+   ],
+   "url": "https://www.kifid.nl/media/jvcl2faf/uitspraak-2025-0026-pdf.pdf",
+   "bewijs": "Uitkomst: 'Beroep ongegrond'; samenvatting en r.o. 5.3–5.4; beslissing (6)."
+  },
+  {
+   "nummer": "2026-0873",
+   "datum": "2026-09-03",
+   "instantie": "Geschillencommissie",
+   "thema": "Aflossingsvrij en renteaanpassing",
+   "partij": "geldverstrekker",
+   "uitkomst": "afgewezen",
+   "titel": "Hogere rente voor aflossingsvrij deel bij nieuwe rentevaste periode toegestaan",
+   "feiten": "Een consument had sinds 2006 een aflossingsvrije hypotheek. Voor een nieuwe rentevaste periode bood de geldverstrekker een tarief dat ongeveer 0,3 procentpunt hoger lag dan voor een annuïtaire lening. Bij het afsluiten bestond dat verschil niet.",
+   "oordeel": "Er was niet afgesproken dat beide hypotheekvormen altijd hetzelfde tarief zouden hebben. De geldverstrekker heeft beleidsvrijheid bij het vaststellen van tarieven voor een nieuwe rentevaste periode, alleen begrensd door misbruik, wet- en regelgeving of onaanvaardbaarheid naar redelijkheid en billijkheid. Gelijke tarieven in 2006 zijn daarvoor onvoldoende; afgewezen.",
+   "lessen": [
+    "Houd bij renteherziening van oude aflossingsvrije delen rekening met een tariefopslag ten opzichte van annuïtair.",
+    "Reken het alternatief door: (gedeeltelijk) omzetten naar een aflossende vorm of extra aflossen, en de gevolgen voor de maandlast.",
+    "Manage verwachtingen: historische tariefgelijkheid geeft geen recht op dezelfde behandeling."
+   ],
+   "normen": [
+    "beleidsvrijheid aanbieder",
+    "redelijkheid en billijkheid (art. 6:248 lid 2 BW)"
+   ],
+   "url": "https://www.kifid.nl/media/1dilhvwf/uitspraak-2026-0873-bindend.pdf",
+   "bewijs": "Uitkomst: 'Vordering afgewezen'; r.o. 3.1–3.3. De uitspraak formuleert de maatstaf zonder artikelnummer."
+  },
+  {
+   "nummer": "2025-0919",
+   "datum": "2025-11-18",
+   "instantie": "Geschillencommissie",
+   "thema": "Aflossingsvrij en renteaanpassing",
+   "partij": "geldverstrekker",
+   "uitkomst": "gedeeltelijk toegewezen",
+   "titel": "Opzegging aflossingsvrije lening: eerder bevestigde einddatum gaat voor",
+   "feiten": "De geldverstrekker zegde een aflossingsvrije lening op per een datum ruim dertig jaar vooruit, omdat zij wilde stoppen met aflossingsvrije leningen zonder einddatum. Na een eerdere klacht had zij de consumenten echter in 2020 en 2021 schriftelijk een einddatum in 2099 bevestigd.",
+   "oordeel": "Partijen waren een einddatum overeengekomen; het argument dat die alleen administratief was, ging niet op en een eventuele fout komt voor rekening van de geldverstrekker. Omdat er dus geen sprake was van een lening zonder einddatum, kon de opzeggingsgrond niet worden gebruikt. De geldverstrekker moest de oorspronkelijke einddatum herstellen (niet-bindend advies).",
+   "lessen": [
+    "Controleer bij oude aflossingsvrije leningen de contractuele einddatum én alle latere schriftelijke bevestigingen; bewaar die in het dossier.",
+    "Bespreek bij leningen zonder (duidelijke) einddatum het risico van opzegging en maak tijdig een aflos- of herfinancieringsplan.",
+    "Een schriftelijke bevestiging van de geldverstrekker kan doorslaggevend zijn: vraag die op bij twijfel."
+   ],
+   "normen": [
+    "uitleg en binding aan schriftelijk bevestigde afspraken"
+   ],
+   "url": "https://www.kifid.nl/media/c5bbylaq/uitspraak-2025-0919.pdf",
+   "bewijs": "Uitkomst: 'Vordering (gedeeltelijk) toegewezen'; r.o. 3.1–3.3 en beslissing."
+  },
+  {
+   "nummer": "2025-0301",
+   "datum": "2025-04-14",
+   "instantie": "Geschillencommissie",
+   "thema": "Aflossingsvrij en renteaanpassing",
+   "partij": "geldverstrekker",
+   "uitkomst": "afgewezen",
+   "titel": "Risico-opslag: initiatief om lagere LTV aan te tonen ligt bij de klant",
+   "feiten": "Een consument betaalde een risico-opslag op basis van de verhouding tussen lening en woningwaarde. Hij toonde in 2024 een hogere woningwaarde aan en wilde verlaging met terugwerkende kracht. De geldverstrekker verlaagt sinds 2019 automatisch, maar alleen op basis van de bij haar bekende woningwaarde.",
+   "oordeel": "De geldverstrekker hoeft niet actief te informeren naar een gestegen woningwaarde; het initiatief ligt bij de klant, die uit de verstrekte informatie van die mogelijkheid kon weten. De informatie op de website was niet misleidend en verlaging met terugwerkende kracht is niet verplicht; afgewezen.",
+   "lessen": [
+    "Wijs klanten actief op de mogelijkheid om met een (her)waardering in een lagere risicoklasse te komen; de geldverstrekker doet dat niet vanzelf.",
+    "Weeg de kosten van een taxatie of desktopwaardering af tegen de renteverlaging en wacht niet: verlaging werkt in de regel niet terug.",
+    "Leg in je dienstverlening vast of je dit periodiek controleert (zie ook uitspraak 2024-1105)."
+   ],
+   "normen": [
+    "informatieplicht geldverstrekker"
+   ],
+   "url": "https://www.kifid.nl/media/y1eldzz3/uitspraak-2025-0301.pdf",
+   "bewijs": "Uitkomst: 'Vordering afgewezen'; samenvatting en r.o. 3.1–3.2."
+  },
+  {
+   "nummer": "2024-1105",
+   "datum": "2024-12-13",
+   "instantie": "Geschillencommissie",
+   "thema": "Aflossingsvrij en renteaanpassing",
+   "partij": "adviseur",
+   "uitkomst": "afgewezen",
+   "titel": "Geen plicht om risicoklassen te bewaken zonder nazorgafspraak",
+   "feiten": "Consumenten verweten de adviseur dat hij bij het afsluiten in 2017 niet had uitgelegd dat hun rente afhing van een risicoklasse, en dat hij hen later niet had gewezen op een mogelijk lagere klasse.",
+   "oordeel": "De risicoklassen stonden in de algemene voorwaarden van de geldverstrekker; de zorgplicht gaat niet zo ver dat de adviseur die altijd mondeling toelicht, tenzij de klant ernaar vraagt of de omstandigheden daartoe aanleiding geven. De wettelijke nazorgplicht is alleen een informatieplicht en verplicht niet tot het bewaken van de schuld-marktwaardeverhouding; zonder contractuele nazorgafspraak bestond die plicht niet.",
+   "lessen": [
+    "Leg in opdracht en dienstverleningsdocument scherp vast of nazorg (periodieke check van rente, risicoklasse, LTV) onderdeel is van je dienstverlening.",
+    "Bied je een serviceabonnement aan, voer de afgesproken controles dan ook aantoonbaar uit.",
+    "Beantwoord vragen van klanten over risicoklassen wel volledig en leg dat vast."
+   ],
+   "normen": [
+    "art. 7:401 BW",
+    "art. 4:20 lid 3 Wft"
+   ],
+   "url": "https://www.kifid.nl/media/foafrry1/uitspraak-2024-1105-pdf.pdf",
+   "bewijs": "Uitkomst: 'Vordering afgewezen'; r.o. 3.3–3.5 (geen mondelinge toelichting vereist), 3.6–3.8 (wettelijke vs. contractuele nazorgplicht)."
+  },
+  {
+   "nummer": "2023-0048",
+   "datum": "2023-01-18",
+   "instantie": "Geschillencommissie",
+   "thema": "Oversluiten en vergoeding",
+   "partij": "adviseur",
+   "uitkomst": "gedeeltelijk toegewezen",
+   "titel": "Boeterente in oversluitadvies fors te laag ingeschat",
+   "feiten": "Bij een oversluitadvies ging de adviseur uit van een vergoeding voor vervroegde aflossing die minder dan de helft was van het werkelijke bedrag (verschil orde € 35.000). Voor de consumenten was juist van belang hoeveel geld na het oversluiten vrij zou komen.",
+   "oordeel": "Een substantiële afwijking in de geschatte boeterente is een toerekenbare tekortkoming. De schade was niet exact vast te stellen omdat die afhing van hypothetische keuzes; de commissie schatte de schade naar redelijkheid op basis van goede en kwade kansen en kende een beperkt bedrag (orde € 4.000) plus kosten van rechtsbijstand toe.",
+   "lessen": [
+    "Vraag bij elk oversluitadvies een (voorlopige) aflosnota op bij de huidige geldverstrekker in plaats van zelf te schatten.",
+    "Vermeld in het adviesrapport de berekening van de vergoeding met bron en datum.",
+    "Maak de netto-opbrengst van het oversluiten inzichtelijk, inclusief alle kosten."
+   ],
+   "normen": [
+    "art. 7:401 BW"
+   ],
+   "url": "https://www.kifid.nl/media/uqjld1eo/uitspraak-2023-0048-pdf.pdf",
+   "bewijs": "Uitkomst: 'Vordering (gedeeltelijk) toegewezen'; r.o. 3.1–3.3 (tekortkoming), 3.5 e.v. (schatting schade); beslissing."
+  },
+  {
+   "nummer": "2026-0205",
+   "datum": "2026-03-02",
+   "instantie": "Geschillencommissie",
+   "thema": "Oversluiten en vergoeding",
+   "partij": "adviseur",
+   "uitkomst": "gedeeltelijk toegewezen",
+   "titel": "Controleer bij oversluiten de offerte op fiscale splitsing van het oude leningdeel",
+   "feiten": "Voor een relatief kleine verhoging werd de lening via de adviseur bij een andere geldverstrekker overgesloten tegen een hogere rente. In de offerte was het oude, al jaren lopende leningdeel niet gesplitst van het nieuwe deel, waardoor de lening niet aan de aflossingseis voor renteaftrek voldeed; dit werd later hersteld.",
+   "oordeel": "De klacht over het oversluiten zelf faalde: de consumenten tekenden een offerte met een duidelijk tarief en bewezen niet dat verhoging bij de oude geldverstrekker mogelijk was. De adviseur had als deskundige de offerte wel moeten controleren op de fiscale gevolgen. Renteaftrekschade bleek niet, maar de adviseur moest een deel van de advieskosten, de herstelkosten van een nieuwe adviseur en de splitsingskosten vergoeden.",
+   "lessen": [
+    "Controleer elke offerte op de juiste opbouw van leningdelen en de fiscale status (aflossingseis, bestaande eigenwoningschuld).",
+    "Leg vast waarom oversluiten nodig is als een kleine verhoging tot een hogere rente over de hele lening leidt.",
+    "Een tekortkoming kan leiden tot vergoeding van herstelkosten van een andere adviseur, ook als de fiscale schade uitblijft."
+   ],
+   "normen": [
+    "art. 7:400 lid 1 BW",
+    "art. 7:401 BW",
+    "art. 3:119c Wet IB 2001",
+    "art. 150 Rv (bewijslast)"
+   ],
+   "url": "https://www.kifid.nl/media/4xsfenrz/uitspraak-2026-0205.pdf",
+   "bewijs": "Uitkomst: 'Vordering gedeeltelijk toegewezen'; r.o. 3.4–3.6 (oversluiten), 3.7–3.11 (offertecontrole, vergoedingen); beslissing."
+  },
+  {
+   "nummer": "2025-0705",
+   "datum": "2025-09-04",
+   "instantie": "Geschillencommissie",
+   "thema": "Oversluiten en vergoeding",
+   "partij": "geldverstrekker",
+   "uitkomst": "afgewezen",
+   "titel": "Voorlopige aflosnota is geen garantie voor de vergoeding bij oversluiten",
+   "feiten": "Een consument wilde oversluiten en kreeg van de geldverstrekker een voorlopige berekening van de vergoeding voor vervroegde aflossing. De definitieve vergoeding viel hoger uit; hij vorderde het verschil en vond dat de vergoeding direct definitief had moeten worden vastgesteld.",
+   "oordeel": "De vergoeding mag niet hoger zijn dan het financiële nadeel van de geldverstrekker; volgens de AFM-leidraad wordt de vergelijkingsrente vastgesteld rond de afgesproken aflosdatum (uiterlijk vijf werkdagen ervoor). Een definitieve aflosnota volgt pas als de aflosdatum vaststaat; eerdere vaststelling zou daarmee kunnen botsen. Geen schending van wet of zorgplicht; afgewezen.",
+   "lessen": [
+    "Presenteer een voorlopige aflosnota als indicatie en reken een scenario met een lagere vergelijkingsrente door.",
+    "Spreek de aflosdatum tijdig af en vraag dan pas de definitieve nota op.",
+    "Neem in het oversluitrapport op dat de vergoeding kan stijgen als de rente daalt vóór de aflosdatum."
+   ],
+   "normen": [
+    "art. 7:127 lid 3 BW",
+    "AFM-leidraad vergoeding vervroegde aflossing (april 2023)"
+   ],
+   "url": "https://www.kifid.nl/media/hbgfigkn/uitspraak-2025-0705-bindend.pdf",
+   "bewijs": "Uitkomst: 'Vorderingen afgewezen'; r.o. 3.2–3.5. De uitspraak verwijst ook naar een BGfo-artikel, afwisselend aangeduid als 83c lid 2 en 81c lid 2; daarom niet in 'normen' opgenomen."
+  },
+  {
+   "nummer": "2025-1020",
+   "datum": "2025-12-18",
+   "instantie": "Geschillencommissie",
+   "thema": "Verzekeringen bij hypotheek",
+   "partij": "adviseur",
+   "uitkomst": "gedeeltelijk toegewezen",
+   "titel": "ORV op leven partner nooit afgesloten: adviseur aansprakelijk, kwart eigen schuld",
+   "feiten": "Bij een nieuwe hypotheek in 2019 werd de oude lening met de bijbehorende ORV beëindigd. De consument en haar partner gaven door een nieuwe ORV op het leven van de partner te willen (met een lager verzekerd bedrag dan geadviseerd), maar de adviseur heeft die niet bemiddeld. Toen de partner overleed, bleek er geen dekking te zijn; de consument had een uitgebreid servicepakket afgenomen.",
+   "oordeel": "Het beroep op de klachtplicht faalde, omdat die ziet op een gebrekkige en niet op een uitgebleven prestatie. De zorgplicht vergt voortdurende bemoeienis: de adviseur had de wens moeten uitvoeren en moeten nagaan of het advies was opgevolgd, zeker gezien het servicepakket. Omdat de consument zelf ook niet had gecontroleerd of de verzekering tot stand kwam, bleef een kwart van de schade voor haar rekening (niet-bindend advies).",
+   "lessen": [
+    "Sluit het dossier pas af als alle geadviseerde verzekeringen aantoonbaar zijn ingegaan (polis ontvangen en gecontroleerd).",
+    "Let bij oversluiten op het vervallen van gekoppelde ORV's en regel de nieuwe dekking vóór het passeren.",
+    "Voer de periodieke controles uit die je in een servicepakket of dienstverleningsdocument belooft.",
+    "Laat de klant schriftelijk bevestigen als die een geadviseerde verzekering niet (of met een lager bedrag) wil."
+   ],
+   "normen": [
+    "art. 7:400 lid 1 BW",
+    "art. 7:401 BW",
+    "art. 6:89 BW"
+   ],
+   "url": "https://www.kifid.nl/media/dceffilt/uitspraak-2025-1020.pdf",
+   "bewijs": "Uitkomst: 'Vordering deels toegewezen'; r.o. 2.1–2.6 (feiten), 3.2 (klachtplicht), 3.5–3.7 (zorgplicht), 3.8 (kwart eigen rekening)."
+  },
+  {
+   "nummer": "2026-0038",
+   "datum": "2026-07-06",
+   "instantie": "Commissie van Beroep",
+   "thema": "Verzekeringen bij hypotheek",
+   "partij": "adviseur",
+   "uitkomst": "gedeeltelijk toegewezen",
+   "titel": "'We kijken zelf nog even' is geen afwijzing van het ORV-advies",
+   "feiten": "De tussenpersoon adviseerde een aanvullende ORV voor het overlijdensrisico van de echtgenoot; volgens het voorlopige rapport volgde de klant dat advies. Na een mail dat het echtpaar zelf nog even ging kijken, vermeldde het definitieve rapport zonder verder contact dat het advies niet werd opgevolgd. Na het overlijden van de echtgenoot was er geen aanvullende dekking.",
+   "oordeel": "Uit de mail mocht de tussenpersoon niet afleiden dat de klant afzag van de verzekering, hooguit dat zij naar alternatieven keek. De wijzigingen in het definitieve rapport hadden geen basis in communicatie met de klant, en een algemene vragenlijst over betalingsproblemen ging niet specifiek over overlijden. De Commissie van Beroep bevestigde de uitspraak van de Geschillencommissie: schadevergoeding, met een deel voor rekening van de consument.",
+   "lessen": [
+    "Vraag door bij een vage reactie op een verzekeringsadvies en leg de definitieve keuze van de klant expliciet en gedateerd vast.",
+    "Wijzig nooit conclusies in een adviesrapport zonder aantoonbaar contact met de klant.",
+    "Een algemene risicovragenlijst vervangt geen specifiek gesprek per risico (overlijden, arbeidsongeschiktheid, werkloosheid)."
+   ],
+   "normen": [
+    "art. 7:401 BW",
+    "art. 6:89 BW"
+   ],
+   "url": "https://www.kifid.nl/media/z1mbdw0h/uitspraak-2026-0038.pdf",
+   "bewijs": "Samenvatting en r.o. 4.2–4.4; beslissing 5.1: bevestiging GC-uitspraak van 2 december 2025 (GC 2025-0958). Let op: kopregel PDF vermeldt 'Beroep deels gegrond', terwijl de beslissing de GC-uitspraak bevestigt; 'gedeeltelijk toegewezen' ziet op de vordering van de consument."
+  },
+  {
+   "nummer": "2025-0049",
+   "datum": "2025-07-08",
+   "instantie": "Commissie van Beroep",
+   "thema": "Inkomen, pensioen en scheiding",
+   "partij": "adviseur",
+   "uitkomst": "gedeeltelijk toegewezen",
+   "titel": "Naderende pensioendatum over het hoofd gezien: fout, schade grotendeels niet causaal",
+   "feiten": "De adviseur hield bij de offerteaanvraag geen rekening met de naderende pensioendatum van een van de aanvragers. Pas na het verstrijken van het financieringsvoorbehoud bleek het gewenste bedrag niet haalbaar; ontbinden zou boetes kosten, dus zetten de consumenten de koop door met een fors bedrag aan eigen geld (orde € 85.000).",
+   "oordeel": "De fout stond vast: zonder fout hadden de consumenten de koop tijdig kunnen ontbinden. Voor de opgevoerde schadeposten ontbrak echter, op één kleine post na, causaal verband met de tekortkoming. De Commissie van Beroep bevestigde de Geschillencommissie grotendeels en kende een klein bedrag toe.",
+   "lessen": [
+    "Controleer bij elke aanvraag de leeftijd van alle aanvragers en reken het inkomen na pensioendatum door volgens de normen van de geldverstrekker.",
+    "Doe die toets vóór het verstrijken van het financieringsvoorbehoud en stem de aanvraag daarop af.",
+    "Bespreek tijdig dat een naderend pensioen tot een lager maximum kan leiden en leg alternatieven vast."
+   ],
+   "normen": [
+    "art. 7:401 BW",
+    "causaal verband"
+   ],
+   "url": "https://www.kifid.nl/media/b4unakif/uitspraak-2025-0049-bindend.pdf",
+   "bewijs": "Samenvatting en r.o. 5.2–5.4; beslissing 8.1–8.2 (klein bedrag, overigens bevestiging GC). Uitkomst kopregel: 'Beroep ten dele gegrond'."
+  },
+  {
+   "nummer": "2026-1186",
+   "datum": "2026-11-19",
+   "instantie": "Geschillencommissie",
+   "thema": "Inkomen, pensioen en scheiding",
+   "partij": "adviseur",
+   "uitkomst": "gedeeltelijk toegewezen",
+   "titel": "Scheiding met convenanttermijn: obstakels in de aanvraag direct melden",
+   "feiten": "Een consument wilde na zijn echtscheiding de woning overnemen; volgens het convenant moest de overdracht binnen zes maanden plaatsvinden. De adviseur ging ervan uit dat de geldverstrekker een starterslening als eigenwoningschuld zou zien, maar die zag haar als consumptieve verplichting. Het traject liep maanden uit en de termijn werd niet gehaald.",
+   "oordeel": "Van de adviseur mag worden verwacht dat hij relevante termijnen bewaakt en de klant tijdig informeert over obstakels en mogelijke oplossingen. Dat deed hij niet, dus schoot hij tekort. Veel schadeposten waren niet toewijsbaar; een beperkt bedrag (orde enkele honderden euro's) werd toegekend.",
+   "lessen": [
+    "Neem termijnen uit een echtscheidingsconvenant op als harde planning in het dossier.",
+    "Toets vooraf hoe de geldverstrekker bijkomende leningen (zoals startersleningen) beoordeelt.",
+    "Informeer de klant direct en schriftelijk over obstakels en alternatieven, ook terwijl je nog met de geldverstrekker overlegt."
+   ],
+   "normen": [
+    "art. 7:401 BW"
+   ],
+   "url": "https://www.kifid.nl/media/szvdlnqk/uitspraak-2026-1186-bindend.pdf",
+   "bewijs": "Uitkomst: 'Vordering gedeeltelijk toegewezen'; r.o. 3.1–3.3; beslissing: bedrag onder € 1.000."
+  },
+  {
+   "nummer": "2024-0040",
+   "datum": "2024-01-16",
+   "instantie": "Geschillencommissie",
+   "thema": "Inkomen, pensioen en scheiding",
+   "partij": "adviseur",
+   "uitkomst": "gedeeltelijk toegewezen",
+   "titel": "Meeneemregeling na relatiebreuk: actueel acceptatiekader raadplegen",
+   "feiten": "Na een relatiebreuk adviseerde de adviseur op basis van de veronderstelling dat beide ex-partners ieder de helft van de rente van de oude lening konden meenemen. Kort voor de overdracht bleek dat slechts één van hen dat mocht. De consument nam uiteindelijk de helft mee en compenseerde zijn ex-partner vrijwillig.",
+   "oordeel": "Het advies was onvolledig en dus onjuist: de adviseur had het acceptatiekader van de geldverstrekker op het moment van de nieuwe aanvraag moeten raadplegen; vertrouwen op onjuiste informatie van de geldverstrekker komt voor zijn risico. De vrijwillige compensatie aan de ex-partner was niet verhaalbaar, de schade door het verloren deel van het renterecht wel, plus een korting op de advieskosten (niet-bindend advies).",
+   "lessen": [
+    "Toets bij gebruik van een meeneemregeling na scheiding de acceptatievoorwaarden die gelden bij de nieuwe aanvraag, niet alleen de oude leningvoorwaarden.",
+    "Laat de geldverstrekker de meeneemmogelijkheid schriftelijk bevestigen.",
+    "Betrek financiële afspraken tussen ex-partners in je advies en scenario's."
+   ],
+   "normen": [
+    "art. 7:401 BW"
+   ],
+   "url": "https://www.kifid.nl/media/4cmpw4it/uitspraak-2024-0040-pdf.pdf",
+   "bewijs": "Uitkomst: 'Vordering gedeeltelijk toegewezen'; samenvatting en r.o. 3.3–3.6. Niet te verwarren met CvB 2024-0040."
+  },
+  {
+   "nummer": "2026-0261",
+   "datum": "2026-03-16",
+   "instantie": "Geschillencommissie",
+   "thema": "Kosten en beloning",
+   "partij": "adviseur",
+   "uitkomst": "gedeeltelijk toegewezen",
+   "titel": "Forse kostenverhoging tijdens traject moet expliciet met de klant besproken",
+   "feiten": "In de ondertekende financieringsopzet stonden advies- en bemiddelingskosten van samen ruim € 2.000; uiteindelijk werd bijna het dubbele gefactureerd. De algemene voorwaarden stonden doorberekening toe, met een ontbindingsrecht bij een verhoging van 10% of meer.",
+   "oordeel": "Niet kwam vast te staan dat de adviseur de klant expliciet op de verhoging had gewezen: gespreksnotities ontbraken en de latere handtekening onder de offerte van de geldverstrekker was onvoldoende. Daarmee schond hij zijn zorgplicht en moest hij de verhoging vergoeden; de overige klachten waren ongegrond.",
+   "lessen": [
+    "Maak vooraf heldere prijsafspraken en laat elke wijziging schriftelijk door de klant accorderen.",
+    "Wijs bij een prijsverhoging actief op een contractueel ontbindingsrecht.",
+    "Een getekende offerte van de geldverstrekker geldt niet als akkoord met jouw kosten."
+   ],
+   "normen": [
+    "art. 7:401 BW"
+   ],
+   "url": "https://www.kifid.nl/media/5cmngbso/uitspraak-2026-0261-bindend.pdf",
+   "bewijs": "Uitkomst: 'Vordering (gedeeltelijk) toegewezen'; r.o. 3.3 (kostenverhoging); beslissing."
+  },
+  {
+   "nummer": "2025-0572",
+   "datum": "2025-07-18",
+   "instantie": "Geschillencommissie",
+   "thema": "Kosten en beloning",
+   "partij": "adviseur",
+   "uitkomst": "toegewezen",
+   "titel": "Eigen annuleringsbeding: geen advieskosten als offerte en akkoord ontbreken",
+   "feiten": "De consumenten stopten met de adviseur voordat er een offerte van de bank of een geaccordeerd adviesrapport was. De adviseur factureerde toch advieskosten; volgens het annuleringsbeding in zijn opdracht was in die situatie niets verschuldigd.",
+   "oordeel": "Van de wettelijke regeling van redelijk loon bij voortijdige beëindiging mag ten gunste van de consument worden afgeweken. Het beding was duidelijk en het beroep erop was niet onaanvaardbaar naar redelijkheid en billijkheid, ook niet omdat bepaalde registraties niet waren gemeld; de commissie is daarin terughoudend. De nota vervalt.",
+   "lessen": [
+    "Formuleer annuleringsbepalingen precies en factureer alleen wat het beding toelaat.",
+    "Leg mijlpalen (ontvangen offerte, akkoord adviesrapport) gedateerd vast, omdat die je recht op vergoeding bepalen.",
+    "Reken er niet op dat redelijkheid en billijkheid een helder beding in je eigen voorwaarden opzij zetten."
+   ],
+   "normen": [
+    "art. 7:411 BW",
+    "art. 7:413 lid 2 BW",
+    "art. 6:248 lid 2 BW"
+   ],
+   "url": "https://www.kifid.nl/media/zd3ju2pk/uitspraak-2025-0572-bindend.pdf",
+   "bewijs": "Uitkomst: 'Vordering toegewezen'; r.o. 3.2–3.4; beslissing."
+  },
+  {
+   "nummer": "2025-0970",
+   "datum": "2025-12-05",
+   "instantie": "Geschillencommissie",
+   "thema": "Kosten en beloning",
+   "partij": "geldverstrekker",
+   "uitkomst": "afgewezen",
+   "titel": "Geldverstrekker mag advies verplicht stellen bij ontslag uit hoofdelijkheid",
+   "feiten": "Een consument wilde zijn lening verhogen en zijn ex-partner laten ontslaan uit de hoofdelijke aansprakelijkheid zonder advies (execution only). De geldverstrekker stelde advies verplicht en bracht advieskosten in rekening.",
+   "oordeel": "Het ging om een substantiële wijziging en het behoort tot de contractsvrijheid van de geldverstrekker om advies verplicht te stellen. Dat is niet onredelijk: de consument wordt alleen aansprakelijk, en de geldverstrekker moet de kredietwaardigheid toetsen en informeren over de financiële en fiscale gevolgen. De advieskosten hoeven niet terug.",
+   "lessen": [
+    "Houd er bij scheidingsdossiers rekening mee dat geldverstrekkers advies eisen bij ontslag uit hoofdelijkheid; neem dat op in de kostenbegroting.",
+    "Leg in het rapport de financiële en fiscale gevolgen vast van het alleen voortzetten van de lening.",
+    "Wees vooraf transparant over de kosten van het advies- en bemiddelingstraject."
+   ],
+   "normen": [
+    "art. 4:23 Wft",
+    "contractsvrijheid aanbieder"
+   ],
+   "url": "https://www.kifid.nl/media/tm1dyw55/uitspraak-2025-0970-bindend.pdf",
+   "bewijs": "Uitkomst: 'Vordering afgewezen'; r.o. 3.1–3.3."
+  },
+  {
+   "nummer": "2024-0335",
+   "datum": "2024-04-19",
+   "instantie": "Geschillencommissie",
+   "thema": "Verjaring en termijnen",
+   "partij": "adviseur",
+   "uitkomst": "afgewezen",
+   "titel": "Anderhalf jaar wachten met klagen over rentekeuze: klachtplicht geschonden",
+   "feiten": "Na een adviesgesprek in november 2021 kozen gepensioneerde consumenten voor één jaar rentevast; tien jaar vast was ongeveer 1% duurder. Na de rentestijging klaagden zij pas in juni 2023 bij de adviseur.",
+   "oordeel": "De consumenten protesteerden niet binnen bekwame tijd. Bij de belangenafweging woog mee dat zij hun wens naar langjarige zekerheid en hun twijfels destijds niet kenbaar hadden gemaakt. Het beroep op de klachtplicht slaagde, waardoor de klacht niet inhoudelijk werd beoordeeld.",
+   "lessen": [
+    "Leg de rentevastkeuze, de alternatieven met het renteverschil en de risicobereidheid van de klant schriftelijk vast.",
+    "Vraag expliciet naar de behoefte aan zekerheid over de maandlast, zeker bij gepensioneerden.",
+    "Bij een late klacht kan een beroep op de klachtplicht slagen, maar dat vergt een belangenafweging (zoals bewijsnadeel)."
+   ],
+   "normen": [
+    "art. 6:89 BW"
+   ],
+   "url": "https://www.kifid.nl/media/ijuhztqq/uitspraak-2024-0335-pdf.pdf",
+   "bewijs": "Uitkomst: 'Vordering afgewezen'; r.o. 3.2–3.5 (klachtplicht)."
+  },
+  {
+   "nummer": "2023-0276",
+   "datum": "2023-04-05",
+   "instantie": "Geschillencommissie",
+   "thema": "Verjaring en termijnen",
+   "partij": "geldverstrekker",
+   "uitkomst": "afgewezen",
+   "titel": "Claim te veel betaalde risico-opslag na jaren verjaard",
+   "feiten": "Een consument stelde in 2008 een taxatierapport te hebben ingediend en vond dat de geldverstrekker de risico-opslag toen had moeten laten vervallen. De geldverstrekker betwistte het rapport te hebben ontvangen.",
+   "oordeel": "De vordering tot schadevergoeding was verjaard: de termijn van vijf jaar loopt vanaf daadwerkelijke bekendheid met schade en aansprakelijke partij. Ten overvloede overwoog de commissie dat de consument ook niet had bewezen dat het rapport was verstuurd.",
+   "lessen": [
+    "Dien taxatierapporten voor renteverlaging aantoonbaar in (portaal, ontvangstbevestiging) en controleer of de opslag daarna is aangepast.",
+    "Bewaar het bewijs van indiening in het klantdossier.",
+    "Wijs klanten erop dat schadeclaims vijf jaar na bekendheid met schade en aansprakelijke partij verjaren."
+   ],
+   "normen": [
+    "art. 3:310 lid 1 BW",
+    "art. 3:307 lid 1 BW"
+   ],
+   "url": "https://www.kifid.nl/media/clcg4ewa/uitspraak-2023-0276.pdf",
+   "bewijs": "Uitkomst: 'Vordering afgewezen'; r.o. 3.2–3.3 (verjaring) en overweging ten overvloede over bewijs."
+  },
+  {
+   "nummer": "2023-0353",
+   "datum": "2023-05-05",
+   "instantie": "Geschillencommissie",
+   "thema": "Aanvraag, acceptatie en NHG",
+   "partij": "adviseur",
+   "uitkomst": "afgewezen",
+   "titel": "Ten onrechte NHG geadviseerd: geen schade omdat NHG nooit haalbaar was",
+   "feiten": "De adviseur adviseerde een hypotheek met NHG, terwijl de kostengrens met de plannen van de consument (aankoop plus verbouwing) werd overschreden; hij erkende de fout. De consument vorderde het renteverschil en schade omdat hij zijn plannen op het advies had afgestemd.",
+   "oordeel": "Het renteverschil is geen schade: bij een juist advies was NHG evenmin mogelijk geweest. Voor de overige schade ontbrak een feitelijke grondslag, omdat de consument niet kon aangeven wat hij anders zou hebben gedaan. De vordering werd afgewezen.",
+   "lessen": [
+    "Toets de NHG-kostengrens op het totale plan (aankoop, verbouwing, kosten) vóór het advies en leg de toets vast.",
+    "Schade wordt bepaald door vergelijking met de situatie bij een juist advies; een gemist voordeel dat nooit haalbaar was, telt niet.",
+    "Corrigeer een fout direct en schriftelijk, zodat de klant zijn plannen tijdig kan aanpassen."
+   ],
+   "normen": [
+    "art. 6:74 BW",
+    "art. 6:98 BW"
+   ],
+   "url": "https://www.kifid.nl/media/cppfhm3a/uitspraak-2023-0353-bindend.pdf",
+   "bewijs": "Uitkomst: 'Vordering afgewezen'; r.o. 3.1–3.4."
+  },
+  {
+   "nummer": "2024-0458",
+   "datum": "2024-05-31",
+   "instantie": "Geschillencommissie",
+   "thema": "Aanvraag, acceptatie en NHG",
+   "partij": "geldverstrekker",
+   "uitkomst": "afgewezen",
+   "titel": "Getekende offerte niet geüpload: termijnbewaking ligt bij de adviseur",
+   "feiten": "De adviseur nam ten onrechte aan dat een digitaal ondertekende offerte automatisch bij de bank terechtkwam; de offerte werd niet geüpload en de tekentermijn verliep. De consumenten verweten de bank dat zij geen waarschuwing had gestuurd.",
+   "oordeel": "De bank had intermediairs voldoende geïnformeerd over de nieuwe ondertekenwerkwijze. Zij was niet verplicht te waarschuwen dat de tekentermijn bijna verliep; zo'n signaal is een onverplichte service en het is vooral aan de adviseur om termijnen te bewaken. Afgewezen.",
+   "lessen": [
+    "Ken de werkwijze per geldverstrekker: digitaal ondertekenen is niet hetzelfde als aanleveren.",
+    "Bewaak tekentermijnen zelf en vertrouw niet op een herinnering van de geldverstrekker.",
+    "Controleer na het aanleveren de status in het portaal van de geldverstrekker."
+   ],
+   "normen": [
+    "zorgplicht geldverstrekker (geen waarschuwingsplicht)"
+   ],
+   "url": "https://www.kifid.nl/media/50ooy50a/uitspraak-2024-0458-bindend-pdf.pdf",
+   "bewijs": "Uitkomst: 'Vordering afgewezen'; r.o. 3.1–3.5."
+  },
+  {
+   "nummer": "2024-0040",
+   "datum": "2024-06-05",
+   "instantie": "Commissie van Beroep",
+   "thema": "Aanvraag, acceptatie en NHG",
+   "partij": "adviseur",
+   "uitkomst": "gedeeltelijk toegewezen",
+   "titel": "Renteaanbod laten verlopen: adviseur vergoedt kansschade",
+   "feiten": "De adviseur stuurde het getekende renteaanbod niet tijdig door aan de bank en herinnerde de consumenten niet vóór de deadline aan nog aan te leveren stukken; het aanbod verviel. De Geschillencommissie wees af omdat niet vaststond dat een bindende offerte zou zijn uitgebracht.",
+   "oordeel": "De Commissie van Beroep paste het leerstuk van kansschade toe: de adviseur ontnam de consumenten een reële kans op een offerte conform het renteaanbod, geschat op 50%. In einduitspraak 2024-0073 werd de schade, rekening houdend met de contante waarde van rentelasten en renteaftrek, begroot op circa € 9.000.",
+   "lessen": [
+    "Stuur een getekend renteaanbod direct door en controleer de ontvangst.",
+    "Houd per dossier een documentenlijst met deadlines bij en herinner de klant tijdig.",
+    "Ook als onzeker is of de offerte er was gekomen, kun je aansprakelijk zijn voor het verlies van een kans."
+   ],
+   "normen": [
+    "art. 7:401 BW",
+    "kansschade (HR 21 december 2012, ECLI:NL:HR:2012:BX7491)"
+   ],
+   "url": "https://www.kifid.nl/media/r03gd2ku/uitspraak-2024-0040-pdf-2.pdf",
+   "bewijs": "CvB-tussenuitspraak: samenvatting en r.o. 5.2 (kans 50%); uitkomst 'Beroep gegrond'. Einduitspraak CvB 2024-0073 (07-10-2024): adviseur veroordeeld tot circa € 9.000 plus beroepsbijdrage. Niet te verwarren met GC 2024-0040."
+  },
+  {
+   "nummer": "2026-0595",
+   "datum": "2026-06-23",
+   "instantie": "Geschillencommissie",
+   "thema": "Bouwdepot en duurzaamheid",
+   "partij": "adviseur",
+   "uitkomst": "gedeeltelijk toegewezen",
+   "titel": "Klant wilde geen bouwdepot: onjuiste toezegging kost deel van de vergoeding",
+   "feiten": "Een consument wilde haar hypotheek verhogen zonder bouwdepot en meldde dat vanaf het eerste contact. De adviseur deelde na contact met de geldverstrekker mee dat dat kon, maar de geldverstrekker stelde uiteindelijk toch een bouwdepot verplicht. De consument accepteerde de offerte niet; de adviseur factureerde zijn werk.",
+   "oordeel": "De adviseur communiceerde onvoldoende zorgvuldig en de consument mocht op zijn informatie vertrouwen. Omdat hij wel werk had verricht, werd zijn advies- en bemiddelingsvergoeding gematigd tot € 500; de kosten van de desktoptaxatie bleven voor rekening van de consument.",
+   "lessen": [
+    "Laat een kernwens (zoals 'geen bouwdepot') schriftelijk door de geldverstrekker bevestigen voordat de klant de opdracht tekent.",
+    "Benoem voorbehouden bij informele toezeggingen van de geldverstrekker.",
+    "Leg de uitgangspunten van de klant vast in de opdracht; die bepalen of je advies passend is."
+   ],
+   "normen": [
+    "art. 7:401 BW"
+   ],
+   "url": "https://www.kifid.nl/media/olfiokdc/uitspraak-2026-0595-bindend.pdf",
+   "bewijs": "Uitkomst: 'Vordering (gedeeltelijk) toegewezen'; r.o. 3.1–3.4; beslissing (vergoeding gematigd tot € 500)."
+  },
+  {
+   "nummer": "2025-1030",
+   "datum": "2025-12-19",
+   "instantie": "Geschillencommissie",
+   "thema": "Bouwdepot en duurzaamheid",
+   "partij": "adviseur",
+   "uitkomst": "afgewezen",
+   "titel": "Extra lening voor dubbele lasten belandde in bouwdepot: onvoldoende uitgelegd",
+   "feiten": "Consumenten leenden een extra bedrag (orde € 15.000) om de dubbele lasten tijdens de bouw te dragen en dachten dat dit aan hen werd uitbetaald. Het bedrag werd aan het bouwdepot toegevoegd, waaruit alleen de rente werd betaald; de aflossing moesten zij uit eigen middelen voldoen.",
+   "oordeel": "De adviseur had beter moeten uitleggen hoe het extra bedrag werkte en schoot daarin tekort. De aflossingen zijn echter geen schade: de schuld daalt evenveel, zodat het vermogen gelijk blijft. Dat kan anders zijn bij betalingsproblemen, maar daarvan was geen sprake; afgewezen.",
+   "lessen": [
+    "Leg uit hoe een bouwdepot rente en aflossing verrekent en wat tijdens de bouw uit eigen middelen moet worden betaald.",
+    "Maak een maandlastenoverzicht per bouwfase, inclusief dubbele lasten.",
+    "Controleer in de offerte waar extra leenbedragen terechtkomen."
+   ],
+   "normen": [
+    "art. 7:401 BW"
+   ],
+   "url": "https://www.kifid.nl/media/poenzcyf/uitspraak-2025-1030.pdf",
+   "bewijs": "Uitkomst: 'Vordering afgewezen'; r.o. 3.2–3.4."
+  },
+  {
+   "nummer": "2024-0772",
+   "datum": "2024-09-09",
+   "instantie": "Geschillencommissie",
+   "thema": "Bouwdepot en duurzaamheid",
+   "partij": "geldverstrekker",
+   "uitkomst": "afgewezen",
+   "titel": "Duurzaamheidskorting ingevoerd na offerte-acceptatie: geen meldplicht",
+   "feiten": "Een consument accepteerde na advies van de bank (als adviseur en geldverstrekker) begin maart 2019 een offerte. Enkele weken later, nog vóór het passeren, voerde de bank een duurzaamheidskorting voor nieuwe leningen in. De consument verweet de bank hem daar niet over te hebben geïnformeerd.",
+   "oordeel": "De korting bestond niet ten tijde van het advies en de totstandkoming van de overeenkomst. De bank hoefde als adviseur de consument niet uit eigen beweging te informeren en hoefde als geldverstrekker geen wijziging van de lening aan te bieden; dat volgt niet uit overeenkomst, wet of zorgplicht. Afgewezen.",
+   "lessen": [
+    "Een meldplicht ontbreekt, maar let tussen acceptatie en passeren op nieuwe kortingen; tijdig signaleren levert klantwaarde op.",
+    "Controleer bij elk advies het energielabel en de beschikbare duurzaamheidskortingen of -budgetten.",
+    "Bespreek of een offerte vóór het passeren nog kan worden aangepast als de voorwaarden gunstiger worden."
+   ],
+   "normen": [
+    "art. 7:401 BW",
+    "bijzondere zorgplicht bank"
+   ],
+   "url": "https://www.kifid.nl/media/dicgl4iy/uitspraak-2024-0772-bindend-pdf.pdf",
+   "bewijs": "Uitkomst: 'Vorderingen afgewezen'; r.o. 3.1–3.6."
+  }
+ ]
+}

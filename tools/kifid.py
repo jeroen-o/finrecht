@@ -30,7 +30,7 @@ UITKOMST = {'toegewezen': ('ok', 'Klacht toegewezen'), 'gedeeltelijk toegewezen'
 
 
 def esc(s):
-    return html.escape(str(s), quote=True)
+    return html.escape(str(s), quote=True).replace('€ ', '€\u00a0')
 
 
 def datum_nl(d):
@@ -84,7 +84,7 @@ idx_items = []
 for t in themas:
     kaarten = []
     for u in [u for u in U if u['thema'] == t]:
-        uid = 'u-' + slug(u['nummer'])
+        uid = ('cvb-' if u['instantie'].startswith('Commissie van Beroep') else 'gc-') + slug(u['nummer'])
         cls, lbl = UITKOMST.get(u['uitkomst'], ('nb', u['uitkomst']))
         lessen = ''.join(f'<li>{esc(l)}</li>' for l in u.get('lessen', []))
         normen = ''.join(f'<span class="kf-norm">{esc(n)}</span>' for n in u.get('normen', []))

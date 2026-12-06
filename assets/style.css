@@ -550,7 +550,7 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 #kf-filter{flex:1 1 240px;max-width:420px}
 #kf-uitk{padding-right:28px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23234765' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 10px center}
 .kf-teller{font-size:13px;color:var(--muted);margin:8px 0 0}
-.card.kf{scroll-margin-top:16px}
+.card.kf,.kf-u,.card.nm{scroll-margin-top:170px}
 .kf-u{border-top:1px solid #edf0f2;padding:16px 0 4px;scroll-margin-top:16px}
 .kf-u:first-of-type{border-top:0}
 .kf-meta{font-size:13px;color:var(--muted);margin:0 0 4px}
