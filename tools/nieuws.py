@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """FINrecht.nl – NVHP Nieuws generator.
 
+Redactienorm: per week (publicatiedatum) minimaal 4 en maximaal 8 berichten;
+het script meldt afwijkingen.
+
 Bouwt uit nieuws/artikelen.json:
   - nvhp-nieuws.html            (overzicht, per week gegroepeerd, nieuwste eerst)
   - nieuws-<slug>.html           (één pagina per artikel)
@@ -163,6 +166,21 @@ for (j, w), lijst in sorted(weken.items(), reverse=True):
     n = len(lijst)
     blokken.append(f'<section class="nw-week" id="{wid}" aria-labelledby="{wid}-t"><h2 class="sec-title" id="{wid}-t">Week {w} <span class="nw-wk-dat">{weekbereik(j, w)} · {n} {"bericht" if n == 1 else "berichten"}</span></h2><div class="nw-grid">{items}</div></section>')
     weeknav.append(f'<a href="#{wid}">Week {w}<span> ({n})</span></a>')
+# ---- norm: 4 t/m 8 berichten per week (lopende week alleen max. 8) ----
+MIN_WEEK, MAX_WEEK = 4, 8
+huidige = dt.date.today().isocalendar()[:2]
+if weken:
+    eerste = dt.date.fromisocalendar(*min(weken), 1)
+    d0 = eerste
+    while d0 <= dt.date.today():
+        k = tuple(d0.isocalendar()[:2])
+        if k not in weken and k != tuple(huidige):
+            print(f'LET OP: week {k[1]}-{k[0]} heeft 0 berichten (norm {MIN_WEEK}–{MAX_WEEK})')
+        d0 += dt.timedelta(days=7)
+for (j, w), lijst in sorted(weken.items()):
+    n = len(lijst)
+    if n > MAX_WEEK or (n < MIN_WEEK and (j, w) != tuple(huidige)):
+        print(f'LET OP: week {w}-{j} heeft {n} berichten (norm {MIN_WEEK}–{MAX_WEEK})')
 weeknav_html = '<nav class="nw-weeknav" aria-label="Spring naar week"><span class="nw-wn-l">Weken:</span>' + ''.join(weeknav) + '</nav>'
 cats = sorted({a['categorie'] for a in arts})
 filt = '<div class="nw-filter" role="group" aria-label="Filter op onderwerp"><button type="button" class="on" data-cat="">Alles</button>' + \
