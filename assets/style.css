@@ -424,3 +424,18 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 }
 @media print{.mc-banner{display:none}}
 .mcb-item[hidden]{display:none}
+/* Masterclasses filter */
+.mc-filter{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px 12px;align-items:end;background:var(--grey);border-radius:4px;padding:14px;margin:0 0 6px}
+.mc-filter label{display:flex;flex-direction:column;gap:4px;min-width:0}
+.mc-filter label span{font:700 11.5px/1 var(--body);color:var(--navy);text-transform:uppercase;letter-spacing:.04em}
+.mc-filter select{width:100%;font:14px/1.2 var(--body);color:var(--navy);border:1px solid #cfdde6;border-radius:3px;background:#fff;padding:8px 6px}
+.mc-filter select:focus{outline:2px solid var(--mint);outline-offset:1px}
+.mc-f-acties{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.mc-f-tel{font-size:13px;color:#5a6d7c}
+.mc-f-reset{font:700 12.5px/1 var(--body);background:#fff;color:var(--navy);border:1px solid #cfdde6;border-radius:3px;padding:8px 12px;cursor:pointer}
+.mc-f-reset:hover{background:var(--navy);color:#fff}
+.mc-f-leeg{margin:14px 0 0;font-size:14px;color:#5a6d7c}
+.mc-sessie[hidden],.mc-lijst[hidden],.mc-maand[hidden]{display:none}
+@media (max-width:960px){.mc-filter{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.mc-filter{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.mc-filter{display:none}}

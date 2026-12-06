@@ -118,7 +118,8 @@ for (j, m), lijst in per_maand.items():
         plek = '<span class="mc-tag vol">Vol</span>' if vol else (
             f'<span class="mc-tag bijna">Nog {r["plaatsen"]} {"plek" if r["plaatsen"] == 1 else "plekken"}</span>' if r['plaatsen'] <= 3
             else f'<span class="mc-tag ok">{r["plaatsen"]} plekken</span>')
-        items += f'''<li class="mc-sessie{' is-vol' if vol else ''}">
+        status = 'vol' if vol else ('bijna' if r['plaatsen'] <= 3 else 'vrij')
+        items += f'''<li class="mc-sessie{' is-vol' if vol else ''}" data-datum="{d.isoformat()}" data-loc="{esc(r['locatie'])}" data-docent="{esc(naam)}" data-status="{status}" data-begin="{r['begin']}" data-eind="{r['eind']}">
   <div class="mc-dag"><span class="d">{d.day}</span><span class="m">{MAANDEN[d.month - 1][:3]}</span></div>
   <div class="mc-info"><a class="mc-t" href="#{slug(c['titel'])}">{esc(c['titel'])}</a>
     <p class="mc-meta">{lbl} · {r['begin']}–{r['eind']} · {esc(r['locatie'])} · {esc(naam)}</p></div>
@@ -126,6 +127,34 @@ for (j, m), lijst in per_maand.items():
     <a class="mc-btn" href="{esc(c['url'])}" target="_blank" rel="noopener">{'Bekijk' if vol else 'Inschrijven'}</a></div>
 </li>'''
     rows.append(f'<h3 class="mc-maand">{MAANDEN[m - 1].capitalize()} {j}</h3><ul class="mc-lijst">{items}</ul>')
+def opties(waarden, alle, lbl=lambda x: x):
+    return f'<option value="">{alle}</option>' + ''.join(f'<option value="{esc(v)}">{esc(lbl(v))}</option>' for v in waarden)
+def dlabel(iso):
+    x = dt.date.fromisoformat(iso)
+    return f'{DAGEN[x.weekday()][:2]} {x.day} {MAANDEN[x.month - 1][:3]} {x.year}'
+_rs = [(s[0], s[3], s[4]) for s in sessies]
+_doc = lambda c, r: re.sub(r'\s+Trainer en Opleider$', '', r['docent']) if r.get('docent') else docentnaam(c)
+FILTER = f'''<form class="mc-filter" id="mc-filter" onsubmit="return false" aria-label="Masterclasses filteren">
+  <label><span>Datum</span><select data-f="datum">{opties(sorted({d.isoformat() for d, c, r in _rs}), 'Alle data', dlabel)}</select></label>
+  <label><span>Locatie</span><select data-f="loc">{opties(sorted({r['locatie'] for d, c, r in _rs}, key=str.lower), 'Alle locaties')}</select></label>
+  <label><span>Docent</span><select data-f="docent">{opties(sorted({_doc(c, r) for d, c, r in _rs}, key=str.lower), 'Alle docenten')}</select></label>
+  <label><span>Beschikbaarheid</span><select data-f="status"><option value="">Alles</option><option value="beschikbaar">Nog plek</option><option value="vrij">Ruim plek (4+)</option><option value="bijna">Bijna vol (1–3)</option><option value="vol">Vol</option></select></label>
+  <label><span>Begintijd</span><select data-f="begin">{opties(sorted({r['begin'] for d, c, r in _rs}), 'Alle tijden')}</select></label>
+  <label><span>Eindtijd</span><select data-f="eind">{opties(sorted({r['eind'] for d, c, r in _rs}), 'Alle tijden')}</select></label>
+  <div class="mc-f-acties"><span class="mc-f-tel" id="mc-f-tel" aria-live="polite"></span><button type="reset" class="mc-f-reset">Wis filters</button></div>
+</form>
+<p class="mc-f-leeg" id="mc-f-leeg" hidden>Geen masterclasses gevonden met deze selectie.</p>'''
+FILTER_JS = '''<script>
+(function(){var f=document.getElementById('mc-filter');if(!f)return;var sel=f.querySelectorAll('select'),rij=document.querySelectorAll('.mc-sessie'),
+tel=document.getElementById('mc-f-tel'),leeg=document.getElementById('mc-f-leeg');
+function pas(){var w={};sel.forEach(function(s){w[s.getAttribute('data-f')]=s.value});var n=0;
+rij.forEach(function(r){var ok=true;for(var k in w){if(!w[k])continue;var v=r.getAttribute('data-'+k);
+if(k==='status'&&w[k]==='beschikbaar'){if(v==='vol')ok=false}else if(v!==w[k])ok=false}r.hidden=!ok;if(ok)n++});
+document.querySelectorAll('.mc-lijst').forEach(function(u){var z=!!u.querySelector('.mc-sessie:not([hidden])');u.hidden=!z;var h=u.previousElementSibling;if(h&&h.classList.contains('mc-maand'))h.hidden=!z});
+tel.textContent=n+' van '+rij.length+' masterclasses';leeg.hidden=n>0}
+sel.forEach(function(s){s.addEventListener('change',pas)});f.addEventListener('reset',function(){setTimeout(pas,0)});
+var q=new URLSearchParams(location.search);sel.forEach(function(s){var v=q.get(s.getAttribute('data-f'));if(v)s.value=v});pas();})();
+</script>'''
 planning = ''.join(rows) if rows else '<p>Er zijn op dit moment geen geplande data bekend. Kijk op het <a href="https://mc.hypothecairplanner.nl/" target="_blank" rel="noopener">opleidingsportaal</a>.</p>'
 
 # ---- alle masterclasses ----
@@ -148,7 +177,8 @@ body = f'''<h1>Masterclasses</h1>
 <div class="intro-box"><p class="kicker">Permanente educatie</p><p>De masterclasses van de NVHP houden de kennis en vaardigheden van de Erkend Hypothecair Planner op peil. Om de titel in 2027 te mogen blijven voeren, volg je in 2026 minimaal drie verschillende masterclasses.</p><p class="meta">Bijgewerkt: {opg.day} {MAANDEN[opg.month - 1]} {opg.year} · {len(sessies)} geplande data · {len(cur)} masterclasses</p></div>
 <div class="status-bar" role="note"><p><strong>Let op:</strong> beschikbaarheid en data wijzigen dagelijks. Inschrijven gaat altijd via het <a href="https://mc.hypothecairplanner.nl/" target="_blank" rel="noopener">NVHP-opleidingsportaal</a>; NVHP-leden kunnen daar inloggen.</p></div>
 <div class="card"><span class="ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></span><h2 class="card-t">Aankomende masterclasses</h2>
-{planning}</div>
+{FILTER if rows else ''}{planning}</div>
+{FILTER_JS if rows else ''}
 <h2 class="sec-title mc-alle">Alle masterclasses</h2>
 <div class="mc-grid">{''.join(kaarten)}</div>'''
 
