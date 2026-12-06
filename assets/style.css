@@ -163,8 +163,13 @@ h4{font:700 20px/1.25 var(--head);text-transform:uppercase;color:var(--navy);mar
   .btn{white-space:normal}
 }
 @media print{
-  .site-head,.hero,.crumbs,.site-foot,.slogan,.band.light{display:none}
-  .wet-card{background:none;padding:0}
+  .head-r,.burger,.navtoggle,.hero,.crumbs,.site-foot,.band.light,.skip,.btn{display:none!important}
+  .logo img{width:180px}
+  .band{padding:16px 0}
+  .slogan{padding:16px 20px;margin:12px 0 20px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .wet-grid{columns:1}
+  .wet-card{background:none;padding:0;margin-bottom:12px}
+  a{color:#000}
 }
 .nw{white-space:nowrap}
 .search-card table.gsc-search-box,.search-card td.gsc-input{width:100%}
