@@ -1,5 +1,5 @@
 {
- "toelichting": "Bron voor NVHP Nieuws. Elke week 10 nieuwe artikelen toevoegen met dezelfde 'editie'-datum (maandag van die week). Daarna: python3 tools/nieuws.py",
+ "toelichting": "Bron voor NVHP Nieuws. Norm: per week (publicatiedatum) minimaal 4 en maximaal 10 berichten; 'editie' = datum van de update. Daarna: python3 tools/nieuws.py",
  "artikelen": [
   {
    "slug": "2026-12-06-provisieverbod-uitbestedingsvergoeding-nazorg",
@@ -500,7 +500,7 @@
    "slug": "2026-12-06-afm-genai-financiele-keuzes",
    "editie": "2026-12-06",
    "volgorde": 15,
-   "datum": "2026-12-06",
+   "datum": "2026-11-23",
    "categorie": "Toezicht",
    "titel": "AFM: één op de zeven Nederlanders gebruikt generatieve AI bij financiële zaken",
    "lead": "De AFM onderzocht de invloed van generatieve AI op financiële keuzes van consumenten. Ongeveer één op de zeven Nederlanders gebruikte het afgelopen jaar GenAI voor hulp bij financiële zaken; de AFM benadrukt kritisch en verstandig gebruik.",
@@ -518,6 +518,579 @@
     [
      "AFM – Onderzoek naar GenAI en financiële keuzes van consumenten",
      "https://www.afm.nl/nl-nl/sector/actueel/2026/nov/pb-gen-ai-keuzes-consumenten"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-zesmaandsgoedkeuring-eigenwoningreserve",
+   "editie": "2026-12-06",
+   "volgorde": 1,
+   "datum": "2026-10-29",
+   "categorie": "Kennisgroepen Belastingdienst",
+   "titel": "Kennisgroep: zesmaandsgoedkeuring verbouwingslening en eigenwoningreserve lopen niet gelijk op",
+   "lead": "De Kennisgroep onroerende zaken heeft uitgelegd hoe de zesmaandsgoedkeuring voor verbouwingsleningen samenvalt met een eigenwoningreserve. Voor de maximale eigenwoningschuld telt het volledige verbouwingsbedrag, voor de afname van de reserve alleen wat in het jaar echt is uitgegeven.",
+   "bronnaam": "Kennisgroepen Belastingdienst, 29 oktober 2026 (KG:051:2026:5)",
+   "tekst": [
+    "In standpunt KG:051:2026:5 behandelt de Kennisgroep een klant die na verkoop van zijn vorige woning een eigenwoningreserve heeft, een nieuwe woning koopt en daarna een verbouwing van € 80.000 met een lening financiert. Een deel van de kosten (€ 30.000) valt in het jaar van de lening, de rest (€ 50.000) begin volgend jaar, maar binnen zes maanden na het afsluiten van de lening. Na de aankoop resteert een eigenwoningreserve van € 50.000.",
+    "Voor de eigenwoningschuld mag op grond van de zesmaandsgoedkeuring uit het besluit van 10 juni 2010 het hele geleende bedrag als verbouwingsschuld worden aangemerkt, mits aan het oogmerkvereiste is voldaan. De maximale eigenwoningschuld komt in het voorbeeld uit op € 30.000 (verbouwingskosten minus eigenwoningreserve); het overige deel van de lening is een box 3-schuld.",
+    "Voor de eigenwoningreserve werkt het anders: die daalt alleen met de verbouwingskosten die in het betreffende kalenderjaar daadwerkelijk zijn gemaakt. In het voorbeeld zakt de reserve in jaar 1 van € 50.000 naar € 20.000 en in jaar 2 naar nihil. De goedkeuring geldt dus voor de schuld, niet voor de reserve."
+   ],
+   "adviseur": [
+    "Leg bij verbouwingen na verkoop met overwaarde de planning van de uitgaven per kalenderjaar vast; die bepaalt het verloop van de eigenwoningreserve.",
+    "Splits de verbouwingslening vooraf in een box 1- en een box 3-deel als er een eigenwoningreserve resteert, en licht dat in het adviesrapport toe.",
+    "Controleer dat de lening ook aan de overige voorwaarden van art. 3.119a Wet IB 2001 voldoet (o.a. aflossingseis) voordat u op aftrek rekent.",
+    "Bewaar facturen en betaaldata: die onderbouwen zowel de zesmaandstermijn als de afname van de reserve."
+   ],
+   "compliance": "Standpunt van de Kennisgroep; geen wetgeving. De bedragen zijn ontleend aan het voorbeeld in het standpunt.",
+   "bronnen": [
+    [
+     "KG:051:2026:5 Zesmaandsgoedkeuring verbouwingsleningen en de gevolgen van een eigenwoningreserve",
+     "https://kennisgroepen.belastingdienst.nl/publicaties/kg05120265-zesmaandsgoedkeuring-verbouwingsleningen-en-de-gevolgen-van-een-eigenwoningreserve/"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-afm-keuzebegeleiding-pensioenuitvoerders",
+   "editie": "2026-12-06",
+   "volgorde": 2,
+   "datum": "2026-10-26",
+   "categorie": "Pensioen",
+   "titel": "AFM: pensioenuitvoerders schieten soms tekort in keuzebegeleiding bij pensioeningang",
+   "lead": "Uit AFM-onderzoek bij acht pensioenuitvoerders blijkt dat deelnemers niet altijd over al hun keuzes worden geïnformeerd. Ook ontbreekt vaak inzicht in de financiële gevolgen van een keuze.",
+   "bronnaam": "Autoriteit Financiële Markten, 26 oktober 2026",
+   "tekst": [
+    "De AFM heeft bij acht pensioenuitvoerders onderzocht hoe zij deelnemers begeleiden bij keuzes rond pensioeningang, zoals eerder met pensioen gaan of ouderdomspensioen uitruilen tegen extra nabestaandenpensioen (of andersom). De bevindingen staan in het rapport 'Adequate keuzebegeleiding: informatie over gevolgen van keuzes moet beter'.",
+    "De toezichthouder ziet dat uitvoerders gemotiveerd zijn, maar dat deelnemers niet altijd op alle keuzemogelijkheden worden gewezen en te weinig informatie krijgen over de gevolgen. De AFM verwacht onder meer dat uitvoerders de kwantitatieve impact van (combinaties van) keuzes zichtbaar maken voordat de keuze definitief is; eenmaal gemaakte keuzes zijn immers onomkeerbaar.",
+    "Voor de Hypothecair Planner raakt dit direct aan de betaalbaarheid van de woonlasten na pensionering. Keuzes als vervroegen, hoog-laag of uitruil bepalen het inkomen waarmee de hypotheek na de AOW-leeftijd moet worden gedragen."
+   ],
+   "adviseur": [
+    "Vraag klanten rond de 60 actief naar de keuzes die hun pensioenuitvoerder biedt en neem die mee in de woonlastenprognose na pensionering.",
+    "Reken bij uitruil van ouderdoms- naar nabestaandenpensioen (of omgekeerd) ook het effect op de overlijdensrisicodekking van de hypotheek door.",
+    "Leg vast welke pensioeninformatie u van de klant heeft ontvangen; die vormt de basis voor de toets op betaalbaarheid na pensionering."
+   ],
+   "compliance": "",
+   "bronnen": [
+    [
+     "AFM: Keuzebegeleiding door pensioenuitvoerders kan beter",
+     "https://www.afm.nl/nl-nl/sector/actueel/2026/okt/sb-keuzebegeleiding"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-kabinet-past-box3-plan-aan-novelle",
+   "editie": "2026-12-06",
+   "volgorde": 1,
+   "datum": "2026-11-03",
+   "categorie": "Fiscaal",
+   "titel": "Kabinet past box 3-plan aan: vermogenswinstbelasting uiterlijk 2029, geen verlaging heffingsvrij vermogen",
+   "lead": "In een brief van 3 november 2026 kondigen de minister en staatssecretaris van Financiën aanpassingen aan het Belastingplan 2027 en het box 3-voorstel aan. Dezelfde dag is een novelle bij de Wet werkelijk rendement box 3 bij de Tweede Kamer ingediend (37.053).",
+   "bronnaam": "Ministerie van Financiën / Eerste Kamer, 3 november 2026",
+   "tekst": [
+    "Na gesprekken met fracties heeft het kabinet zijn plannen bijgesteld. De heffing in box 3 op basis van een vermogenswinstbelasting wordt uiterlijk per 2029 uitgebreid; als de gesprekken met banken dat mogelijk maken, wordt invoering vervroegd naar 2028. Dit wordt in een novelle bij het wetsvoorstel Wet werkelijk rendement box 3 verwerkt. Volgens de Eerste Kamer is die novelle (37.053) op 3 november 2026 bij de Tweede Kamer ingediend.",
+    "De eerder voorgestelde verlaging van het heffingsvrij vermogen en het heffingsvrij rendement, en het forfait, vervallen. Ter compensatie wordt het lage tarief in box 2 verlaagd. In de budgettaire tabel staan onder meer een tijdelijke verlaging van het hoge box 2-tarief van 31% naar 29% en van het lage tarief van 24,5% naar 23,5% (2027 t/m 2030), en een beperking van de grens voor 'excessief lenen' bij de eigen bv van € 500.000 naar € 100.000 in vijf stappen van € 80.000 vanaf 2027.",
+    "Daarnaast blijft de aftrek specifieke zorgkosten behouden in gerichtere vorm en komt er extra ruimte voor koopkracht, in te vullen via de tabelcorrectiefactor."
+   ],
+   "adviseur": [
+    "Verwerk in vermogens- en woonplanning dat de overgang naar een vermogenswinstbelasting in box 3 later komt dan eerder gedacht; tot die tijd blijft het huidige regime met tegenbewijsregeling bepalend.",
+    "Breng bij dga-klanten de schulden aan de eigen bv in kaart: de afbouw van de grens voor excessief lenen raakt hun leenruimte bij de vennootschap.",
+    "Houd er rekening mee dat het Belastingplan en de novelle nog door de Eerste Kamer moeten; communiceer bedragen als voorgenomen beleid."
+   ],
+   "compliance": "Voorgenomen beleid; parlementaire behandeling liep nog op de publicatiedatum.",
+   "bronnen": [
+    [
+     "Eerste Kamer: brief over aanpassingen Belastingplan en box 3 (EK 36.748/37.022, R)",
+     "https://www.eerstekamer.nl/behandeling/20261103/brief_van_de_minister_en/document3/f=/vn2cinzzckx2.pdf"
+    ],
+    [
+     "Eerste Kamer: dossier Wet werkelijk rendement box 3 (36.748), vermelding novelle 37.053",
+     "https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-hdn-hypotheekaanvragen-oktober-dalen",
+   "editie": "2026-12-06",
+   "volgorde": 2,
+   "datum": "2026-11-02",
+   "categorie": "Financieren",
+   "titel": "HDN: hypotheekaanvragen in oktober 30% lager, aandeel starters op laagste punt in vijf jaar",
+   "lead": "HDN registreerde in oktober 36.652 hypotheekaanvragen, 30% minder dan een jaar eerder. Kopers lijken meer eigen geld in te brengen: de woningwaarde stijgt terwijl het gemiddelde hypotheekbedrag gelijk blijft of daalt.",
+   "bronnaam": "HDN, 2 november 2026",
+   "tekst": [
+    "Na een uitzonderlijk drukke septembermaand (52.586 aanvragen, het hoogste septembercijfer in vijf jaar) viel het aantal aanvragen in oktober terug. HDN wijst als mogelijke verklaring op de renteverhogingen die veel geldverstrekkers in september doorvoerden, waardoor adviseurs aanvragen naar voren haalden.",
+    "Van de oktoberaanvragen kwam 62% uit de kopersmarkt; 38% betrof oversluiten of verhogen. Het aandeel starters binnen de kopersmarkt daalde van 50,5% naar 47%. Het aandeel koopaanvragen met NHG steeg naar bijna 45%.",
+    "Bij NHG-aanvragen bleef het gemiddelde hypotheekbedrag rond € 300.000, terwijl de gemiddelde marktwaarde steeg van € 350.919 naar € 364.219. Zonder NHG steeg de marktwaarde met 3% naar € 661.182 en daalde het hypotheekbedrag van € 426.885 naar € 415.195."
+   ],
+   "adviseur": [
+    "Bespreek bij aankoopklanten expliciet hoeveel eigen geld zij inbrengen en wat dat betekent voor hun buffer en financiële weerbaarheid.",
+    "Wijs starters op NHG-mogelijkheden; het aandeel NHG in de kopersmarkt neemt toe.",
+    "Leg vast waarom een aanvraag eerder is ingediend bij aangekondigde renteverhogingen, zodat de afweging later uitlegbaar is."
+   ],
+   "compliance": "",
+   "bronnen": [
+    [
+     "HDN: Hypotheekaanvragen dalen met 30%",
+     "https://hdn.nl/nieuws/hypotheekaanvragen-dalen-met-30/"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-nhg-woonlastenmonitor-zesde-editie",
+   "editie": "2026-12-06",
+   "volgorde": 3,
+   "datum": "2026-11-05",
+   "categorie": "Financieren",
+   "titel": "NHG Woonlastenmonitor: woonlasten nog draagbaar, maar financiële ruimte krimpt bij groeiende groep",
+   "lead": "Uit de zesde Woonlastenmonitor van NHG blijkt dat betalingsproblemen niet toenemen, maar dat steeds meer woningeigenaren zich zorgen maken. Eén op de vier eigenaren met een hypotheek is bezorgd over de eigen financiële situatie.",
+   "bronnaam": "Nationale Hypotheek Garantie, 5 november 2026",
+   "tekst": [
+    "Het aandeel woningeigenaren zonder moeite met de woonlasten daalde van 59 naar 56 procent. Bij huishoudens met een beneden-modaal inkomen heeft 35 procent moeite met betalen, bij eigenaren van 18 tot 34 jaar 38 procent. Het aandeel dat een onverwachte uitgave ter grootte van een maandinkomen gemakkelijk kan opvangen, zakte van 65 naar 61 procent.",
+    "Energiekosten zijn een groeiende zorg: 33 procent van de eigenaren maakt zich daar zorgen over, tegen 27 procent in de vorige meting. De wens om te verduurzamen groeit (van 19 naar 22 procent), maar minder mensen hebben dat daadwerkelijk gedaan (11 tegen 13 procent). NHG wil per 1 januari 2027 bij kopers van woningen met energielabel E, F of G standaard € 20.000 extra laten financieren voor energiebesparende maatregelen, binnen twee jaar te besteden.",
+    "Bij acht procent van de eigenaren loopt de rentevaste periode binnen een jaar af (was zes procent). NHG-directeur Van der Linde roept eigenaren op niet af te wachten en met hun adviseur te bekijken wat een nieuwe rente voor de maandlasten betekent."
+   ],
+   "adviseur": [
+    "Benader klanten van wie de rentevaste periode binnen een jaar afloopt proactief met een doorrekening van de nieuwe maandlasten.",
+    "Neem energiekosten en buffer expliciet mee in het gesprek over betaalbaarheid, naast de wettelijke leennormen.",
+    "Informeer kopers van woningen met label E, F of G over de voorgenomen standaard verduurzamingsruimte binnen NHG vanaf 2027."
+   ],
+   "compliance": "",
+   "bronnen": [
+    [
+     "NHG: Financiële zorgen onder woningeigenaren nemen toe, maar woonlasten kunnen goed gedragen worden",
+     "https://www.nhg.nl/nhg-actueel/financiele-zorgen-onder-woningeigenaren-nemen-toe-maar-woonlasten-kunnen-goed-gedragen-worden/"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-doorverkoop-binnen-zes-maanden-schenking",
+   "editie": "2026-12-06",
+   "volgorde": 4,
+   "datum": "2026-11-06",
+   "categorie": "Kennisgroepen Belastingdienst",
+   "titel": "Kennisgroep: doorverkoop binnen zes maanden zonder verrekening overdrachtsbelastingvoordeel kan schenking zijn",
+   "lead": "Wie een onroerende zaak binnen zes maanden voor dezelfde prijs doorverkoopt en het voordeel van artikel 13 WBR niet verrekent, bevoordeelt de koper. Bij een bevoordelingsbedoeling is volgens de Kennisgroepen sprake van een schenking.",
+   "bronnaam": "Kennisgroepen Belastingdienst, 6 november 2026 (KG:063:2026:7)",
+   "tekst": [
+    "De Kennisgroepen successiewet en overdrachtsbelasting behandelen in KG:063:2026:7 een casus waarin een koper een pand na twee maanden voor dezelfde koopsom doorverkoopt aan een familielid. Door artikel 13 WBR is de tweede koper over het bedrag waarover al overdrachtsbelasting is betaald minder of geen overdrachtsbelasting verschuldigd.",
+    "Volgens het standpunt is de waarde in het economische verkeer in die zes maanden hoger dan de oorspronkelijke koopsom, omdat een koper dit belastingvoordeel meeweegt. In zakelijke verhoudingen wordt daarom meestal een clausule opgenomen waarmee de koper het voordeel aan de verkoper vergoedt. Ontbreekt die clausule, dan verarmt de doorverkoper en verrijkt de koper; bij bevoordelingsbedoeling is er sprake van een schenking.",
+    "Het voorbeeld in het standpunt gaat over een bedrijfspand, maar de redenering over artikel 13 WBR en het giftbegrip is ook relevant bij familietransacties met woningen."
+   ],
+   "adviseur": [
+    "Let bij familietransacties met vastgoed (bijvoorbeeld ouders die een woning kopen en snel aan een kind doorverkopen) op de zes-maandentermijn van artikel 13 WBR.",
+    "Stem met de notaris af of de gebruikelijke verrekenclausule in de koopakte wordt opgenomen; het weglaten ervan kan als schenking worden gezien.",
+    "Neem een eventuele schenking mee in de financieringsopzet en de aangifte schenkbelasting van de klant."
+   ],
+   "compliance": "Standpunt van de Kennisgroep; de casus betreft een bedrijfspand. Toepassing op woningen is een eigen duiding.",
+   "bronnen": [
+    [
+     "KG:063:2026:7 Doorverkoop onroerende zaak binnen zes maanden, schenking, overdrachtsbelasting",
+     "https://kennisgroepen.belastingdienst.nl/publicaties/kg06320267-doorverkoop-onroerende-zaak-binnen-zes-maanden-schenking-overdrachtsbelasting/"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-afm-erfenisgolf-vermogensoverdracht",
+   "editie": "2026-12-06",
+   "volgorde": 1,
+   "datum": "2026-11-10",
+   "categorie": "Toezicht",
+   "titel": "AFM: erfenisgolf verandert financiële keuzes en versterkt verschillen op de woningmarkt",
+   "lead": "In de analyse 'Vermogen naar de volgende generaties' beschrijft de AFM hoe de komende vermogensoverdracht via erfenissen en schenkingen consumenten raakt. Een belangrijk deel van dat vermogen zit in woningen.",
+   "bronnaam": "Autoriteit Financiële Markten, 10 november 2026",
+   "tekst": [
+    "Volgens de AFM staat Nederland aan het begin van een golf van erfenissen en schenkingen; de huidige generatie ouderen is relatief vermogend, mede door overwaarde op de eigen woning. Dat vermogen schuift de komende decennia door naar volgende generaties, met andere levensfasen en behoeften.",
+    "Erfgenamen zetten de opbrengst van een geërfde woning vaak in voor een (grotere) woning, een verbouwing of verduurzaming. Dat versterkt hun positie op de woningmarkt, maar vergroot ook de verschillen tussen huishoudens die wel en geen woningvermogen erven. De AFM wijst daarnaast op het risico van beleggingsfraude: erfgenamen staan vaak voor complexe keuzes in een emotioneel kwetsbare periode.",
+    "De analyse verscheen samen met het rapport Trendzicht 2027. De AFM vraagt marktpartijen producten en diensten te bieden die aansluiten bij de behoeften van deze klanten en hen helpen weloverwogen keuzes te maken."
+   ],
+   "adviseur": [
+    "Maak in het adviesgesprek ruimte voor verwachte erfenissen en schenkingen, maar reken er niet op zolang ze niet vaststaan.",
+    "Begeleid klanten die een erfenis inzetten voor aankoop of aflossing met een integrale afweging (eigen woning, buffer, box 3, pensioen).",
+    "Wees alert op signalen van misleiding bij klanten die plotseling over vermogen beschikken en verwijs waar nodig door."
+   ],
+   "compliance": "",
+   "bronnen": [
+    [
+     "AFM: Erfenisgolf zet aan tot financiële keuzes",
+     "https://www.afm.nl/nl-nl/sector/actueel/2026/nov/sb-intergenerationele-vermogensoverdracht"
+    ],
+    [
+     "AFM: Financiële markten onder toenemende druk (Trendzicht 2027)",
+     "https://www.afm.nl/nl-nl/sector/actueel/2026/nov/pb-trendzicht-2027"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-informatiebijeenkomsten-wijzigingen-hypotheekmarkt",
+   "editie": "2026-12-06",
+   "volgorde": 2,
+   "datum": "2026-11-11",
+   "categorie": "NVHP-standpunt",
+   "titel": "NVHP betrokken bij regionale bijeenkomsten over komende wijzigingen in de hypotheekmarkt",
+   "lead": "Bureau DFO organiseert eind november, samen met onder meer de NVHP, drie informatieavonden over de veranderende hypotheekmarkt. NVHP-voorzitter Mark de Bruijn leidt de gesprekken.",
+   "bronnaam": "InFinance, 11 november 2026",
+   "tekst": [
+    "Volgens InFinance vinden de bijeenkomsten plaats op 24 november in Oostzaan, 25 november in Ridderkerk en 26 november in Houten, telkens vanaf 19.00 uur in een Van der Valk-hotel. Naast de NVHP werken een docent, een directeur hypotheken van een softwarepartij en ASN Bank, ING en Rabobank mee.",
+    "Centraal staat de verwachting dat geldverstrekkers gedurende de hele looptijd meer zicht willen houden op het onderpand en de financiële situatie van de klant, bijvoorbeeld via periodieke taxaties en tussentijdse analyses. Dat kan leiden tot meer differentiatie in kortingen en opslagen en tot een verschuiving van transactioneel naar langjarig relationeel advies.",
+    "De avonden draaien om drie vragen: waarom aanbieders hun acceptatie- en beheerbeleid aanpassen, hoe adviseurs bestaande en nieuwe klanten in dit proces begeleiden, en wat de omslag betekent voor de bedrijfsvoering van advieskantoren."
+   ],
+   "adviseur": [
+    "Breng in kaart welke klanten in uw portefeuille geraakt kunnen worden door strenger beheerbeleid van geldverstrekkers (o.a. aflossingsvrij, betaalbaarheid na pensionering).",
+    "Denk na over een verdienmodel voor doorlopende klantbegeleiding; dit sluit aan bij het NVHP-pleidooi voor een vergoeding voor nazorg.",
+    "Gebruik de bijeenkomsten om vaktechnische aandachtspunten en praktijkervaringen met collega's te delen."
+   ],
+   "compliance": "Secundaire bron: vakmedium InFinance. Data en sprekers zijn overgenomen uit het artikel en niet bij de organisator geverifieerd.",
+   "bronnen": [
+    [
+     "InFinance: Informatiebijeenkomsten over de komende wijzigingen in de hypotheekmarkt",
+     "https://infinance.nl/artikel/informatiebijeenkomsten-over-de-komende-wijzigingen-in-de-hypotheekmarkt/"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-monitor-koopwoningmarkt-q3-2026",
+   "editie": "2026-12-06",
+   "volgorde": 3,
+   "datum": "2026-11-12",
+   "categorie": "Financieren",
+   "titel": "Monitor Koopwoningmarkt: vertrouwen woningkopers daalt, aantal hypotheektoekenningen stabiel",
+   "lead": "De Monitor Koopwoningmarkt van TU Delft over het derde kwartaal laat een dalend consumentenvertrouwen zien bij een vrijwel stabiel aantal hypotheektoekenningen. Hogere rente en strengere voorwaarden drukken de leencapaciteit.",
+   "bronnaam": "HDN / TU Delft, 12 november 2026",
+   "tekst": [
+    "Volgens HDN-data werden in de eerste drie kwartalen van 2026 circa 294.000 hypotheken toegekend, tegenover 296.900 een jaar eerder. Het aandeel hypotheken voor nieuwbouw daalde van 8 naar 6 procent; ook verbouwings- en oversluitfinancieringen namen af. Aanvragen van potentiële doorstromers stegen in het derde kwartaal met 15 procent ten opzichte van een jaar eerder.",
+    "De gemiddelde hypotheekrente bij nieuwe leningen steeg met 60 tot 80 basispunten naar 3,93%. Daardoor daalt de maximale leencapaciteit: met circa 5% bij twee keer modaal en bijna 11% bij een modaal inkomen. Volgens de monitor scherpen verschillende banken hun acceptatie aan, onder meer voor aflossingsvrije hypotheken en de betaalbaarheid na pensionering, wat vooral oudere huishoudens raakt.",
+    "De Eigen Huis Marktindicator daalde zeven kwartalen op rij, van 99 naar 86. De monitor is op 11 november gepubliceerd door het Expertisecentrum Woningwaarde van de TU Delft; HDN is datapartner en publiceerde zijn samenvatting op 12 november."
+   ],
+   "adviseur": [
+    "Herbereken de leencapaciteit van klanten in een lopend zoektraject; renteontwikkelingen kunnen de maximale hypotheek merkbaar verlagen.",
+    "Bereid oudere doorstromers voor op strengere toetsing van de betaalbaarheid na pensionering bij sommige banken.",
+    "Benut de stijgende aanvragen van doorstromers om tijdig over meeneem- en overbruggingsmogelijkheden te adviseren."
+   ],
+   "compliance": "Samenvatting door HDN (datapartner) van een rapport van TU Delft; de cijfers zijn overgenomen zoals HDN ze vermeldt.",
+   "bronnen": [
+    [
+     "HDN: Monitor Koopwoningmarkt: vertrouwen woningkopers daalt, hypotheekmarkt blijft stabiel",
+     "https://hdn.nl/nieuws/monitor-koopwoningmarkt-vertrouwen-woningkopers-daalt-hypotheekmarkt-blijft-stabiel/"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-adfiz-afm-bedrijfsvoering-advieskantoren",
+   "editie": "2026-12-06",
+   "volgorde": 5,
+   "datum": "2026-11-12",
+   "categorie": "Branche",
+   "titel": "Adfiz zet AFM-aandachtspunten voor advieskantoren op een rij; strengere controle beleidsbepalers in 2027",
+   "lead": "Adfiz vertaalt de AFM-publicatie 'Sector in beeld financieel dienstverleners' naar een checklist voor advieskantoren. De AFM gaat in 2027 strenger toezien op het tijdig aanmelden van dagelijks beleidsbepalers.",
+   "bronnaam": "Adfiz, 12 november 2026",
+   "tekst": [
+    "De AFM publiceerde op 4 november 2026 haar jaarlijkse 'Sector in beeld financieel dienstverleners', met aandacht voor verantwoord AI-gebruik, cyberrisico's, financiële weerbaarheid van consumenten en de toetsing van beleidsbepalers. Brancheorganisatie Adfiz heeft de praktische aandachtspunten voor kantoren samengevat.",
+    "Het gaat onder meer om geregelde tijdelijke waarneming bij uitval, beheersing van uitbestede ICT, een interne klachtenprocedure met aansluiting bij Kifid, een beroepsaansprakelijkheidsverzekering die aansluit bij de activiteiten, een actuele website met de verplichte publicatie van het beloningsbeleid, en digitale toegankelijkheid volgens de European Accessibility Act voor zover van toepassing. Ook geldt dat een vergunning niet automatisch overgaat bij een rechtsvormwijziging.",
+    "De AFM ziet nog te vaak dat dagelijks beleidsbepalers al werkzaam zijn voordat zij zijn getoetst. Volgens Adfiz controleert de AFM hierop na 1 juli 2027 en sluit zij handhaving niet uit."
+   ],
+   "adviseur": [
+    "Controleer of alle dagelijks beleidsbepalers van uw kantoor tijdig zijn aangemeld en getoetst.",
+    "Leg de waarnemingsregeling en het klachtenproces schriftelijk vast en houd de klachtenadministratie bij.",
+    "Loop de website na op vergunningsinformatie, dienstverleningsinformatie en het beloningsbeleid."
+   ],
+   "compliance": "Secundaire duiding door brancheorganisatie Adfiz van een AFM-publicatie; de datum 1 juli 2027 komt uit het Adfiz-bericht. Primaire bron: AFM, 4 november 2026.",
+   "bronnen": [
+    [
+     "Adfiz: AFM vraagt extra aandacht voor bedrijfsvoering advieskantoren",
+     "https://www.adfiz.nl/nieuws/afm-vraagt-extra-aandacht-voor-bedrijfsvoering-advieskantoren/"
+    ],
+    [
+     "AFM: Financieel dienstverleners staan voor uitdagingen rond AI en cyberweerbaarheid",
+     "https://www.afm.nl/nl-nl/sector/actueel/2026/nov/sb-sector-in-beeld-fd"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-box3-novelle-behandeling-voor-jaareinde",
+   "editie": "2026-12-06",
+   "volgorde": 1,
+   "datum": "2026-11-17",
+   "categorie": "Fiscaal",
+   "titel": "Kabinet vraagt Eerste Kamer box 3-novelle nog dit jaar te behandelen",
+   "lead": "De staatssecretaris van Financiën vraagt de Eerste Kamer om de novelle bij de Wet werkelijk rendement box 3 vóór het einde van 2026 af te handelen. Bij latere behandeling moet volgens het kabinet een nieuwe novelle met een ander dekkingspakket komen.",
+   "bronnaam": "Eerste Kamer, verslag schriftelijk overleg, 17 november 2026",
+   "tekst": [
+    "De Eerste Kamercommissie voor Financiën vroeg op 10 november naar de gevolgen als het wetsvoorstel (36.748) en de novelle (37.053) pas na 1 januari 2027 worden behandeld. Aanleiding was de aankondiging dat de uitbreiding van de vermogenswinstbelasting in box 3 per 2029 in plaats van 2028 komt.",
+    "In zijn antwoord van 17 november schrijft de staatssecretaris dat de novelle een inwerkingtredingsdatum van 1 januari 2027 bevat, omdat de dekkingsmaatregelen in de novelle op die datum moeten ingaan; alleen de box 3-aanpassingen schuiven door naar 2029. Bij behandeling na 1 januari is een nieuwe novelle nodig, terugwerkende kracht is volgens hem niet mogelijk en de dekking moet opnieuw worden gewogen.",
+    "Ook wijst het kabinet op de uitvoering: uiterlijk 1 juli 2027 moeten de handleidingen voor gegevenslevering door financiële instellingen voor belastingjaar 2029 vastliggen. Daarom acht het kabinet het wezenlijk dat beide Kamers vóór 31 december 2026 hebben ingestemd."
+   ],
+   "adviseur": [
+    "Houd er in vermogensadvies rekening mee dat de timing van het nieuwe box 3-stelsel afhangt van de besluitvorming in de Eerste Kamer in december 2026.",
+    "Verwacht dat banken en verzekeraars in 2027 werken aan nieuwe gegevenslevering voor box 3; klanten kunnen daarover vragen krijgen.",
+    "Vermijd onomkeerbare herstructureringen van vermogen op basis van nog niet aangenomen box 3-regels."
+   ],
+   "compliance": "Voorgenomen beleid; de Eerste Kamer had op de publicatiedatum nog niet gestemd.",
+   "bronnen": [
+    [
+     "Eerste Kamer: verslag schriftelijk overleg gevolgen behandeling na 1 januari 2027 (EK 37.053/36.748, B) (PDF)",
+     "https://www.eerstekamer.nl/behandeling/20261117/verslag_van_een_schriftelijk_6/document3/f=/vn2qnezglvmo.pdf"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-gevolgen-verwerping-belastingplan-voorlopige-aanslagen",
+   "editie": "2026-12-06",
+   "volgorde": 2,
+   "datum": "2026-11-18",
+   "categorie": "Fiscaal",
+   "titel": "Staatssecretaris: verwerping Belastingplan raakt voorlopige aanslagen en loonheffing, ook voor hypotheekaftrek",
+   "lead": "In een brief van 18 november 2026 legt de staatssecretaris van Financiën uit wat er gebeurt als de Eerste Kamer het Pakket Belastingplan 2027 verwerpt. De Belastingdienst zet vanaf 20 november de cijfers uit het door de Tweede Kamer aangenomen pakket in de systemen.",
+   "bronnaam": "Eerste Kamer, brief staatssecretaris van Financiën, 18 november 2026",
+   "tekst": [
+    "De brief geeft uitvoering aan de op 12 november aangenomen motie-Grinwis/Stoffer. Vanaf 20 november 2026 voert de Belastingdienst de parameters voor 2027 in voor de inkomensheffing en loonheffingen; voor de meeste andere middelen is 1 december de peildatum. Vanaf 20 november start ook de berekening van de massale voorlopige aanslagen IB, die vanaf 27 november in batches worden verstuurd. Daar is vanaf 20 november niet meer op in te grijpen.",
+    "De staatssecretaris noemt als voorbeeld van wie een voorlopige aanslag krijgt uitdrukkelijk mensen met hypotheekrenteaftrek, naast ondernemers en gepensioneerden met meerdere pensioenen. Bij verwerping zou de Belastingdienst met onjuiste cijfers werken; er is geen regulier proces om vóór 1 januari 2027 de juiste cijfers in de systemen te krijgen.",
+    "De impact is volgens de brief het grootst bij inkomstenbelasting en loonheffing. Voor een groep van circa 1 miljoen belastingplichtigen wordt de kans groter dat zij aangifte moeten doen en mogelijk moeten bijbetalen; anderen houden te veel loonbelasting in en moeten zelf actie ondernemen. De verschillen zouden vanaf juni 2028 via de definitieve aanslag over 2027 worden rechtgetrokken."
+   ],
+   "adviseur": [
+    "Wijs klanten met hypotheekrenteaftrek erop hun voorlopige aanslag 2027 te controleren en zo nodig te wijzigen, zeker als de wetgeving nog verandert.",
+    "Houd bij netto-maandlastenberekeningen voor 2027 een marge aan zolang het Belastingplan niet definitief is.",
+    "Adviseer klanten die normaal geen aangifte doen dat dit voor 2027 mogelijk anders uitpakt."
+   ],
+   "compliance": "",
+   "bronnen": [
+    [
+     "Eerste Kamer: brief over uitvoeringsgevolgen verwerpen Pakket Belastingplan 2027 (EK 37.022, C) (PDF)",
+     "https://www.eerstekamer.nl/behandeling/20261118/brief_van_de_staatssecretaris_van_2/document3/f=/vn2ri3z6pct5.pdf"
+    ],
+    [
+     "Eerste Kamer: dossier Belastingplan 2027 (37.022)",
+     "https://www.eerstekamer.nl/wetsvoorstel/37022_belastingplan_2027"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-kifid-adviseur-termijn-echtscheidingsconvenant",
+   "editie": "2026-12-06",
+   "volgorde": 3,
+   "datum": "2026-11-19",
+   "categorie": "Toezicht",
+   "titel": "Kifid 2026-1186: adviseur moet klant tijdig waarschuwen als termijn uit echtscheidingsconvenant in gevaar komt",
+   "lead": "De Geschillencommissie van Kifid oordeelt dat een hypotheekadviseur tekortschoot door een klant niet tijdig te informeren over een obstakel in het traject om de echtelijke woning over te nemen. Van de gevorderde schade werd slechts een klein deel toegewezen.",
+   "bronnaam": "Kifid Geschillencommissie, uitspraak 2026-1186 (bindend), 19 november 2026",
+   "tekst": [
+    "Een consument wilde na een echtscheiding de woning overnemen en moest daarvoor zijn ex-partner uitkopen binnen een in het convenant afgesproken termijn van zes maanden. Bij de aanvraag voor een verhoging ging de adviseur ervan uit dat de geldverstrekker een bestaande starterslening als eigenwoningschuld zou behandelen. De geldverstrekker zag die lening echter als consumptieve verplichting, waardoor de aanvraag niet binnen de acceptatiecriteria paste. De termijn werd niet gehaald; uiteindelijk werd het obstakel opgelost met een schenking.",
+    "De commissie stelt dat van een redelijk bekwaam adviseur mag worden verwacht dat hij relevante termijnen bewaakt, de klant waarschuwt als een termijn waarschijnlijk niet wordt gehaald en oplossingsrichtingen tijdig bespreekt. Omdat op de adviseur een verzwaarde motiveringsplicht rust en hij niet met gespreksnotities kon onderbouwen wanneer hij de klant had geïnformeerd, nam de commissie aan dat dit te laat was gebeurd.",
+    "De meeste schadeposten werden afgewezen, waaronder een claim van de ex-partner, eigen tijd en een korting op de bemiddelingskosten. Alleen de kosten van mediation (€ 761,09) moet de adviseur vergoeden, omdat de vertraging aannemelijk tot extra spanningen had geleid."
+   ],
+   "adviseur": [
+    "Vraag bij echtscheidingsdossiers altijd naar termijnen in het convenant en plan het hypotheektraject daarop.",
+    "Toets vooraf bij de geldverstrekker hoe bestaande leningen (zoals een starterslening) worden gekwalificeerd.",
+    "Informeer de klant direct en aantoonbaar zodra een termijn in gevaar komt, en leg gesprekken en besproken alternatieven vast in het dossier."
+   ],
+   "compliance": "De datum is de datum van de uitspraak; Kifid vermeldt geen afzonderlijke publicatiedatum. Partijen worden niet genoemd.",
+   "bronnen": [
+    [
+     "Kifid: uitspraak 2026-1186 (PDF)",
+     "https://www.kifid.nl/media/szvdlnqk/uitspraak-2026-1186-bindend.pdf"
+    ],
+    [
+     "Kifid: uitsprakenregister",
+     "https://www.kifid.nl/kifid-kennis-en-uitspraken/uitspraken/"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-kennisgroep-stak-certificaten-buitenlandse-belastingplichtige",
+   "editie": "2026-12-06",
+   "volgorde": 4,
+   "datum": "2026-11-20",
+   "categorie": "Kennisgroepen Belastingdienst",
+   "titel": "Kennisgroep: STAK-certificaten met Nederlands vastgoed vallen bij buitenlandse belastingplichtige buiten box 3",
+   "lead": "Certificaten van een stichting administratiekantoor die alleen Nederlandse onroerende zaken houdt, tellen voor een buitenlandse belastingplichtige niet mee in box 3. Dat volgt uit standpunt KG:202:2026:17.",
+   "bronnaam": "Kennisgroepen Belastingdienst, 20 november 2026 (KG:202:2026:17)",
+   "tekst": [
+    "Het standpunt sluit aan op het eerder gepubliceerde KG:202:2026:16 over certificaten van een STAK in box 3. Daarin staat dat certificaten voor box 3 een vorderingsrecht zijn en niet worden gelijkgesteld met de onderliggende vermogensbestanddelen.",
+    "Voor buitenlandse belastingplichtigen telt in box 3 alleen een beperkte lijst van bezittingen in Nederland, waaronder hier gelegen onroerende zaken en rechten die direct of indirect betrekking hebben op zulke zaken (artikel 7.7 Wet IB 2001). De Kennisgroepen vinden dat een certificaat geen van beide is; een ruime uitleg van 'rechten die betrekking hebben op onroerende zaken' wijzen zij af.",
+    "Het standpunt gaat uit van een STAK die geen onderneming drijft en die geen transparante stichting of afgezonderd particulier vermogen is."
+   ],
+   "adviseur": [
+    "Bij klanten die naar het buitenland verhuizen en Nederlands vastgoed via een STAK houden: laat de box 3-positie apart beoordelen.",
+    "Betrek bij familievastgoed in een STAK-structuur ook de gevolgen voor schenk- en erfbelasting en financiering; dit standpunt gaat alleen over box 3.",
+    "Schakel bij grensoverschrijdende situaties een fiscalist in."
+   ],
+   "compliance": "Standpunt van de Kennisgroepen; geen wetgeving.",
+   "bronnen": [
+    [
+     "KG:202:2026:17 Behandeling gecertificeerde onroerende zaken bij buitenlandse belastingplichtigen en box 3",
+     "https://kennisgroepen.belastingdienst.nl/publicaties/kg202202617-behandeling-gecertificeerde-onroerende-zaken-bij-buitenlandse-belastingplichtigen-en-box-3/"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-hdn-nieuwe-rekenregels-inkomensbepaling-loondienst",
+   "editie": "2026-12-06",
+   "volgorde": 1,
+   "datum": "2026-11-23",
+   "categorie": "Praktijk",
+   "titel": "Nieuwe rekenregels Inkomensbepaling Loondienst per 23 november: twee rekenmethoden en drie signaleringen",
+   "lead": "Sinds 23 november 2026 berekent de Inkomensbepaling Loondienst (IBL) het toetsinkomen met versie 9.0.0. De vier categorieën verdwijnen; er komen een Vaste en een Variabele Methode en drie nieuwe signaleringen.",
+   "bronnaam": "HDN, 23 november 2026",
+   "tekst": [
+    "IBL berekent het toetsinkomen op basis van het UWV-verzekeringsbericht en is een alternatief voor de werkgeversverklaring. De Variabele Methode geldt voor flexibele of tijdelijke contracten en voor vaste contracten met minder dan een jaar loonhistorie: het gemiddelde over drie jaar wordt vergeleken met het laatste jaar en het laagste bedrag telt. De Vaste Methode geldt bij uitsluitend vaste contracten en minstens een jaar historie en onderscheidt vast en bestendig inkomen van potentieel variabel inkomen zoals overwerk, toeslagen en bonussen.",
+    "Nieuw zijn drie signaleringen: werken van gemiddeld meer dan 40 uur per week, het aandeel variabel inkomen en een urenfactor die recente stijging of daling van gewerkte uren zichtbaar maakt. De signaleringen veranderen het toetsinkomen niet; geldverstrekkers bepalen zelf hoe zij ze in hun acceptatie gebruiken. Volgens HDN verandert het toetsinkomen in de meeste dossiers nauwelijks en valt het vaak gelijk of hoger uit.",
+    "De downloaddatum van het UWV-verzekeringsbericht bepaalt welke versie geldt: tot en met 22 november versie 8.1.1, vanaf 23 november versie 9.0.0. Omdat een verzekeringsbericht drie maanden geldig is, kan een nieuw bericht in een lopend dossier tot een ander toetsinkomen leiden."
+   ],
+   "adviseur": [
+    "Controleer in lopende aanvragen of voor het bindend aanbod een nieuw UWV-verzekeringsbericht nodig is en reken het toetsinkomen opnieuw door.",
+    "Bespreek signaleringen (veel uren, hoog variabel deel, dalende uren) met de klant; ze kunnen per geldverstrekker anders uitpakken.",
+    "Leg in het dossier vast welke IBL-versie is gebruikt."
+   ],
+   "compliance": "",
+   "bronnen": [
+    [
+     "HDN: Nieuwe rekenregels Inkomensbepaling Loondienst",
+     "https://hdn.nl/nieuws/nieuwe-rekenregels-inkomensbepaling-loondienst-eenvoudiger-toetsinkomen-meer-inzicht-voor-adviseurs/"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-radar-hypotheek-na-52ste-pensioentoets",
+   "editie": "2026-12-06",
+   "volgorde": 2,
+   "datum": "2026-11-23",
+   "categorie": "Consument",
+   "titel": "Radar: hypotheek na je 52ste – consumentenprogramma belicht gevolgen van eerdere pensioentoets",
+   "lead": "Consumentenprogramma Radar besteedde op 23 november aandacht aan het voornemen van Rabobank om al 15 jaar voor de pensioendatum naar het verwachte pensioeninkomen te kijken. Radar wijst vooral op de gevolgen voor gescheiden mensen en zzp'ers.",
+   "bronnaam": "Radar (AVROTROS), 23 november 2026",
+   "tekst": [
+    "Volgens Radar kondigde Rabobank begin oktober aan bij een hypotheekaanvraag 15 jaar voor de pensioendatum het verwachte pensioeninkomen mee te wegen, wat neerkomt op een lagere maximale hypotheek vanaf 52 jaar. Inmiddels heroverwegen Rabobank en Obvion die leeftijdsgrens na maatschappelijke en politieke signalen; hoe de maatregel er uiteindelijk uitziet, is nog onduidelijk.",
+    "Radar wijst op groepen die extra geraakt kunnen worden: mensen die rond hun vijftigste scheiden en een nieuwe woning moeten financieren, gescheiden vrouwen die vaker parttime werken en daardoor minder pensioen opbouwen, en ondernemers wier pensioen in de onderneming of in vastgoed zit en door de bank niet altijd als regulier pensioeninkomen wordt gezien.",
+    "Het programma vermeldt dat ECB en DNB van banken verwachten dat zij rekening houden met het verwachte pensioen als de looptijd doorloopt na pensionering, maar dat de invulling aan de bank zelf is. Radar publiceerde reacties van Rabobank en van NHG en DNB."
+   ],
+   "adviseur": [
+    "Verwacht vragen van klanten van rond de 50 die het item zagen; leg uit hoe de toets op inkomen na pensionering bij verschillende geldverstrekkers werkt.",
+    "Breng bij ondernemers tijdig in kaart welke oudedagsvoorziening aantoonbaar is en hoe geldverstrekkers die waarderen.",
+    "Neem bij echtscheiding de pensioenverdeling en het toekomstig pensioeninkomen direct mee in de haalbaarheidsanalyse."
+   ],
+   "compliance": "Bron is een consumentenmedium. Klanten kunnen het item opvatten als vaststaand bankbeleid; licht toe dat de leeftijdsgrens wordt heroverwogen en dat beleid per geldverstrekker verschilt.",
+   "bronnen": [
+    [
+     "Radar: Een hypotheek na je 52ste: hoe je pensioen je nieuwe huis in de weg kan zitten",
+     "https://radar.avrotros.nl/artikel/een-hypotheek-na-je-52ste-hoe-je-pensioen-je-nieuwe-huis-in-de-weg-kan-zitten-63218"
+    ],
+    [
+     "Radar: Reactie NHG & De Nederlandsche Bank",
+     "https://radar.avrotros.nl/artikel/reactie-nhg-de-nederlansche-bank-63213"
+    ],
+    [
+     "Radar: Reactie Rabobank",
+     "https://radar.avrotros.nl/artikel/reactie-rabobank-63214"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-adfiz-taxatierapport-funderingsrisico-overgang",
+   "editie": "2026-12-06",
+   "volgorde": 3,
+   "datum": "2026-11-25",
+   "categorie": "Fundering",
+   "titel": "Adfiz: datum bindend aanbod bepaalt of nieuwe funderingsregels per 2027 gelden",
+   "lead": "Per 1 januari 2027 gaan een vernieuwd Model Taxatierapport Woonruimte en het NHG-toetskader funderingsrisico in. Volgens Adfiz is voor de overgang de datum van het bindend aanbod bepalend, niet die van het taxatierapport.",
+   "bronnaam": "Adfiz, 25 november 2026",
+   "tekst": [
+    "Het Nederlands Register Vastgoed Taxateurs maakte het vernieuwde model op 1 oktober bekend. Nieuw is dat de taxateur al bij het aannemen van de opdracht toegang krijgt tot funderingsinformatie en dat uitkomsten van funderingsonderzoek en indicatieve herstelkosten een vaste plek in het rapport krijgen. Bij risicoklasse D of E zonder onderzoek moet dat onderzoek alsnog gebeuren.",
+    "Een bindend aanbod van vóór 1 januari 2027 valt onder de huidige regels, een aanbod vanaf die datum onder de nieuwe. Omdat een taxatierapport zes maanden geldig is, kunnen in 2027 nog rapporten zonder indicatieve herstelkosten in omloop zijn. Vóór 1 januari is een verkennend onderzoek nog niet verplicht, maar het NRVT adviseert taxateurs klanten erop te wijzen als de financiering pas in 2027 rondkomt.",
+    "Volgens Adfiz veranderen de spelregels zo midden in het adviestraject voor klanten die dit najaar kopen maar pas na de jaarwisseling een bindend aanbod krijgen. NHG heeft voor lopende dossiers op een rij gezet wat adviseurs en consumenten nu al kunnen doen."
+   ],
+   "adviseur": [
+    "Inventariseer lopende dossiers waarvan het bindend aanbod na 1 januari 2027 valt en controleer de funderingsrisicoklasse in het taxatierapport.",
+    "Bespreek bij klasse D of E tijdig een verkennend funderingsonderzoek en de mogelijke invloed van herstelkosten op de maximale lening.",
+    "Neem de ontbindende voorwaarde voor financiering ruim genoeg op in de koopovereenkomst als onderzoek nodig kan zijn."
+   ],
+   "compliance": "Duiding door brancheorganisatie Adfiz; de onderliggende regels komen van NRVT en NHG.",
+   "bronnen": [
+    [
+     "Adfiz: Vernieuwd taxatierapport en overgangsregels funderingsrisico per 2027",
+     "https://www.adfiz.nl/nieuws/vernieuwd-taxatierapport-en-overgangsregels-funderingsrisico-per-2027/"
+    ],
+    [
+     "NHG: Nieuwe regels funderingsrisico: dit kun je nu al doen",
+     "https://www.nhg.nl/nhg-actueel/nieuwe-regels-funderingsrisico-dit-kun-je-nu-al-doen/"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-kadaster-woningmarkt-derde-kwartaal-2026",
+   "editie": "2026-12-06",
+   "volgorde": 4,
+   "datum": "2026-11-25",
+   "categorie": "Financieren",
+   "titel": "Kadaster: verkoopgroei woningmarkt stokt, minder koopstarters en tragere prijsstijging",
+   "lead": "In het derde kwartaal van 2026 werden ruim 77.000 woningen verkocht, evenveel als een jaar eerder. Koopstarters kochten 4% minder woningen, doorstromers 4% meer.",
+   "bronnaam": "Kadaster, 25 november 2026",
+   "tekst": [
+    "Volgens het Kadaster was het kwartaal wisselend: in juli lagen de verkopen nog hoger dan een jaar eerder, in augustus en september lager. Koopstarters kochten 28.000 woningen en doorstromers 38.300. Als mogelijke verklaringen voor de daling bij starters noemt het Kadaster dat investeerders minder woningen aan eigenaar-bewoners verkochten en dat de hypotheekrente steeg.",
+    "De Prijsindex Bestaande Koopwoningen lag 3,4% hoger dan een jaar eerder, tegen 4,0% in het kwartaal daarvoor. Koopstarters betaalden gemiddeld € 412.000, doorstromers € 588.000. In 41% van de gemeenten stegen zowel prijs als aantal verkopen, een jaar eerder was dat 71%; in een groeiend deel steeg alleen de prijs, wat op afkoeling kan wijzen.",
+    "Investeerders kochten 7.300 woningen, een forse stijging ten opzichte van 5.300 een jaar eerder, die mogelijk samenhangt met de wijziging van de overdrachtsbelasting per 1 januari 2026."
+   ],
+   "adviseur": [
+    "Gebruik regionale cijfers in het gesprek over biedstrategie; de markt koelt niet overal even snel af.",
+    "Wijs doorstromers op het risico van dubbele lasten nu verkoopsnelheid en prijsontwikkeling per gemeente uiteenlopen.",
+    "Herbereken de haalbaarheid voor starters met actuele rente en gemiddelde aankoopprijzen."
+   ],
+   "compliance": "",
+   "bronnen": [
+    [
+     "Kadaster: Woningmarkt 3e kwartaal 2026: in steeds minder gemeenten groei",
+     "https://www.kadaster.nl/-/woningmarkt-3e-kwartaal-2026-in-steeds-minder-gemeenten-groei"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-kabinet-aftrektarief-hypotheekrente-beweegt-mee",
+   "editie": "2026-12-06",
+   "volgorde": 5,
+   "datum": "2026-11-27",
+   "categorie": "Fiscaal",
+   "titel": "Kabinet: hoger aftrektarief hypotheekrente is automatisch gevolg van hoger tarief tweede schijf",
+   "lead": "In de nota naar aanleiding van het verslag bij het Belastingplan 2027 legt het kabinet uit waarom de hypotheekrenteaftrek per 2027 ruimer uitvalt. Een eigen tariefknop voor aftrekposten is volgens een quickscan op zijn vroegst per belastingjaar 2029 uitvoerbaar.",
+   "bronnaam": "Eerste Kamer, nota naar aanleiding van het verslag Belastingplan 2027, 27 november 2026",
+   "tekst": [
+    "De D66-fractie in de Eerste Kamer vroeg waarom de hypotheekrenteaftrek wordt verruimd. Het kabinet antwoordt dat het maximale aftrektarief voor grondslagverminderende posten, waaronder de hypotheekrente, volgens artikel 2.10 en 2.10a Wet IB 2001 automatisch meebeweegt met het tarief in de tweede schijf. Een verhoging van dat tarief verhoogt dus ook het maximale aftrektarief.",
+    "Volgens het kabinet blijft de fiscale behandeling van de eigen woning ongewijzigd, zoals in het coalitieakkoord staat. Het merkt op dat tegenover het hogere aftrektarief een hogere belasting staat voor zover het inkomen in de tweede schijf valt, zodat een hoger tarief per saldo ongunstig blijft.",
+    "Naar aanleiding van de motie-Grinwis/Stultiens heeft de Belastingdienst onderzocht wanneer het tarief voor aftrekposten in box 1 als zelfstandige knop in de ICT-systemen kan worden ingebouwd. Dat heeft een grote impact en kan op zijn vroegst per belastingjaar 2029."
+   ],
+   "adviseur": [
+    "Reken netto maandlasten voor 2027 door met het definitieve tarief tweede schijf en het daaraan gekoppelde maximale aftrektarief zodra het Belastingplan is aangenomen.",
+    "Leg klanten uit dat een hoger aftrektarief niet betekent dat zij er per saldo op vooruitgaan.",
+    "Houd rekening met de mogelijkheid dat het aftrektarief vanaf 2029 los van de tweede schijf kan worden vastgesteld."
+   ],
+   "compliance": "Toelichting van het kabinet in een parlementair stuk; geen nieuwe wetgeving.",
+   "bronnen": [
+    [
+     "Eerste Kamer: nota naar aanleiding van het verslag Belastingplan 2027 (EK 37.022, E) (PDF)",
+     "https://www.eerstekamer.nl/behandeling/20261127/nota_naar_aanleiding_van_het_2/document3/f=/vn2zm68kk0zz.pdf"
+    ]
+   ]
+  },
+  {
+   "slug": "2026-12-06-kassa-overwaarde-verzilveren-valkuilen",
+   "editie": "2026-12-06",
+   "volgorde": 6,
+   "datum": "2026-11-28",
+   "categorie": "Consument",
+   "titel": "Kassa: kritische blik op constructies om overwaarde te verzilveren; AFM kondigt marktonderzoek aan",
+   "lead": "Consumentenprogramma Kassa zette op 28 november de mogelijkheden en valkuilen van overwaarde verzilveren op een rij. Centraal stond een verkoopconstructie met uitgestelde eigendomsoverdracht, waarover de AFM laat weten de markt breder te gaan onderzoeken.",
+   "bronnaam": "Kassa (BNNVARA), 28 november 2026",
+   "tekst": [
+    "Kassa bespreekt verkopen en kleiner gaan wonen of huren, een extra (aflossingsvrije) hypotheek en een verzilver- of opeethypotheek, en daarnaast sale-and-leaseback en nieuwere varianten waarbij de bewoner een maandelijkse uitkering krijgt en de woning pas bij overlijden of verhuizing overgaat. Volgens Kassa benadrukken aanbieders vooral de voordelen, terwijl minder zichtbaar is welk deel van de woningwaarde en toekomstige waardestijging bij de bewoner of erfgenamen terechtkomt.",
+    "Het programma liet een indicatierapport van een aanbieder doorrekenen door een financieel deskundige, die de uitkomst zeer ongunstig voor de bewoner vond. De aanbieder schreef in een reactie dat het product niet bij iedereen past en dat mensen onafhankelijk advies moeten vragen.",
+    "De AFM liet Kassa weten dat zij een toename ziet van alternatieve financieringsconstructies, dat de Wft niet van toepassing is als een constructie juridisch geen krediet is, maar dat zij kan optreden als feitelijk krediet zonder vergunning wordt aangeboden. De AFM heeft het onderwerp als risicovol bestempeld en gaat de markt breder onderzoeken. De Belastingdienst gaf aan dat de fiscale gevolgen per aanbod individueel moeten worden beoordeeld."
+   ],
+   "adviseur": [
+    "Verwacht vragen van oudere klanten; zet reguliere opties (verhogen, verzilverhypotheek, verkopen) en alternatieve constructies naast elkaar met kosten, fiscale gevolgen en gevolgen voor erfgenamen.",
+    "Wijs klanten erop dat bij constructies buiten de Wft geen Wft-bescherming geldt en dat vooroverleg met de Belastingdienst mogelijk is.",
+    "Leg vast welke alternatieven zijn besproken als een klant toch voor een alternatieve constructie kiest."
+   ],
+   "compliance": "Bron is een consumentenmedium; de doorrekening is van een door Kassa ingeschakelde deskundige en niet onafhankelijk geverifieerd. Klanten kunnen verwachten dat de adviseur alternatieve constructies onafhankelijk beoordeelt. De AFM-uitspraken zijn geciteerd uit het Kassa-artikel.",
+   "bronnen": [
+    [
+     "Kassa: Geld uit je stenen halen: de opties en valkuilen",
+     "https://www.bnnvara.nl/kassa/artikelen/geld-uit-je-stenen-halen-de-opties-en-valkuilen"
     ]
    ]
   }
