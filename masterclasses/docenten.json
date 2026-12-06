@@ -87,7 +87,13 @@
   "glebbeek": {
     "naam": "Martine Glebbeek",
     "rol": "RegisterExecuteur bij De Erfenisdeskundige",
-    "bio": "Martine Glebbeek is RegisterExecuteur bij De Erfenisdeskundige. Zij helpt klanten bij het voorbereiden van hun nalatenschap (estate planning) en bij het afwikkelen van nalatenschappen."
+    "bio": "Martine Glebbeek is RegisterExecuteur bij De Erfenisdeskundige. Zij helpt klanten bij het voorbereiden van hun nalatenschap (estate planning) en bij het afwikkelen van nalatenschappen.",
+    "links": [
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/martineglebbeek/"
+      ]
+    ]
   },
   "houdt": {
     "naam": "Harry van Houdt",
