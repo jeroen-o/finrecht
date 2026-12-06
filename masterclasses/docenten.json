@@ -82,7 +82,13 @@
   "korrel": {
     "naam": "Jasper Korrel",
     "rol": "Zakelijk Inkomen",
-    "bio": "Jasper Korrel werkt bij Zakelijk Inkomen en is gespecialiseerd in de inkomensbepaling van zelfstandige ondernemers voor de hypotheekaanvraag."
+    "bio": "Jasper Korrel werkt bij Zakelijk Inkomen en is gespecialiseerd in de inkomensbepaling van zelfstandige ondernemers voor de hypotheekaanvraag.",
+    "links": [
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/jasper-korrel-796822121/"
+      ]
+    ]
   },
   "glebbeek": {
     "naam": "Martine Glebbeek",
