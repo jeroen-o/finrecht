@@ -172,4 +172,12 @@ for c in cur:
     plaatsen = ' '.join(sorted({r['locatie'] for r in c.get('rijen', [])}))
     idx.append({'t': 'Masterclass ' + c['titel'], 'd': kort(c)[:200] + ' ' + docentnaam(c) + ' ' + plaatsen + ' PE opleiding cursus training', 'u': f"masterclasses.html#{slug(c['titel'])}", 'c': meta, 'p': 'masterclasses'})
 open('assets/zoekindex.js', 'w', encoding='utf-8').write('window.FR_INDEX=' + json.dumps(idx, ensure_ascii=False, separators=(',', ':')) + ';\n')
+
+# ---- data voor roulerende banner (assets/mc-banner-data.js) ----
+ban = []
+for d, _, lbl, c, r in sessies:
+    ban.append({'t': c['titel'], 'd': d.isoformat(), 'b': r['begin'], 'e': r['eind'], 'l': r['locatie'],
+                'p': r['plaatsen'], 'u': c['url'], 'a': slug(c['titel'])})
+open('assets/mc-banner-data.js', 'w', encoding='utf-8').write(
+    'window.FR_MC=' + json.dumps(ban[:40], ensure_ascii=False, separators=(',', ':')) + ';\n')
 print(f'masterclasses.html: {len(cur)} masterclasses, {len(sessies)} sessies')
