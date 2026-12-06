@@ -44,6 +44,8 @@ function html({ kicker, titel, sub }) {
   const laatste = data.map((a) => a.editie).sort().pop();
   taken.push({ bestand: 'nvhp-nieuws.png', kicker: 'NVHP Nieuws', titel: 'Actueel nieuws voor de Hypothecair Planner',
     sub: `Editie ${datumNl(laatste)} · ${data.length} berichten · finrecht.nl`, altijd: true });
+  taken.push({ bestand: 'normen-2027.png', kicker: 'Normen 2026 en 2027', titel: 'Normen-overzicht voor de Hypothecair Planner',
+    sub: 'Leennormen · NHG · eigen woning · box 3 · schenken · finrecht.nl' });
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1200, height: 630 } });
   let n = 0;
