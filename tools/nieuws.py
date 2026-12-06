@@ -94,20 +94,33 @@ for a in arts:
 <div class="card"><h2 class="card-t">Meer NVHP Nieuws</h2><ul class="bron-lijst">{gerel_html}</ul></div>'''
     pagina(f"{a['titel']} - NVHP Nieuws - FINrecht.nl", kaal(a['lead'])[:300], fn, body)
 
-# ---- overzicht ----
+# ---- overzicht: per week (op publicatiedatum), nieuwste week eerst ----
+def weekbereik(j, w):
+    ma = dt.date.fromisocalendar(j, w, 1)
+    zo = ma + dt.timedelta(days=6)
+    if ma.month == zo.month:
+        return f'{ma.day}–{zo.day} {MAANDEN[zo.month - 1]} {zo.year}'
+    return f'{ma.day} {MAANDEN[ma.month - 1]} – {zo.day} {MAANDEN[zo.month - 1]} {zo.year}'
+
+
 weken = {}
 for a in arts:
-    j, w, _ = dt.date.fromisoformat(a['editie']).isocalendar()
-    weken.setdefault((j, w, a['editie']), []).append(a)
-blokken = []
-for (j, w, ed), lijst in sorted(weken.items(), reverse=True):
+    j, w, _ = dt.date.fromisoformat(a['datum']).isocalendar()
+    weken.setdefault((j, w), []).append(a)
+blokken, weeknav = [], []
+for (j, w), lijst in sorted(weken.items(), reverse=True):
+    lijst.sort(key=lambda a: (a['datum'], a.get('volgorde', 0)), reverse=True)
+    wid = f'week-{j}-{w:02d}'
     items = ''.join(f'''<article class="nw-item">
   <p class="nw-cat"><span>{esc(a['categorie'])}</span> · {datum_nl(a['datum'])}</p>
   <h3><a href="nieuws-{a['slug']}.html">{esc(a['titel'])}</a></h3>
   <p>{a['lead']}</p>
   <p class="nw-bron">Bron: {esc(a['bronnaam'])}</p>
 </article>''' for a in lijst)
-    blokken.append(f'<section class="nw-week"><h2 class="sec-title">Week {w} – {j}</h2><div class="nw-grid">{items}</div></section>')
+    n = len(lijst)
+    blokken.append(f'<section class="nw-week" id="{wid}" aria-labelledby="{wid}-t"><h2 class="sec-title" id="{wid}-t">Week {w} <span class="nw-wk-dat">{weekbereik(j, w)} · {n} {"bericht" if n == 1 else "berichten"}</span></h2><div class="nw-grid">{items}</div></section>')
+    weeknav.append(f'<a href="#{wid}">Week {w}<span> ({n})</span></a>')
+weeknav_html = '<nav class="nw-weeknav" aria-label="Spring naar week"><span class="nw-wn-l">Weken:</span>' + ''.join(weeknav) + '</nav>'
 cats = sorted({a['categorie'] for a in arts})
 filt = '<div class="nw-filter" role="group" aria-label="Filter op onderwerp"><button type="button" class="on" data-cat="">Alles</button>' + \
        ''.join(f'<button type="button" data-cat="{esc(c)}">{esc(c)}</button>' for c in cats) + '</div>'
@@ -115,10 +128,12 @@ script = '''<script>
 (function(){var b=document.querySelectorAll('.nw-filter button');b.forEach(function(k){k.addEventListener('click',function(){
 var c=k.getAttribute('data-cat');b.forEach(function(x){x.classList.toggle('on',x===k)});
 document.querySelectorAll('.nw-item').forEach(function(i){i.hidden=c&&i.querySelector('.nw-cat span').textContent!==c});
-document.querySelectorAll('.nw-week').forEach(function(s){s.hidden=!s.querySelector('.nw-item:not([hidden])')});});});})();
+document.querySelectorAll('.nw-week').forEach(function(s){s.hidden=!s.querySelector('.nw-item:not([hidden])');
+var l=document.querySelector('.nw-weeknav a[href="#'+s.id+'"]');if(l)l.hidden=s.hidden;});});});})();
 </script>'''
 body = f'''<h1>NVHP Nieuws</h1>
 <div class="intro-box"><p class="kicker">NVHP Nieuws</p><p>Elke week de belangrijkste ontwikkelingen voor de Hypothecair Planner: standpunten en persberichten van de NVHP, nieuws uit de branche, fiscale standpunten van de Kennisgroepen van de Belastingdienst en praktijktips.</p><p class="meta">Laatste editie: {datum_nl(max(a['editie'] for a in arts))}</p></div>
+{weeknav_html}
 {filt}
 {''.join(blokken)}
 {VERANTWOORDING}
