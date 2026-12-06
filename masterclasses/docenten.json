@@ -52,12 +52,16 @@
   },
   "kuiper": {
     "naam": "René Kuiper",
-    "rol": "Docent opleiding Hypothecair Planner",
-    "bio": "René Kuiper is docent bij de opleiding tot Hypothecair Planner. Hij geeft op dit moment geen NVHP-masterclass.",
+    "rol": "FFP CFP® – kuiper act (advies, coaching & training)",
+    "bio": "René Kuiper FFP CFP® is eigenaar van kuiper act: advies, coaching en training. Na decennia als adviseur en bemiddelaar richt hij zich nu vooral op trainingen en opleidingen, zelfstandig en voor bekende instituten, waaronder de Leergang Hypothecair Planner. Hij adviseert nog enkele klanten over hun complete financiële planning en blijft zo dicht bij de praktijk. Daarnaast is hij een veelgevraagd spreker op congressen en webinars.",
     "opleidingen": [
       [
         "Leergang Hypothecair Planner",
         ""
+      ],
+      [
+        "kuiper act – trainingen en coaching",
+        "https://www.kuiperact.nl/"
       ]
     ]
   }
