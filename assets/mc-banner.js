@@ -32,7 +32,8 @@
     }).join('') + '</div>' +
     '<div class="mcb-nav"><button type="button" class="mcb-vorige" aria-label="Vorige masterclass">&#8249;</button>' +
     '<span class="mcb-tel">1/' + lijst.length + '</span>' +
-    '<button type="button" class="mcb-volgende" aria-label="Volgende masterclass">&#8250;</button></div></div>';
+    '<button type="button" class="mcb-volgende" aria-label="Volgende masterclass">&#8250;</button></div>' +
+    '<a class="mcb-alle" href="masterclasses.html">Alle masterclasses &#8250;</a></div>';
   main.insertBefore(el, main.firstChild);
 
   var items = el.querySelectorAll('.mcb-item'), tel = el.querySelector('.mcb-tel'), i = 0, timer = null;

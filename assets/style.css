@@ -641,3 +641,6 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 .op-inst td{border:0;padding:3px 0}
 .op-inst td::before{content:attr(data-l) ": ";font-weight:700;color:var(--navy)}}
 @media (max-width:760px){.op-inst caption{display:block}.op-inst tbody th{width:auto}}
+.mcb-alle{flex:none;font:700 12.5px/1 var(--body);color:var(--navy);background:#fff;border:1.5px solid var(--navy);text-decoration:none;padding:7px 11px;border-radius:3px;white-space:nowrap}
+.mcb-alle:hover{background:var(--navy);color:#fff}
+@media (max-width:760px){.mcb-alle{order:2}}
