@@ -581,3 +581,32 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 .mc-w-l{margin:0;padding-left:20px}
 .mc-w-l li{margin:0 0 8px}
 .mc-w .btn-n{display:inline-flex;align-items:center;min-height:40px;padding:8px 16px;text-decoration:none}
+/* belastingplan 2026 */
+.bp26-hyp ul{margin:0 0 8px;padding-left:20px}.bp26-hyp li{margin:4px 0}
+.bp26-toc{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px 20px;margin:0 0 16px}
+.bp26-toc-t{font:700 16px/1.3 var(--body);color:var(--navy);margin:0 0 8px}
+.bp26-toc ol{margin:0;padding-left:0;list-style:none;columns:2;column-gap:32px}
+.bp26-toc ol>li{break-inside:avoid;margin:0 0 10px}
+.bp26-toc ol>li>a{font-weight:700}
+.bp26-toc ul{margin:4px 0 0;padding-left:14px;font-size:14px}
+.bp26-toc ul li{margin:3px 0}
+.bp26 h2,.bp26 h3,.bp26 h4,.bp26-tab-wrap{scroll-margin-top:170px}
+.bp26 h2{font-size:24px;margin:32px 0 10px;color:var(--navy)}
+.bp26 h3{font-size:19px;margin:24px 0 8px;color:var(--navy)}
+.bp26 h4{font-size:16px;margin:18px 0 6px;color:var(--navy)}
+.bp26-tab-wrap{overflow-x:auto;margin:12px 0 18px;-webkit-overflow-scrolling:touch}
+.bp26-tab-wrap:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.bp26-tab{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+.bp26-tab caption{text-align:left;font:700 13px/1.4 var(--body);color:var(--navy);padding:0 0 6px;border-bottom:2px solid var(--navy);caption-side:top}
+.bp26-tab thead th{background:var(--navy);color:#fff;font-weight:700;text-align:right;padding:6px 10px;white-space:nowrap}
+.bp26-tab thead th:first-child,.bp26-tab thead td:first-child{background:var(--navy)}
+.bp26-tab tbody th{text-align:left;font-weight:400;padding:6px 10px 6px 0;border-bottom:1px solid #edf0f2}
+.bp26-tab td{text-align:right;padding:6px 10px;border-bottom:1px solid #edf0f2;white-space:nowrap}
+.bp26-tab tr.sub th{padding-left:18px}
+.bp26-tab tr.groep th{font-weight:700;color:var(--navy);padding-top:10px}
+.bp26-cel{margin:0;padding-left:18px}
+.bp26-noot{font-size:13px;color:var(--muted)}
+.bp26-fig{margin:12px 0 18px}.bp26-fig img{max-width:100%;height:auto;display:block;border-radius:4px}
+.bp26-fig figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.bp26-colofon{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:28px}
+@media (max-width:700px){.bp26-toc ol{columns:1}.bp26-tab{font-size:13px}.bp26 h2{font-size:21px}}
