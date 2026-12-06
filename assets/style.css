@@ -34,7 +34,7 @@ a:hover{color:var(--mint-t)}
   font:700 14px/1 var(--head);text-transform:uppercase;letter-spacing:.3px;padding:10px 12px 8px;border-radius:3px;transition:background .15s}
 .btn:hover{background:var(--mint-d)}
 .chev{width:8px;height:14px;flex:none;margin-top:-2px}
-.btn-n{display:inline-block;background:var(--navy);color:var(--navy)!important;text-decoration:none;font:700 13px/1 var(--body);
+.btn-n{display:inline-block;background:var(--navy);color:#fff!important;text-decoration:none;font:700 13px/1 var(--body);
   padding:10px 13px;border-radius:3px;transition:background .15s}
 .btn-n:hover{background:#2f5f86}
 
@@ -488,3 +488,17 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 .nw-weeknav a span{color:var(--muted)}
 .nw-weeknav a[hidden]{display:none}
 .nw-week{scroll-margin-top:16px}
+
+/* Mobiel: logo en menuknop op één regel; zoekveld wit (iOS) */
+@media (max-width:900px){
+  .head-in{flex-wrap:wrap;align-items:center;gap:12px;padding:10px 16px}
+  .fr-logo{flex:1 1 0;min-width:0;padding-top:0}
+  .fr-txt{min-width:0}
+  .fr-tag{white-space:normal;line-height:1.25}
+  .burger{flex:none;margin-left:0}
+  .head-in{position:relative}
+  .navtoggle{top:8px;right:12px;width:50px;height:50px}
+}
+.search input,.zoekbalk .search input{-webkit-appearance:none;appearance:none;background:#fff;color:var(--text)}
+.search input::-webkit-search-decoration{-webkit-appearance:none}
+.btn-n,.btn-n:visited{color:#fff!important}

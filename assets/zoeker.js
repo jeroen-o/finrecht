@@ -6,6 +6,7 @@
   var input = document.getElementById('zoeker-q');
   var box = document.getElementById('zoeker-res');
   if (!input) return;
+  if (window.matchMedia && matchMedia('(max-width: 600px)').matches) input.placeholder = 'Zoek wet, afkorting, nieuws…';
 
   var norm = function (s) {
     return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
