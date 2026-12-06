@@ -24,8 +24,8 @@ a{color:var(--link)}
 .navtoggle,.burger{display:none}
 
 /* Banners */
-.hero{height:284px;background-size:cover;background-position:center}
-.footer-hero{height:520px}
+.hero{height:min(38.5vw,460px);min-height:150px;background-size:cover;background-position:center}
+.footer-hero{height:min(38.5vw,460px)}
 
 /* Inhoud */
 .band{padding:24px 0}
@@ -80,8 +80,6 @@ main li p strong{font-weight:700}
   body{font-size:14px}
   .brand{font-size:15px}
   .brand img{height:32px}
-  .hero{height:150px}
-  .footer-hero{height:200px}
   h1{font-size:28px}
   .split,.contact{grid-template-columns:1fr}
   .btn{min-width:0;width:100%}
@@ -93,3 +91,10 @@ main li p strong{font-weight:700}
 }
 .gsc-control-cse,.gsc-control-cse *{box-sizing:content-box}
 .gsc-control-cse{padding:0!important;border:0!important;background:transparent!important}
+
+/* Slogan-balk */
+.slogan{background:#1b2a6b;color:#fff;padding:40px 0 44px}
+.slogan p{margin:0}
+.slogan-t{font:400 clamp(30px,4.2vw,58px)/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.5px}
+.hart{color:#f44336;display:inline-block;font-size:.85em;transform:translateY(-.08em);margin:0 .02em}
+.slogan-s{margin-top:22px!important;font:400 clamp(15px,1.6vw,22px)/1.3 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:#c5cae9;padding-left:4px}
