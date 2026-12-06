@@ -8,7 +8,17 @@
   "londema": {
     "naam": "Monique Londema",
     "rol": "Trainer en opleider",
-    "bio": "Monique Londema is professional op het gebied van totale financiële planning, met hypothecaire planning als specialisme. Zij verzorgt een breed aanbod aan masterclasses, van betaalbaarheid en NBI/CBI tot beleggen, samenwonen en de positie van de langstlevende."
+    "bio": "Monique Londema is professional op het gebied van totale financiële planning, met hypothecaire planning als specialisme. Zij verzorgt een breed aanbod aan masterclasses, van betaalbaarheid en NBI/CBI tot beleggen, samenwonen en de positie van de langstlevende. Daarnaast is zij docent bij de Leergang Hypothecair Planner van Impact en DFO.",
+    "opleidingen": [
+      [
+        "Leergang Hypothecair Planner – Impact Opleidingen",
+        "https://www.impact.nu/opleiding/leergang-hypothecair-planner"
+      ],
+      [
+        "Leergang Hypothecair Planner – DFO Opleidingen",
+        "https://www.dfo-opleidingen.nl/cursus/leergang-hypothecair-planner"
+      ]
+    ]
   },
   "gunneman": {
     "naam": "Reinier Gunneman",
@@ -53,11 +63,15 @@
   "kuiper": {
     "naam": "René Kuiper",
     "rol": "FFP CFP® – kuiper act (advies, coaching & training)",
-    "bio": "René Kuiper FFP CFP® is eigenaar van kuiper act: advies, coaching en training. Na decennia als adviseur en bemiddelaar richt hij zich nu vooral op trainingen en opleidingen, zelfstandig en voor bekende instituten, waaronder de Leergang Hypothecair Planner. Hij adviseert nog enkele klanten over hun complete financiële planning en blijft zo dicht bij de praktijk. Daarnaast is hij een veelgevraagd spreker op congressen en webinars.",
+    "bio": "René Kuiper FFP CFP® is eigenaar van kuiper act: advies, coaching en training. Na decennia als adviseur en bemiddelaar richt hij zich nu vooral op trainingen en opleidingen, zelfstandig en voor bekende instituten, waaronder de Leergang Hypothecair Planner bij Impact en DFO. Hij adviseert nog enkele klanten over hun complete financiële planning en blijft zo dicht bij de praktijk. Daarnaast is hij een veelgevraagd spreker op congressen en webinars.",
     "opleidingen": [
       [
-        "Leergang Hypothecair Planner",
-        ""
+        "Leergang Hypothecair Planner – Impact Opleidingen",
+        "https://www.impact.nu/opleiding/leergang-hypothecair-planner"
+      ],
+      [
+        "Leergang Hypothecair Planner – DFO Opleidingen",
+        "https://www.dfo-opleidingen.nl/cursus/leergang-hypothecair-planner"
       ],
       [
         "kuiper act – trainingen en coaching",
