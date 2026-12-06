@@ -1,0 +1,3 @@
+Zet hier docentfoto's neer, met de naam van de docent in de bestandsnaam
+(bijv. frank-paalman.jpg of "Frank Paalman.jpg"). De foto verschijnt op
+masterclasses.html bij de eerstvolgende build of wekelijkse update.

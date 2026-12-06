@@ -12,6 +12,7 @@ import html
 import json
 import os
 import re
+import urllib.parse
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(R)
@@ -40,10 +41,18 @@ def docentnaam(c):
 
 
 def avatar(naam):
-    for ext in ('jpg', 'png', 'webp'):
-        f = f'assets/img/trainers/{slug(naam)}.{ext}'
-        if os.path.exists(f):
-            return f'<img class="mc-foto" src="{f}" alt="{esc(naam)}" width="56" height="56" loading="lazy">'
+    """Zoekt een foto in assets/img/trainers/ op volledige naam of achternaam (bestandsnaam vrij)."""
+    map_ = 'assets/img/trainers'
+    fotos = []
+    if os.path.isdir(map_):
+        fotos = [f for f in sorted(os.listdir(map_)) if f.lower().rsplit('.', 1)[-1] in ('jpg', 'jpeg', 'png', 'webp')]
+    delen = [slug(w) for w in naam.split() if len(w) > 2]
+    kandidaten = [slug(naam)] + ([delen[-1]] if delen else [])
+    for k in kandidaten:
+        for f in fotos:
+            if k and k in slug(f.rsplit('.', 1)[0]):
+                src = urllib.parse.quote(f'{map_}/{f}')
+                return f'<img class="mc-foto" src="{src}" alt="Foto {esc(naam)}" width="56" height="56" loading="lazy">'
     ini = ''.join(w[0] for w in naam.split() if w[:1].isupper())[:2] or '?'
     return f'<span class="mc-foto mc-ini" aria-hidden="true">{esc(ini)}</span>'
 
