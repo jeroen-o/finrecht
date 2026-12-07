@@ -1,5 +1,5 @@
 {
- "peildatum": "2026-12-06",
+ "peildatum": "2026-12-07",
  "groepen": [
   {
    "id": "hypotheek",
@@ -474,10 +474,14 @@
     {
      "norm": "Startersvrijstelling – woningwaardegrens",
      "w2026": "€ 555.000",
-     "w2027": "nog niet bekend",
-     "status": "onbekend",
-     "toelichting": "Wordt jaarlijks bij ministeriële regeling vastgesteld. Rond Prinsjesdag 2026 is € 615.000 genoemd (secundaire bronnen); nog niet officieel gepubliceerd.",
+     "w2027": "€ 615.000",
+     "status": "definitief",
+     "toelichting": "Vastgesteld in de Bijstellingsregeling indirecte belastingen en de Provinciewet 2026 (Stcrt. 2025, 40375); geldt met ingang van 1 januari 2027. De grens wordt jaarlijks geïndexeerd met de gemiddelde WOZ-waarde en een jaar vooraf bekendgemaakt.",
      "bronnen": [
+      [
+       "Staatscourant 2025, 40375 – Bijstellingsregeling indirecte belastingen 2026",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2025-40375.html"
+      ],
       [
        "Wet BRV art. 15 lid 1 onderdeel p (geconsolideerd 2026)",
        "https://wetten.overheid.nl/BWBR0002740/"
@@ -492,7 +496,7 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Art. 15 lid 1 p 4°: 'niet uitkomt boven € 555.000'; Belastingdienst en Rijksoverheid noemen geen 2027-bedrag. Secundaire bronnen (Hypotheker, ABN AMRO) noemen € 615.000 — niet geverifieerd."
+     "bewijs": "Stcrt. 2025, 40375, art. I: in art. 15 lid 1 p 4° WBR '€ 555.000' vervangen door '€ 615.000'; art. VII lid 1: dit bedrag is van toepassing met ingang van 1 januari 2027."
     }
    ]
   },
