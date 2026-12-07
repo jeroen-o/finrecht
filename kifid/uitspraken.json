@@ -1,5 +1,5 @@
 {
- "peildatum": "2026-12-06",
+ "peildatum": "2026-12-07",
  "uitspraken": [
   {
    "nummer": "2025-0906",
@@ -654,6 +654,74 @@
    ],
    "url": "https://www.kifid.nl/media/dicgl4iy/uitspraak-2024-0772-bindend-pdf.pdf",
    "bewijs": "Uitkomst: 'Vorderingen afgewezen'; r.o. 3.1–3.6."
+  },
+  {
+   "nummer": "2026-1235",
+   "datum": "2026-11-26",
+   "instantie": "Geschillencommissie",
+   "thema": "Aanvraag, acceptatie en NHG",
+   "partij": "adviseur",
+   "uitkomst": "gedeeltelijk toegewezen",
+   "titel": "Hypotheek afgewezen na koop: geen resultaatsverbintenis, wel matiging door gebrekkige vastlegging",
+   "feiten": "De adviseur berekende een haalbare hypotheek op basis van een tijdelijk contract in een opleidingsfunctie met een intentieverklaring van de werkgever, en bevestigde via WhatsApp de opzet van biedingen onder voorbehoud van financiering. Na een geaccepteerd bod las de geldverstrekker de intentieverklaring als voorwaardelijk, rekende het inkomen volgens een andere regeling en wees de aanvraag af. Er waren geen adviesrapport en geen inventarisatieformulier; veel advies ging telefonisch.",
+   "oordeel": "De adviseur heeft een inspanningsverbintenis, geen resultaatsverbintenis; ook 'de hypotheek regelen' is geen garantie op acceptatie. De afwijzing was op basis van de tekst van de acceptatiegids niet voorzienbaar en de adviseur heeft zich voldoende ingespannen. Wel schoot hij tekort in vastlegging en communicatie: analyse, keuze voor de geldverstrekker en voorbehouden waren niet controleerbaar vastgelegd, waardoor een te positief beeld kon ontstaan. De nota wordt gehalveerd; taxatie- en notariskosten worden niet vergoed omdat die door de afwijzing komen, niet door de tekortkoming.",
+   "lessen": [
+    "Leg inventarisatie, haalbaarheidsanalyse en de reden voor de gekozen geldverstrekker schriftelijk vast; telefonisch advies zonder vastlegging werkt in een geschil tegen de adviseur.",
+    "Geef bij elke inschatting van de leencapaciteit en bij het afstemmen van biedingen expliciet en schriftelijk het voorbehoud van acceptatie door de geldverstrekker mee.",
+    "Toets bijzondere inkomenssituaties (tijdelijk contract, intentieverklaring, opleidingsfunctie) tegen de acceptatiegids en noteer welke regeling is toegepast en waarom.",
+    "Ook zonder aantoonbare schade kan een tekortkoming in vastlegging leiden tot matiging van de advies- en bemiddelingsvergoeding."
+   ],
+   "normen": [
+    "art. 7:401 BW",
+    "art. 6:248 lid 2 BW",
+    "art. 6:98 BW"
+   ],
+   "url": "https://www.kifid.nl/media/y1cdyope/uitspraak-2026-1235.pdf",
+   "bewijs": "Uitkomst op p. 1: 'Vordering gedeeltelijk toegewezen'; r.o. 4.3–4.5 (vastlegging), 4.6–4.7 (inspanningsverbintenis), 4.10–4.13 (niet voorzienbaar), 4.14–4.15 (matiging, geen schade)."
+  },
+  {
+   "nummer": "2026-1234",
+   "datum": "2026-11-26",
+   "instantie": "Geschillencommissie",
+   "thema": "Zorgplicht en advies",
+   "partij": "adviseur",
+   "uitkomst": "gedeeltelijk toegewezen",
+   "titel": "Ouder neemt tweede hypotheek voor schenking aan kind: adviseur moet risico's en voorbehouden vastleggen",
+   "feiten": "Een ouder wilde haar kind helpen bij de aankoop van een woning. Met bemiddeling van de adviseur nam zij een tweede hypotheek op haar eigen woning om een schenking te kunnen doen, en zij loste een studieschuld van het kind af. De hypotheekaanvraag van het kind werd later door de geldverstrekker afgewezen. De ouder vorderde haar advieskosten, taxatie- en notariskosten en extra rentelasten.",
+   "oordeel": "Het advies aan de ouder hing samen met de financiering voor het kind. De adviseur legde de financiële positie, wensen en mogelijkheden van beiden niet controleerbaar vast en voorzag zijn verwachtingen over de haalbaarheid niet steeds van voorbehouden; daardoor kon de ouder een te positief beeld krijgen van de kans van slagen. Dat is een schending van de zorgplicht en de advieskosten worden gehalveerd. De overige schade wordt afgewezen: niet aannemelijk is gemaakt dat de ouder bij betere waarschuwing anders had gehandeld, en de kosten volgen uit de niet-voorzienbare afwijzing.",
+   "lessen": [
+    "Bij een gekoppeld traject (ouder maakt vermogen vrij voor de aankoop van een kind) moet de adviseur de ouder er schriftelijk op wijzen dat de financiering van het kind nog niet zeker is, vóórdat de ouder onomkeerbare stappen zet.",
+    "Leg per betrokkene vast welke informatie is ingewonnen, welke risico's zijn besproken en welke verwachting is gewekt; dat is het ijkpunt waaraan Kifid de zorgplicht toetst.",
+    "Een tekortkoming in vastlegging leidt niet automatisch tot vergoeding van alle gevolgschade, maar wel tot matiging van de vergoeding voor de eigen dienstverlening."
+   ],
+   "normen": [
+    "art. 7:401 BW",
+    "art. 6:248 lid 2 BW",
+    "art. 6:98 BW"
+   ],
+   "url": "https://www.kifid.nl/media/zb4boiku/uitspraak-2026-1234.pdf",
+   "bewijs": "Uitkomst op p. 1: 'Vordering gedeeltelijk toegewezen'; r.o. 4.3–4.5 (vastlegging en communicatie), 4.14 (matiging advieskosten), 4.15–4.17 (overige schade afgewezen)."
+  },
+  {
+   "nummer": "2026-1232",
+   "datum": "2026-11-26",
+   "instantie": "Geschillencommissie",
+   "thema": "Kosten en beloning",
+   "partij": "adviseur",
+   "uitkomst": "afgewezen",
+   "titel": "Bereidstellingsprovisie na vertraagde acceptatie: eerder waarschuwen had gekund, maar geen aansprakelijkheid",
+   "feiten": "Tijdens het acceptatietraject bleef de geldverstrekker maandenlang aanvullende vragen stellen over een salarisstijging en ouderschapsverlof van de consument. Het bindend aanbod moest daardoor vóór passeren worden verlengd, waarbij bereidstellingsprovisie verschuldigd werd (orde van grootte enkele honderden euro's). De consument verweet de adviseur traagheid, onvoldoende regie en het niet tijdig waarschuwen voor die provisie.",
+   "oordeel": "Niet iedere vertraging is een tekortkoming; de voortgang hing ook af van de beoordeling door de geldverstrekker en van stukken van derden. De communicatie had duidelijker en voortvarender gekund, en de adviseur had eerder en nadrukkelijker kunnen wijzen op het risico van bereidstellingsprovisie bij verlenging. Omdat niet vaststaat dat de vertraging aan de adviseur te wijten is, de provisie in de documentatie van de geldverstrekker stond, een eerdere waarschuwing de kosten niet had voorkomen en de consument zelf met de verlenging instemde, volgt geen aansprakelijkheid. Klachten over de aankoopbemiddeling zijn niet behandelbaar.",
+   "lessen": [
+    "Wijs de klant bij uitbrengen van het aanbod expliciet op de geldigheidsduur en de kosten van verlenging (bereidstellingsprovisie), en herhaal dat zodra de acceptatie uitloopt.",
+    "Communiceer tijdig en concreet welke aanvullende stukken de geldverstrekker vraagt (bijv. werkgeversverklaring, verlofsituatie) en bewaar die correspondentie.",
+    "Houd de opdracht hypotheekadvies gescheiden van eventuele aankoopbemiddeling in de opdrachtbevestiging en de factuur."
+   ],
+   "normen": [
+    "art. 7:401 BW"
+   ],
+   "url": "https://www.kifid.nl/media/1lsczjep/uitspraak-2026-1232-bindend.pdf",
+   "bewijs": "Uitkomst op p. 1: 'Vordering afgewezen'; r.o. 3.1 (aankoopbemiddeling niet behandelbaar), 3.2–3.5 (vertraging niet toerekenbaar), 3.7 (bereidstellingsprovisie)."
   }
  ]
 }
