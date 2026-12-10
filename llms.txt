@@ -17,7 +17,7 @@ Taal: Nederlands. De informatie is geen advies; raadpleeg altijd de actuele wett
 - [NVHP Wettenbundel 2027 – Wetgeving Financiële Dienstverlening](https://finrecht.nl/wettenbundel.html): NVHP Wettenbundel 2027: Wetgeving Financiële Dienstverlening, compleet naslagwerk per 1 januari 2027 voor de financieel adviseur en Hypothecair Planner.
 - [Syllabus Leergang Hypothecaire Planning (NVHP)](https://finrecht.nl/syllabus.html): De vier NVHP-leerboeken van de Leergang Hypothecaire Planning (editie 2025) voor de opleiding tot Erkend Hypothecair Planner: recht en fiscaliteit, planning, financieren en de klant in beeld.
 - [NVHP Nieuws – actueel voor de Hypothecair Planner](https://finrecht.nl/nvhp-nieuws.html): Wekelijks actueel nieuws voor de Hypothecair Planner (editie 2026-12-10): NVHP-standpunten, branchenieuws, Kennisgroepen Belastingdienst en praktijktips.
-- [NVHP Masterclasses – data, locaties en docenten](https://finrecht.nl/masterclasses.html): Overzicht van 38 aankomende NVHP-masterclasses voor de Hypothecair Planner: data, locaties, begin- en eindtijden, beschikbaarheid, PE-punten en docenten.
+- [NVHP Masterclasses – data, locaties en docenten](https://finrecht.nl/masterclasses.html): Overzicht van 37 aankomende NVHP-masterclasses voor de Hypothecair Planner: data, locaties, begin- en eindtijden, beschikbaarheid, PE-punten en docenten.
 - [Disclaimer](https://finrecht.nl/disclaimer.html): Disclaimer van FINrecht.nl: de informatie is met zorg samengesteld maar is geen advies; raadpleeg altijd de actuele wet- en regelgeving.
 
 ## NVHP Nieuws (laatste editie)
@@ -156,7 +156,7 @@ Bron en inschrijving: https://mc.hypothecairplanner.nl/ – overzicht op https:/
 - AI Onderhoud en Nazorg: eerstvolgende 2026-12-16 in Hoevelaken (1 data)
 - Beleggen voor de Hypothecair Planner: eerstvolgende 2026-12-11 in Ridderkerk (1 data)
 - De Kracht van Aandacht: eerstvolgende 2026-12-17 in Hoevelaken (1 data)
-- De Nieuwe pensioenwet: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (3 data)
+- De Nieuwe pensioenwet: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (2 data)
 - Estate Planning in Box 3: eerstvolgende 2026-12-15 in Zwolle (2 data)
 - Financiering buiten gedragscode: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (2 data)
 - Hypotheekmaster 2026: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (7 data)

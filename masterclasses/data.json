@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-10T05:41:38.276Z",
+ "opgehaald": "2026-12-10T15:41:23.106Z",
  "bron": "https://mc.hypothecairplanner.nl/",
  "cursussen": [
   {
@@ -30,7 +30,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Heerenveen",
-     "plaatsen": 0,
+     "plaatsen": 1,
      "prijs": "€ 162,50"
     },
     {
@@ -75,7 +75,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "De Bonte Wever Assen",
-     "plaatsen": 5,
+     "plaatsen": 4,
      "prijs": "€ 162,50"
     }
    ],
@@ -111,7 +111,7 @@
    "pe": "1",
    "prijs": "€ 243,50",
    "seh": "3A",
-   "oms": "AI Gespreksverslagen\n\nMaak gespreksverslagen zonder tijdrovend notuleren en verhoog de kwaliteit van je dossiers. AI helpt je om gesprekken automatisch vast te leggen, te structureren en samen te vatten. Zo houd je meer tijd over voor persoonlijk advies en verbeter je je klantdossiers zonder extra administratieve lasten. Op dit punt dus altijd jouw dossier compleet!\n\nMet deze masterclass leer je AI inzetten om gespreksverslagen efficiënter te maken. Geen theorie, maar direct toepasbare tools en technieken waarmee je:\n\n• Tijd bespaart – AI genereert automatisch gestructureerde samenvattingen van je klantgesprekken.\n• Nauwkeurig rapporteert – Minder kans op fouten en vollediger klantdossier.\n• Meer focus op advies houdt – Minder administratie, meer tijd voor je klant.\n• AVG-proof en ethisch verantwoord werkt – Veilige en compliant omgang met klantgegevens.\n\nWat kun je verwachten?\n\n• Live demo – Zie hoe AI gespreksverslagen transcribeert, samenvat en omzet in bruikbare rapporten.\n• Praktische oefeningen – Neem je laptop mee en pas AI direct toe op je eigen cases.\n• AI-toolkit – Overzicht van relevante tools zoals ChatGPT, CoPilot en Fireflies.ai.\n• AVG-proof werkwijze – Leer hoe je veilig en verantwoord met AI werkt in je adviespraktijk.\n\nVoor wie?\n\nVoor hypothecair planners die efficiënter en slimmer willen werken met AI. Wil jij minder tijd besteden aan administratie en meer tijd overhouden voor je klant? Dan is deze masterclass perfect voor jou!\n\nVoorwaarde: Neem je laptop (plus oplader) met ChatGPT, Microsoft CoPilot of Google Gemini mee.\n\n* LET OP:\n\nDeze masterclass vereist basiskennis van AI. Heb je die niet of is die inmiddels weggezakt dan kan je als deelnemer aan bij de masterclass van 9 september vanaf 12:15 gratis deelnemen aan een basiscursus, waarin je alle basiskennis meekrijgt die je voor dit specifieke onderwerp nodig hebt. Geef je hiervoor apart op door hier te klikken",
+   "oms": "AI Gespreksverslagen\n\nMaak gespreksverslagen zonder tijdrovend notuleren en verhoog de kwaliteit van je dossiers. AI helpt je om gesprekken automatisch vast te leggen, te structureren en samen te vatten. Zo houd je meer tijd over voor persoonlijk advies en verbeter je je klantdossiers zonder extra administratieve lasten. Op dit punt dus altijd jouw dossier compleet!\n\nMet deze masterclass leer je AI inzetten om gespreksverslagen efficiënter te maken. Geen theorie, maar direct toepasbare tools en technieken waarmee je:\n\n• Tijd bespaart – AI genereert automatisch gestructureerde samenvattingen van je klantgesprekken.\n• Nauwkeurig rapporteert – Minder kans op fouten en vollediger klantdossier.\n• Meer focus op advies houdt – Minder administratie, meer tijd voor je klant.\n• AVG-proof en ethisch verantwoord werkt – Veilige en compliant omgang met klantgegevens.\n\nWat kun je verwachten?\n\n• Live demo – Zie hoe AI gespreksverslagen transcribeert, samenvat en omzet in bruikbare rapporten.\n• Praktische oefeningen – Neem je laptop mee en pas AI direct toe op je eigen cases.\n• AI-toolkit – Overzicht van relevante tools zoals ChatGPT, CoPilot en Fireflies.ai.\n• AVG-proof werkwijze – Leer hoe je veilig en verantwoord met AI werkt in je adviespraktijk.\n\nVoor wie?\n\nVoor hypothecair planners die efficiënter en slimmer willen werken met AI. Wil jij minder tijd besteden aan administratie en meer tijd overhouden voor je klant? Dan is deze masterclass perfect voor jou!\n\nVoorwaarde: Neem je laptop (plus oplader) met een betaalde versie ChatGPT, Microsoft CoPilot of Google Gemini mee.\n\n* LET OP:\n\nDeze masterclass vereist basiskennis van AI. Heb je die niet of is die inmiddels weggezakt dan adviseren wij je de mail die je een week voor aanvang ontvangt door te nemen en het programma wat Reinier gemaakt heeft te volgen. (duur 30 minuten)",
    "docent": "Reinier Gunneman is al jaren lid van de NVHP en werkzaam op het gebied van financieel advies, hypothecaire planning en echtscheidingsadvies. Hij heeft inmiddels honderden adviseurs getraind in het gebruik van AI in hun dagelijkse werk.\n\n1 PE punt NVHP, 3A punten SEH, 3 PT punten CFP",
    "imgs": [],
    "rijen": [
@@ -139,7 +139,7 @@
      "eind": "17:00",
      "docent": "Reinier Gunneman",
      "locatie": "Hoevelaken",
-     "plaatsen": 0,
+     "plaatsen": 1,
      "prijs": "€ 243,50"
     }
    ],
@@ -249,15 +249,6 @@
      "docent": "Frank Paalman",
      "locatie": "Hoevelaken",
      "plaatsen": 7,
-     "prijs": "€ 162,50"
-    },
-    {
-     "datum": "18-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Frank Paalman",
-     "locatie": "De Bonte Wever Assen",
-     "plaatsen": 19,
      "prijs": "€ 162,50"
     }
    ],
@@ -395,7 +386,7 @@
      "eind": "13:00",
      "docent": "Rob Timmermans",
      "locatie": "Hoevelaken",
-     "plaatsen": 0,
+     "plaatsen": 1,
      "prijs": "€ 162,50"
     },
     {
@@ -413,7 +404,7 @@
      "eind": "13:00",
      "docent": "Rob Timmermans",
      "locatie": "De Bonte Wever Assen",
-     "plaatsen": 14,
+     "plaatsen": 13,
      "prijs": "€ 162,50"
     },
     {
@@ -527,7 +518,7 @@
      "eind": "13:00",
      "docent": "Eric Bastiaan Pothoven",
      "locatie": "Hoevelaken",
-     "plaatsen": 16,
+     "plaatsen": 15,
      "prijs": "€ 162,50"
     }
    ],
@@ -549,7 +540,7 @@
      "eind": "17:00",
      "docent": "Monique Londema Trainer en Opleider",
      "locatie": "Hoevelaken",
-     "plaatsen": 2,
+     "plaatsen": 7,
      "prijs": "€ 162,50"
     }
    ],
