@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-07T05:41:35.024Z",
+ "opgehaald": "2026-12-10T05:41:38.276Z",
  "bron": "https://mc.hypothecairplanner.nl/",
  "cursussen": [
   {
@@ -75,7 +75,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "De Bonte Wever Assen",
-     "plaatsen": 6,
+     "plaatsen": 5,
      "prijs": "€ 162,50"
     }
    ],
@@ -217,7 +217,7 @@
      "eind": "17:00",
      "docent": "Jan Kilkens",
      "locatie": "Hoevelaken",
-     "plaatsen": 5,
+     "plaatsen": 4,
      "prijs": "€ 243,50"
     }
    ],
@@ -234,21 +234,12 @@
    "imgs": [],
    "rijen": [
     {
-     "datum": "07-12-2026",
-     "begin": "09:15",
-     "eind": "13:00",
-     "docent": "Frank Paalman",
-     "locatie": "Oostzaan",
-     "plaatsen": 16,
-     "prijs": "€ 162,50"
-    },
-    {
      "datum": "14-12-2026",
      "begin": "13:15",
      "eind": "17:00",
      "docent": "Frank Paalman",
      "locatie": "Eindhoven Van der Valk",
-     "plaatsen": 15,
+     "plaatsen": 14,
      "prijs": "€ 162,50"
     },
     {
@@ -266,7 +257,7 @@
      "eind": "17:00",
      "docent": "Frank Paalman",
      "locatie": "De Bonte Wever Assen",
-     "plaatsen": 18,
+     "plaatsen": 19,
      "prijs": "€ 162,50"
     }
    ],
@@ -281,17 +272,7 @@
    "oms": "Draagplichtovereenkomst\n\nDoel\n\n\"Wil jij ook zelfverzekerd een draagplichtovereenkomst aan je klanten kunnen adviseren en uitleggen? Laat je in deze Masterclass in een halve dag alles uitleggen over de (on-)mogelijkheden van de draagplichtovereenkomst!\n\nWil je voor de Masterclass graag een laptop of tablet meenemen? Deze heb je tijdens de Masterclass nodig.",
    "docent": "Eric Pothoven is ervaren financieel adviseur. In 2019 heb ik de stap gemaakt om bij Lindenhaeghe de fiscale trainingen te gaan geven en schrijven. De eigenwoningregeling kent daarom weinig geheimen meer voor mij. Daarbij geef ik zelf ook nog actief hypotheekadvies. Een supermooie combinatie! Ik heb er zin in om jullie helemaal bij te praten over de (on-)mogelijkheden van het toepassen van de afwijkende interne draagplicht (draagplichtovereenkomst)\n\n1 PE punt NVHP, 3A punten SEH",
    "imgs": [],
-   "rijen": [
-    {
-     "datum": "08-12-2026",
-     "begin": "09:15",
-     "eind": "13:00",
-     "docent": "Eric Bastiaan Pothoven",
-     "locatie": "Hoevelaken",
-     "plaatsen": 0,
-     "prijs": "€ 243,50"
-    }
-   ],
+   "rijen": [],
    "foto": ""
   },
   {
@@ -432,7 +413,7 @@
      "eind": "13:00",
      "docent": "Rob Timmermans",
      "locatie": "De Bonte Wever Assen",
-     "plaatsen": 16,
+     "plaatsen": 14,
      "prijs": "€ 162,50"
     },
     {
@@ -546,7 +527,7 @@
      "eind": "13:00",
      "docent": "Eric Bastiaan Pothoven",
      "locatie": "Hoevelaken",
-     "plaatsen": 18,
+     "plaatsen": 16,
      "prijs": "€ 162,50"
     }
    ],
@@ -677,15 +658,6 @@
    "imgs": [],
    "rijen": [
     {
-     "datum": "07-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Frank Paalman",
-     "locatie": "Oostzaan",
-     "plaatsen": 3,
-     "prijs": "€ 162,50"
-    },
-    {
      "datum": "10-12-2026",
      "begin": "09:15",
      "eind": "13:00",
@@ -710,15 +682,6 @@
      "docent": "Frank Paalman",
      "locatie": "Hoevelaken",
      "plaatsen": 5,
-     "prijs": "€ 162,50"
-    },
-    {
-     "datum": "18-12-2026",
-     "begin": "09:15",
-     "eind": "13:00",
-     "docent": "Frank Paalman",
-     "locatie": "De Bonte Wever Assen",
-     "plaatsen": 21,
      "prijs": "€ 162,50"
     }
    ],
