@@ -1,5 +1,5 @@
 {
- "peildatum": "2026-12-07",
+ "peildatum": "2026-12-13",
  "groepen": [
   {
    "id": "hypotheek",
@@ -8,13 +8,17 @@
     {
      "norm": "AFM-toetsrente (rentevast < 10 jaar)",
      "w2026": "5% (geldt 4e kwartaal 2026; gepubliceerd 15-09-2026)",
-     "w2027": "nog niet bekend",
-     "status": "onbekend",
-     "toelichting": "De AFM publiceert de toetsrente voor het 1e kwartaal 2027 medio december 2026; wettelijk minimum is 5%.",
+     "w2027": "5% (geldt 1e kwartaal 2027; gepubliceerd 11-12-2026)",
+     "status": "definitief",
+     "toelichting": "De AFM heeft de toetsrente voor het 1e kwartaal 2027 vastgesteld op 5% (gelijk aan het wettelijk minimum). Geldt voor hypotheken met een rentevastperiode korter dan 10 jaar; is de geoffreerde rente hoger, dan rekent de aanbieder met die rente. Het 2e kwartaal 2027 volgt medio maart 2027.",
      "bronnen": [
       [
        "AFM – Hypothecair krediet",
        "https://www.afm.nl/nl-nl/sector/kredietaanbieders/hypothecair-krediet"
+      ],
+      [
+       "AFM – Toetsrente hypotheken eerste kwartaal 2027 is 5%",
+       "https://www.afm.nl/nl-nl/sector/actueel/2026/dec/sb-toetsrente-hypotheken"
       ],
       [
        "AFM – Toetsrente vierde kwartaal 2026 is 5%",
@@ -26,7 +30,7 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "AFM-sectorbericht 15-09-2026: 'Toetsrente hypotheken vierde kwartaal 2026 is 5%'; peildatum volgens berekeningsregel: eerste dag van de laatste maand van het lopende kwartaal (Trhk art. 3 lid 10: 'De gemiddelde debetrentevoet bedraagt ten minste vijf procent'). Op 06-12-2026 nog geen bericht over Q1 2027 gevonden."
+     "bewijs": "AFM-nieuwsbericht 11-12-2026: 'De toetsrente voor het eerste kwartaal van 2027 bedraagt 5%.' Eerder: AFM-sectorbericht 15-09-2026 (4e kwartaal 2026: 5%). Trhk art. 3 lid 10: minimaal 5%."
     },
     {
      "norm": "Maximale LTV (hypotheek t.o.v. woningwaarde)",

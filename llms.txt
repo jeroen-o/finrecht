@@ -16,12 +16,13 @@ Taal: Nederlands. De informatie is geen advies; raadpleeg altijd de actuele wett
 - [Opleiding hypotheekadviseur: word Erkend Hypothecair Planner](https://finrecht.nl/opleiding-hypothecair-planner.html): Opleiding hypotheekadviseur op hbo-niveau: van Wft Hypothecair Krediet naar Erkend Hypothecair Planner. Leergang (10 lesdagen), examen, kosten, startdata en de drie opleidingsinstituten op een rij.
 - [NVHP Wettenbundel 2027 – Wetgeving Financiële Dienstverlening](https://finrecht.nl/wettenbundel.html): NVHP Wettenbundel 2027: Wetgeving Financiële Dienstverlening, compleet naslagwerk per 1 januari 2027 voor de financieel adviseur en Hypothecair Planner.
 - [Syllabus Leergang Hypothecaire Planning (NVHP)](https://finrecht.nl/syllabus.html): De vier NVHP-leerboeken van de Leergang Hypothecaire Planning (editie 2025) voor de opleiding tot Erkend Hypothecair Planner: recht en fiscaliteit, planning, financieren en de klant in beeld.
-- [NVHP Nieuws – actueel voor de Hypothecair Planner](https://finrecht.nl/nvhp-nieuws.html): Wekelijks actueel nieuws voor de Hypothecair Planner (editie 2026-12-10): NVHP-standpunten, branchenieuws, Kennisgroepen Belastingdienst en praktijktips.
-- [NVHP Masterclasses – data, locaties en docenten](https://finrecht.nl/masterclasses.html): Overzicht van 37 aankomende NVHP-masterclasses voor de Hypothecair Planner: data, locaties, begin- en eindtijden, beschikbaarheid, PE-punten en docenten.
+- [NVHP Nieuws – actueel voor de Hypothecair Planner](https://finrecht.nl/nvhp-nieuws.html): Wekelijks actueel nieuws voor de Hypothecair Planner (editie 2026-12-13): NVHP-standpunten, branchenieuws, Kennisgroepen Belastingdienst en praktijktips.
+- [NVHP Masterclasses – data, locaties en docenten](https://finrecht.nl/masterclasses.html): Overzicht van 30 aankomende NVHP-masterclasses voor de Hypothecair Planner: data, locaties, begin- en eindtijden, beschikbaarheid, PE-punten en docenten.
 - [Disclaimer](https://finrecht.nl/disclaimer.html): Disclaimer van FINrecht.nl: de informatie is met zorg samengesteld maar is geen advies; raadpleeg altijd de actuele wet- en regelgeving.
 
 ## NVHP Nieuws (laatste editie)
 
+- [AFM: toetsrente voor het eerste kwartaal van 2027 blijft 5%](https://finrecht.nl/nieuws-2026-12-13-afm-toetsrente-eerste-kwartaal-2027.html): De AFM heeft de toetsrente voor hypotheken met een rentevastperiode korter dan tien jaar voor het eerste kwartaal van 2027 vastgesteld op 5%. Dat is gelijk aan het wettelijk minimum en aan het vierde… (2026-12-13, Toezicht)
 - [Minister Heinen: aanbieders en adviseurs moeten klanten tijdig wijzen op gevolgen van pensioen voor de leencapaciteit](https://finrecht.nl/nieuws-2026-12-10-heinen-kamervragen-pensioeninkomen-hypotheek.html): In antwoorden op Kamervragen over de strengere pensioentoets bij banken legt minister Heinen (Financiën) de voorlichting over pensioen en leencapaciteit nadrukkelijk bij aanbieders en adviseurs. De… (2026-12-10, Financieren)
 - [AFM scherpt verwachtingen aan bij aflopende aflossingsvrije hypotheek: aantoonbaar zoeken naar herfinanciering en respijt vóór verkoop](https://finrecht.nl/nieuws-2026-12-10-afm-verwachtingen-afloop-aflossingsvrije-hypotheek.html): Volgens InFinance heeft de AFM hypotheekaanbieders per brief laten weten dat de periodieke rapportage over klantactivatie bij aflossingsvrije hypotheken wordt vervangen. In de toelichting beschrijft… (2026-12-10, Toezicht)
 - [Kifid 2026-1253: klacht over te hoge indicatie in gratis oriëntatiegesprek niet behandelbaar – adviesrelatie ontstond pas later](https://finrecht.nl/nieuws-2026-12-10-kifid-orientatiegesprek-geen-adviesrelatie.html): Consumenten die op basis van een te ruim ingeschatte leencapaciteit hun woning verkochten, kunnen bij Kifid niet terecht. Volgens de Geschillencommissie was het gratis oriëntatiegesprek vrijblijvend… (2026-12-10, Toezicht)
@@ -41,11 +42,10 @@ Taal: Nederlands. De informatie is geen advies; raadpleeg altijd de actuele wett
 - [Ledenraadpleging: 93% wil informatieplicht over fundering al bij oriëntatie](https://finrecht.nl/nieuws-2026-12-06-ledenraadpleging-fundering-belastinggegevens-alternatieve-aanbieders.html): Uit de NVHP-ledenraadpleging blijkt brede steun voor een verplichte funderingsinformatie voor kopers en voor toezicht op alternatieve aanbieders. Over toegang van geldverstrekkers tot… (2026-12-06, NVHP-standpunt)
 - [Vaknotitie NVHP: hypotheekadvies verschuift van transactie naar klantbegeleiding](https://finrecht.nl/nieuws-2026-12-06-vaknotitie-van-transactie-naar-klantbegeleiding.html): In de vaknotitie ‘Fundamentele veranderingen bij hypotheken’ verwacht de NVHP strengere kredietvoorwaarden en meer monitoring tijdens de looptijd, mede door het prudentiële ECB-toezicht. Dat raakt… (2026-12-06, Branche)
 - [Renteherziening: klanten met 10 jaar rentevast tegen 2% of minder tijdig benaderen](https://finrecht.nl/nieuws-2026-12-06-renteherziening-lage-rente-2019-2021.html): Klanten die tussen 2019 en 2021 een rentevaste periode van tien jaar afsloten tegen 2% of lager, krijgen bij renteherziening te maken met aanzienlijk hogere lasten. Volgens de NVHP spelen banken en… (2026-12-06, Praktijk)
-- [Funderingsrisico: de klasse komt pas bij de taxatie, het gesprek hoort vóór het bod](https://finrecht.nl/nieuws-2026-12-06-funderingsrisico-in-het-adviesgesprek.html): Sinds 1 april 2026 staat de funderingsrisicoklasse A tot en met E in elk taxatierapport. Omdat de taxatie pas na de koopovereenkomst komt, ligt de taak van de adviseur vóór het bod. (2026-12-06, Fundering)
 
-## Normen 2026 en 2027 (stand 2026-12-07; status geldt voor 2027)
+## Normen 2026 en 2027 (stand 2026-12-13; status geldt voor 2027)
 
-- AFM-toetsrente (rentevast < 10 jaar): 2026 5% (geldt 4e kwartaal 2026; gepubliceerd 15-09-2026); 2027 nog niet bekend (onbekend). Bron: https://www.afm.nl/nl-nl/sector/kredietaanbieders/hypothecair-krediet, https://www.afm.nl/nl-nl/sector/actueel/2026/sep/sb-toetsrente – https://finrecht.nl/normen-2027.html#hypotheek
+- AFM-toetsrente (rentevast < 10 jaar): 2026 5% (geldt 4e kwartaal 2026; gepubliceerd 15-09-2026); 2027 5% (geldt 1e kwartaal 2027; gepubliceerd 11-12-2026) (definitief). Bron: https://www.afm.nl/nl-nl/sector/kredietaanbieders/hypothecair-krediet, https://www.afm.nl/nl-nl/sector/actueel/2026/dec/sb-toetsrente-hypotheken – https://finrecht.nl/normen-2027.html#hypotheek
 - Maximale LTV (hypotheek t.o.v. woningwaarde): 2026 100% (106% bij energiebesparende voorzieningen); 2027 100% (106% bij energiebesparende voorzieningen) (definitief). Bron: https://wetten.overheid.nl/BWBR0032503/, https://zoek.officielebekendmakingen.nl/stcrt-2026-38415.pdf – https://finrecht.nl/normen-2027.html#hypotheek
 - Extra leenruimte energielabel (aankoop; bedrag buiten financieringslast): 2026 E/F/G € 0; C/D € 5.000; A/B € 10.000; A+/A++ € 20.000; A+++ € 25.000; A++++ € 30.000; A++++ met energieprestatiegarantie ≥ 10 jaar € 40.000; 2027 E/F/G € 0; C/D € 5.000; A/B € 10.000; A+/A++ € 20.000; A+++ € 25.000; A++++ € 30.000; A++++ met energieprestatiegarantie ≥ 10 jaar € 40.000 (definitief). Bron: https://zoek.officielebekendmakingen.nl/stcrt-2025-36471.pdf, https://zoek.officielebekendmakingen.nl/stcrt-2026-38415.pdf – https://finrecht.nl/normen-2027.html#hypotheek
 - Extra leenruimte energiebesparende maatregelen (bestaande woning): 2026 E/F/G € 20.000; C/D € 15.000; A/B € 10.000; A+/A++ € 10.000; A+++ en A++++ € 0; zonder (geldig) label max. € 10.000; 2027 E/F/G € 20.000; C/D € 15.000; A/B € 10.000; A+/A++ € 10.000; A+++ en A++++ € 0; zonder (geldig) label max. € 10.000 (definitief). Bron: https://zoek.officielebekendmakingen.nl/stcrt-2025-36471.pdf, https://wetten.overheid.nl/BWBR0032503/ – https://finrecht.nl/normen-2027.html#hypotheek
@@ -111,8 +111,9 @@ Pagina: https://finrecht.nl/opleiding-hypothecair-planner.html
 - Kan ik de opleiding naast mijn werk volgen? Ja. De lesdagen zijn verspreid over enkele maanden, zodat je de leergang naast je werk als adviseur kunt volgen. Reken wel op een flinke studielast tussen de lesdagen door.
 - Hoe houd ik mijn kennis als Hypothecair Planner actueel? Erkend Hypothecair Planners volgen jaarlijks verplicht opleidingen en trainingen. De NVHP organiseert daarvoor masterclasses over actuele thema's; die zijn ook open voor hypotheek- en financieel professionals die (nog) geen Hypothecair Planner zijn.
 
-## Kifid-uitspraken over hypotheekadvies, met lessen voor de adviseur (stand 2026-12-07)
+## Kifid-uitspraken over hypotheekadvies, met lessen voor de adviseur (stand 2026-12-13)
 
+- [Kifid 2026-1250 (2026-12-01, Geschillencommissie, afgewezen): Na scheiding: bank die alleen als geldverstrekker beoordeelt, hoeft niet te adviseren om met de aanvraag te wachten](https://finrecht.nl/kifid-uitspraken.html#gc-2026-1250): Er was geen adviesrelatie. Een jaren eerder getekende adviesofferte was nooit tot een adviestraject gekomen, er waren geen adviesgesprekken en geen advieskosten. Informatie geven en de kredietwaardigheid beoordelen is… Les: Maak bij scheiding vooraf duidelijk of je adviseert of alleen een aanvraag beoordeelt; het verschil bepaalt de omvang van de zorgplicht.
 - [Kifid 2026-1235 (2026-11-26, Geschillencommissie, gedeeltelijk toegewezen): Hypotheek afgewezen na koop: geen resultaatsverbintenis, wel matiging door gebrekkige vastlegging](https://finrecht.nl/kifid-uitspraken.html#gc-2026-1235): De adviseur heeft een inspanningsverbintenis, geen resultaatsverbintenis; ook 'de hypotheek regelen' is geen garantie op acceptatie. De afwijzing was op basis van de tekst van de acceptatiegids niet voorzienbaar en de… Les: Leg inventarisatie, haalbaarheidsanalyse en de reden voor de gekozen geldverstrekker schriftelijk vast; telefonisch advies zonder vastlegging werkt in een geschil tegen de adviseur.
 - [Kifid 2026-1234 (2026-11-26, Geschillencommissie, gedeeltelijk toegewezen): Ouder neemt tweede hypotheek voor schenking aan kind: adviseur moet risico's en voorbehouden vastleggen](https://finrecht.nl/kifid-uitspraken.html#gc-2026-1234): Het advies aan de ouder hing samen met de financiering voor het kind. De adviseur legde de financiële positie, wensen en mogelijkheden van beiden niet controleerbaar vast en voorzag zijn verwachtingen over de… Les: Bij een gekoppeld traject (ouder maakt vermogen vrij voor de aankoop van een kind) moet de adviseur de ouder er schriftelijk op wijzen dat de financiering van het kind nog niet zeker is, vóórdat de…
 - [Kifid 2026-1232 (2026-11-26, Geschillencommissie, afgewezen): Bereidstellingsprovisie na vertraagde acceptatie: eerder waarschuwen had gekund, maar geen aansprakelijkheid](https://finrecht.nl/kifid-uitspraken.html#gc-2026-1232): Niet iedere vertraging is een tekortkoming; de voortgang hing ook af van de beoordeling door de geldverstrekker en van stukken van derden. De communicatie had duidelijker en voortvarender gekund, en de adviseur had… Les: Wijs de klant bij uitbrengen van het aanbod expliciet op de geldigheidsduur en de kosten van verlenging (bereidstellingsprovisie), en herhaal dat zodra de acceptatie uitloopt.
@@ -151,23 +152,20 @@ Pagina: https://finrecht.nl/opleiding-hypothecair-planner.html
 
 Bron en inschrijving: https://mc.hypothecairplanner.nl/ – overzicht op https://finrecht.nl/masterclasses.html
 
-- Actualiteiten: eerstvolgende 2026-12-11 in Heerenveen (6 data)
+- Actualiteiten: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (5 data)
 - AI Gespreksverslagen: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (3 data)
 - AI Onderhoud en Nazorg: eerstvolgende 2026-12-16 in Hoevelaken (1 data)
-- Beleggen voor de Hypothecair Planner: eerstvolgende 2026-12-11 in Ridderkerk (1 data)
 - De Kracht van Aandacht: eerstvolgende 2026-12-17 in Hoevelaken (1 data)
 - De Nieuwe pensioenwet: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (2 data)
 - Estate Planning in Box 3: eerstvolgende 2026-12-15 in Zwolle (2 data)
 - Financiering buiten gedragscode: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (2 data)
 - Hypotheekmaster 2026: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (7 data)
-- Hypotheken en Vermogen: alles over Box 3: eerstvolgende 2026-12-10 in Ridderkerk (2 data)
-- Inkomensbepaling zelfstandige ondernemers Zakelijk Inkomen: eerstvolgende 2026-12-11 in Heerenveen (2 data)
+- Hypotheken en Vermogen: alles over Box 3: eerstvolgende 2026-12-22 in Hoevelaken (1 data)
+- Inkomensbepaling zelfstandige ondernemers Zakelijk Inkomen: eerstvolgende 2026-12-17 in Ridderkerk (1 data)
 - Inventariseren fiscaal verleden 2026: eerstvolgende 2026-12-22 in Hoevelaken (1 data)
 - Kan de klant na overlijden in de woning blijven? Van testament naar hypotheekadvies (voorheen Testamentaire Clausules en hun impact op hypothecair advies): eerstvolgende 2026-12-21 in Hoevelaken (1 data)
 - Overwaarde slim benutten (voorheen Vierluik estate Planning): eerstvolgende 2026-12-17 in Ridderkerk (1 data)
-- Samengestelde gezinnen en de juridisch-fiscale-financiële spaghetti: eerstvolgende 2026-12-11 in Ridderkerk (1 data)
-- Senioren en Overwaarde: eerstvolgende 2026-12-10 in Ridderkerk (3 data)
-- Zelfstandig wonen en financieren (voorheen De Alleenstaande Klant): eerstvolgende 2026-12-11 in Ridderkerk (1 data)
+- Senioren en Overwaarde: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (2 data)
 
 ## Optioneel
 

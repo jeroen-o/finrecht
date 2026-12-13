@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-10T15:41:23.106Z",
+ "opgehaald": "2026-12-13T15:42:28.487Z",
  "bron": "https://mc.hypothecairplanner.nl/",
  "cursussen": [
   {
@@ -24,15 +24,6 @@
    "docent": "Rob Timmermans is directeur van de Impact Groep. Impact Groep bestaat uit de opleidingstak (Impact Financiële Opleidingen), het exameninstituut (Impact Examens) en het kenniscentrum (Impact Kennis). Rob is master in financial planning en heeft ruim 30 jaar (praktijk) ervaring in de financiële branche. De kracht van Rob is het begrijpelijk maken van complexe materie en de praktijkgerichte toepassingen van de wet- en regelgeving.\n\n1 PE punt NVHP, 3B punten SEH",
    "imgs": [],
    "rijen": [
-    {
-     "datum": "11-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Rob Timmermans",
-     "locatie": "Heerenveen",
-     "plaatsen": 1,
-     "prijs": "€ 162,50"
-    },
     {
      "datum": "14-12-2026",
      "begin": "09:15",
@@ -75,7 +66,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "De Bonte Wever Assen",
-     "plaatsen": 4,
+     "plaatsen": 3,
      "prijs": "€ 162,50"
     }
    ],
@@ -188,17 +179,7 @@
    "oms": "Beleggen voor de Hypothecair Planner\n\nBeleggen is misschien niet het eerste onderwerp waar je als Hypothecair Planner aan denkt. Toch speelt beleggingsvermogen een steeds grotere rol in de financiële positie van klanten. Klanten beleggen via fondsen en ETF’s, hebben een beleggingsportefeuille naast hun hypotheek of bouwen vermogen op voor hun pensioen, de aflossing van de hypotheek of andere toekomstige doelen.\n\nMaar hoe zat het ook alweer met risicobereidheid en risicodraagkracht? Waarom daalt de koers van een obligatie als de rente stijgt? Wat is duration? Wat is het verschil tussen actief en passief beleggen? En wat zeggen begrippen als assetallocatie, rebalancing, tracking difference en TER eigenlijk?\n\nIn deze masterclass frissen we de belangrijkste beleggingstheorie op EFPA niveau 5 op. Geen opleiding tot beleggingsadviseur, maar precies de kennis die je als Hypothecair Planner nodig hebt om beleggingen te herkennen, te begrijpen en in de juiste context te kunnen plaatsen.\n\nWe behandelen onder andere:\n\n- beleggingsdoelen, horizon en risicoprofiel;\n\n- risicobereidheid versus risicodraagkracht;\n\n- assetallocatie, spreiding en rebalancing;\n\n- aandelen en belangrijke waarderingskengetallen;\n\n- obligaties, rente, kredietrisico en duration;\n\n- direct en indirect vastgoed;\n\n- beleggingsfondsen en ETF’s;\n\n- actief versus passief beleggen;\n\n- tracking difference en tracking error;\n\n- opties, futures en hefboomwerking;\n\n- de invloed van kosten op het uiteindelijke rendement.\n\nNa afloop heb je de belangrijkste beleggingsbegrippen weer scherp en kun je beter beoordelen welke rol beleggingen spelen binnen de totale financiële positie van je klant.\n\nSuccesvol beleggen begint niet met de vraag welk aandeel je moet kopen, maar met de juiste keuzes over doel, risico, spreiding en tijd.",
    "docent": "Monique Londema Professional op het gebied van totale financiële planning. Specialist in hypothecaire planning als bijzonder onderdeel van financiële planning.\n\n1 NVHP punt en 3B SEH",
    "imgs": [],
-   "rijen": [
-    {
-     "datum": "11-12-2026",
-     "begin": "09:15",
-     "eind": "13:00",
-     "docent": "Monique Londema Trainer en Opleider",
-     "locatie": "Ridderkerk",
-     "plaatsen": 0,
-     "prijs": "€ 162,50"
-    }
-   ],
+   "rijen": [],
    "foto": ""
   },
   {
@@ -217,7 +198,7 @@
      "eind": "17:00",
      "docent": "Jan Kilkens",
      "locatie": "Hoevelaken",
-     "plaatsen": 4,
+     "plaatsen": 5,
      "prijs": "€ 243,50"
     }
    ],
@@ -248,7 +229,7 @@
      "eind": "17:00",
      "docent": "Frank Paalman",
      "locatie": "Hoevelaken",
-     "plaatsen": 7,
+     "plaatsen": 6,
      "prijs": "€ 162,50"
     }
    ],
@@ -325,7 +306,7 @@
      "eind": "17:00",
      "docent": "Jan Kilkens",
      "locatie": "Eindhoven Van der Valk",
-     "plaatsen": 5,
+     "plaatsen": 4,
      "prijs": "€ 162.50"
     },
     {
@@ -439,21 +420,12 @@
    "imgs": [],
    "rijen": [
     {
-     "datum": "10-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Frank Paalman",
-     "locatie": "Ridderkerk",
-     "plaatsen": 0,
-     "prijs": "€ 162,50"
-    },
-    {
      "datum": "22-12-2026",
      "begin": "13:15",
      "eind": "17:00",
      "docent": "Frank Paalman",
      "locatie": "Hoevelaken",
-     "plaatsen": 19,
+     "plaatsen": 18,
      "prijs": "€ 162,50"
     }
    ],
@@ -469,15 +441,6 @@
    "docent": "Jasper Korrel is werkzaam bij Zakelijk Inkomen\n\n1 PE punt NVHP, 3B punten SEH",
    "imgs": [],
    "rijen": [
-    {
-     "datum": "11-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Jasper Korrel",
-     "locatie": "Heerenveen",
-     "plaatsen": 10,
-     "prijs": "€ 162,50"
-    },
     {
      "datum": "17-12-2026",
      "begin": "13:15",
@@ -613,17 +576,7 @@
    "oms": "Samengestelde gezinnen en de juridisch-fiscale-financiële spaghetti\n\nDoel:\n\nSamengestelde gezinnen en de juridisch-fiscale-financiële spaghetti\n\nSamengestelde gezinnen zijn allang geen uitzondering meer – maar in de adviespraktijk blijven ze één van de meest complexe dossiers. Eigen woningen, kinderen uit eerdere relaties, ongelijke vermogens, oude afspraken, nieuwe wensen… en ondertussen verwacht de klant één helder advies.\n\nHerkenbaar? Dan is deze masterclass voor jou.\n\n \n\nWaarom deze masterclass?\n\nIn de praktijk gaat het hier vaak mis:\n\nAannames als “het huis is van ons samen”\nGeen of verouderde testamenten\nOnvoldoende vastgelegde inbreng\nKinderen die bij overlijden hun erfdeel opeisen\nEen langstlevende partner die financieel in de knel komt\n\nDeze masterclass laat zien waar het misgaat, waarom het misgaat en – vooral – hoe kan jij je klant helpen.\n\nWat leer je?\n\nJe krijgt inzicht én praktische handvatten om klanten met een samengesteld gezin goed te begeleiden, verder dan alleen de GHF-norm.\nWe brengen structuur aan door juridische, fiscale en financiële aspecten afzonderlijk te bekijken én te verbinden.\n\nNa afloop:\n\nherken je de belangrijkste valkuilen bij samengestelde gezinnen\nweet je welke vragen je móét stellen\nbegrijp je de gevolgen van overlijden voor partner én kinderen\nkun je tijdig schakelen met notaris en fiscalist\nadviseer je met meer zekerheid en regie",
    "docent": "Martine Glebbeek is RegisterExecuteur bij De Erfenisdeskundige. Zij helpt klanten bij het voorbereiden van hun nalatenschap (Estate Planning) en helpt klanten bij het afwikkelen van nalatenschappen\n\n1 PE punt NVHP, 3A punten SEH",
    "imgs": [],
-   "rijen": [
-    {
-     "datum": "11-12-2026",
-     "begin": "09:15",
-     "eind": "13:00",
-     "docent": "Martine Glebbeek",
-     "locatie": "Ridderkerk",
-     "plaatsen": 0,
-     "prijs": "€ 162,50"
-    }
-   ],
+   "rijen": [],
    "foto": ""
   },
   {
@@ -649,21 +602,12 @@
    "imgs": [],
    "rijen": [
     {
-     "datum": "10-12-2026",
-     "begin": "09:15",
-     "eind": "13:00",
-     "docent": "Frank Paalman",
-     "locatie": "Ridderkerk",
-     "plaatsen": 0,
-     "prijs": "€ 162,50"
-    },
-    {
      "datum": "14-12-2026",
      "begin": "09:15",
      "eind": "13:00",
      "docent": "Frank Paalman",
      "locatie": "Eindhoven Van der Valk",
-     "plaatsen": 13,
+     "plaatsen": 12,
      "prijs": "€ 162,50"
     },
     {
@@ -672,7 +616,7 @@
      "eind": "13:00",
      "docent": "Frank Paalman",
      "locatie": "Hoevelaken",
-     "plaatsen": 5,
+     "plaatsen": 3,
      "prijs": "€ 162,50"
     }
    ],
@@ -687,17 +631,7 @@
    "oms": "Zelfstandig wonen en financieren (voorheen De Alleenstaande Klant)\n\nHerkennen waar de grootste financiële risico’s liggen bij een klant zonder financieel vangnet van een partner.\n\nBeoordelen of een hypotheek niet alleen vandaag betaalbaar is, maar ook bij pensionering, inkomensverlies en andere veranderingen in het leven.\n\nDe juiste vragen stellen over wonen, inkomen, buffer, risico’s, juridische zaken en toekomstplannen – en daarmee verder kijken dan alleen de hypotheek.\n\nHet WoonKompas® en de Signaleringskaart WoonKompas® praktisch toepassen om risico’s te signaleren en verschillende toekomstscenario’s met de klant te bespreken.\n\nBepalen wanneer je als hypothecair planner zelf adviseert en wanneer je moet doorverwijzen naar bijvoorbeeld een notaris, financieel planner of pensioenadviseur.",
    "docent": "Monique Londema Professional op het gebied van totale financiële planning. Specialist in hypothecaire planning als bijzonder onderdeel van financiële planning.\n\n1 NVHP punt, 3B SEH",
    "imgs": [],
-   "rijen": [
-    {
-     "datum": "11-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Monique Londema Trainer en Opleider",
-     "locatie": "Ridderkerk",
-     "plaatsen": 1,
-     "prijs": "€ 162.50"
-    }
-   ],
+   "rijen": [],
    "foto": ""
   }
  ]

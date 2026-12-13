@@ -1389,6 +1389,37 @@
      "https://vvponline.nl/nieuws/aanvullende-bijdrage-2026-kifid/"
     ]
    ]
+  },
+  {
+   "slug": "2026-12-13-afm-toetsrente-eerste-kwartaal-2027",
+   "editie": "2026-12-13",
+   "volgorde": 10,
+   "datum": "2026-12-11",
+   "categorie": "Toezicht",
+   "titel": "AFM: toetsrente voor het eerste kwartaal van 2027 blijft 5%",
+   "lead": "De AFM heeft de toetsrente voor hypotheken met een rentevastperiode korter dan tien jaar voor het eerste kwartaal van 2027 vastgesteld op 5%. Dat is gelijk aan het wettelijk minimum en aan het vierde kwartaal van 2026.",
+   "bronnaam": "AFM, nieuwsbericht 11 december 2026",
+   "tekst": [
+    "Elk kwartaal stelt de AFM de toetsrente vast waarmee hypotheekaanbieders de financieringslast berekenen bij een rentevastperiode korter dan tien jaar. Voor het eerste kwartaal van 2027 is dat 5%. Is de geoffreerde rente hoger dan de toetsrente, dan rekent de aanbieder met die hogere rente.",
+    "De AFM baseert de toetsrente op een naar marktaandeel gewogen gemiddelde rente van ten minste vijf van de zes grootste aanbieders voor een annuïtaire hypotheek met tien jaar rentevast, zonder kortingen of garanties en met een maximale LTV van 100%, gemeten op de eerste dag van de laatste maand van het kwartaal (Trhk art. 3 lid 10). De regeling schrijft een minimum van 5% voor.",
+    "Het normenoverzicht 2027 op FINrecht.nl is bijgewerkt: de toetsrente voor het eerste kwartaal 2027 staat nu als vastgesteld."
+   ],
+   "adviseur": [
+    "Reken bij een rentevastperiode korter dan tien jaar in het eerste kwartaal van 2027 met minimaal 5%, of met de geoffreerde rente als die hoger is.",
+    "Een kortere rentevastperiode levert bij een toetsrente van 5% doorgaans minder leenruimte op dan tien jaar of langer vast: bespreek dat verschil met de klant en leg de keuze vast.",
+    "Let bij offertes die over de kwartaalgrens heen lopen op welke toetsrente de geldverstrekker hanteert; de toetsrente voor het tweede kwartaal volgt medio maart 2027."
+   ],
+   "compliance": "De toetsrente is een wettelijke leennorm (Trhk). Toetsen met een lagere rente dan 5% bij rentevast korter dan tien jaar is niet toegestaan.",
+   "bronnen": [
+    [
+     "AFM – Toetsrente hypotheken eerste kwartaal 2027 is 5%",
+     "https://www.afm.nl/nl-nl/sector/actueel/2026/dec/sb-toetsrente-hypotheken"
+    ],
+    [
+     "FINrecht.nl – Normen 2027",
+     "normen-2027.html"
+    ]
+   ]
   }
  ]
 }

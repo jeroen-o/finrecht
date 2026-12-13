@@ -1,5 +1,5 @@
 {
- "peildatum": "2026-12-07",
+ "peildatum": "2026-12-13",
  "uitspraken": [
   {
    "nummer": "2025-0906",
@@ -722,6 +722,28 @@
    ],
    "url": "https://www.kifid.nl/media/1lsczjep/uitspraak-2026-1232-bindend.pdf",
    "bewijs": "Uitkomst op p. 1: 'Vordering afgewezen'; r.o. 3.1 (aankoopbemiddeling niet behandelbaar), 3.2–3.5 (vertraging niet toerekenbaar), 3.7 (bereidstellingsprovisie)."
+  },
+  {
+   "nummer": "2026-1250",
+   "datum": "2026-12-01",
+   "instantie": "Geschillencommissie",
+   "thema": "Inkomen, pensioen en scheiding",
+   "partij": "geldverstrekker",
+   "uitkomst": "afgewezen",
+   "titel": "Na scheiding: bank die alleen als geldverstrekker beoordeelt, hoeft niet te adviseren om met de aanvraag te wachten",
+   "feiten": "Na de echtscheiding vroeg de consument de bank de gezamenlijke hypotheek op zijn naam alleen voort te zetten. De bank wees dat af op basis van het toen bekende inkomen en nam een aangekondigde inkomensstijging niet mee. Later, met hulp van een externe adviseur, werd een nieuwe aanvraag wel goedgekeurd, met die inkomensstijging erbij. De consument vond dat de bank hem als adviseur had moeten aanraden te wachten, en vorderde de kosten van de externe adviseur en immateriële schade.",
+   "oordeel": "Er was geen adviesrelatie. Een jaren eerder getekende adviesofferte was nooit tot een adviestraject gekomen, er waren geen adviesgesprekken en geen advieskosten. Informatie geven en de kredietwaardigheid beoordelen is geen hypotheekadvies. Als geldverstrekker hoefde de bank alleen te toetsen of de lening verantwoord was en hoefde zij de consument niet te adviseren de aanvraag uit te stellen, ook niet als zij van de toekomstige inkomensstijging wist.",
+   "lessen": [
+    "Maak bij scheiding vooraf duidelijk of je adviseert of alleen een aanvraag beoordeelt; het verschil bepaalt de omvang van de zorgplicht.",
+    "Breng als adviseur de timing in kaart: een aangekondigde inkomensstijging kan bij sommige geldverstrekkers binnen een termijn worden meegenomen, en wachten met de aanvraag kan dan verstandig zijn.",
+    "Een getekende adviesofferte zonder daadwerkelijk adviestraject schept niet automatisch een doorlopende adviesrelatie; leg begin en einde van de opdracht vast."
+   ],
+   "normen": [
+    "art. 7:401 BW",
+    "HR 10-01-2003, ECLI:NL:HR:2003:AF0122"
+   ],
+   "url": "https://www.kifid.nl/media/taxhohaz/uitspraak-2026-1250.pdf",
+   "bewijs": "Uitkomst p. 1: 'Vordering afgewezen' (niet-bindend advies); r.o. 3.1–3.3 (geen adviesrelatie), 3.4 (informatie en kredietbeoordeling is geen advies), 3.6 (geen plicht om uitstel te adviseren)."
   }
  ]
 }
