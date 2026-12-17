@@ -43,7 +43,7 @@ h1{font:700 44px/1.08 "League Spartan",Arial,sans-serif;margin:0 0 14px;max-widt
 .adv-in{display:flex;gap:22px;align-items:center;padding:24px 32px 28px;flex-wrap:wrap}
 .adv-beeld{width:88px;height:88px;border-radius:50%;background:var(--roze);display:flex;align-items:center;justify-content:center;flex:none;overflow:hidden;
   font:700 30px "League Spartan",Arial,sans-serif;color:var(--rood);box-shadow:inset 0 0 0 3px #fff,0 0 0 2px var(--roze)}
-.adv-beeld img{width:78%;height:78%;object-fit:contain}
+.adv-beeld img{width:78%;height:78%;object-fit:contain}.adv-beeld.foto img{width:100%;height:100%;object-fit:cover}.adv-beeld.logo{background:#fff}
 .adv-tekst{flex:1;min-width:200px}
 .adv-naam{font:700 24px/1.2 "League Spartan",Arial,sans-serif;color:var(--navy);margin:0}
 .adv-rol{color:var(--rood);font-weight:700;margin:4px 0 0;font-size:15px}
@@ -73,7 +73,7 @@ footer{padding:22px 0 40px;font-size:13px;color:var(--muted);line-height:1.6}
 Brochures en thema's: <a href="https://www.hypothecairplanner.nl/consument/brochures" target="_blank" rel="noopener">NVHP</a>. Pagina gemaakt via <a href="../marketing-materialen.html">FINrecht.nl</a>.</div></footer>
 <script>
 (function(){var q=new URLSearchParams(location.search),v=function(k){return (q.get(k)||'').slice(0,120).trim()};
-var l=(q.get('l')||'').slice(0,300).trim(),okL=/^https:\/\/[^\s<>"]+$/i.test(l);
+var l=(q.get('l')||'').slice(0,300).trim(),okL=/^https:\/\/[^\s<>"]+$/i.test(l),f=(q.get('f')||'').slice(0,300).trim(),okF=/^https:\/\/[^\s<>"]+$/i.test(f);
 if(okL){var lg=document.getElementById('eigen-logo');lg.onload=function(){lg.hidden=false};lg.onerror=function(){lg.remove()};lg.src=l}
 var n=v('n'),k=v('k'),t=v('t'),e=v('e'),w=v('w'),r=v('r');if(!(n||k||t||e||w))return;
 var zk=document.getElementById('zoek');if(zk)zk.remove();
@@ -82,7 +82,8 @@ var SVG={tel:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-
  mail:'<path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/>',web:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>'};
 var el=function(tag,cls,txt){var x=document.createElement(tag);if(cls)x.className=cls;if(txt)x.textContent=txt;return x};
 var beeld=document.getElementById('adv-beeld');
-if(okL){var bi=new Image();bi.alt='';bi.onload=function(){beeld.textContent='';beeld.appendChild(bi)};bi.src=l}
+var zet=function(src,cls){var bi=new Image();bi.alt='';bi.referrerPolicy='no-referrer';bi.onload=function(){beeld.textContent='';beeld.className='adv-beeld '+cls;beeld.appendChild(bi)};bi.onerror=function(){if(cls==='foto'&&okL)zet(l,'logo')};bi.src=src};
+if(okF)zet(f,'foto');else if(okL)zet(l,'logo');
 var ini=(n||k).split(/\s+/).filter(Boolean);beeld.textContent=((ini[0]||'')[0]||'').toUpperCase()+(ini.length>1?(ini[ini.length-1][0]||'').toUpperCase():'');
 var tx=document.getElementById('adv-tekst');
 tx.appendChild(el('p','adv-naam',n||k));

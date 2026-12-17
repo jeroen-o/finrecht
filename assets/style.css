@@ -702,3 +702,6 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 @media (min-width:961px){.mainnav ul{gap:4px 5px;flex-wrap:nowrap}.mainnav a{font-size:12px}}
 @media (min-width:1042px){.mainnav ul{gap:4px 6px}.mainnav a{font-size:12.5px}}
 .mk-form .mk-breed{grid-column:1/-1}.mk-breed .mk-noot{font-weight:400;margin:2px 0 0}
+.mk-urlcheck{display:flex;align-items:center;gap:8px;font-weight:400;font-size:14px;margin-top:4px}.mk-urlcheck:empty{display:none}
+.mk-urlcheck img{height:32px;max-width:96px;object-fit:contain;background:#fff;border:1px solid #e6e9ef;border-radius:4px;padding:2px}
+.mk-urlcheck.ok{color:#0b6b37}.mk-urlcheck.fout{color:#9b1c1c}

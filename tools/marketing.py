@@ -189,7 +189,7 @@ h1{font:700 44px/1.08 "League Spartan",Arial,sans-serif;margin:0 0 14px;max-widt
 .adv-in{display:flex;gap:22px;align-items:center;padding:24px 32px 28px;flex-wrap:wrap}
 .adv-beeld{width:88px;height:88px;border-radius:50%;background:var(--roze);display:flex;align-items:center;justify-content:center;flex:none;overflow:hidden;
   font:700 30px "League Spartan",Arial,sans-serif;color:var(--rood);box-shadow:inset 0 0 0 3px #fff,0 0 0 2px var(--roze)}
-.adv-beeld img{width:78%;height:78%;object-fit:contain}
+.adv-beeld img{width:78%;height:78%;object-fit:contain}.adv-beeld.foto img{width:100%;height:100%;object-fit:cover}.adv-beeld.logo{background:#fff}
 .adv-tekst{flex:1;min-width:200px}
 .adv-naam{font:700 24px/1.2 "League Spartan",Arial,sans-serif;color:var(--navy);margin:0}
 .adv-rol{color:var(--rood);font-weight:700;margin:4px 0 0;font-size:15px}
@@ -211,7 +211,7 @@ ICO_ZK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-widt
 
 DEEL_JS = r'''
 (function(){var q=new URLSearchParams(location.search),v=function(k){return (q.get(k)||'').slice(0,120).trim()};
-var l=(q.get('l')||'').slice(0,300).trim(),okL=/^https:\/\/[^\s<>"]+$/i.test(l);
+var l=(q.get('l')||'').slice(0,300).trim(),okL=/^https:\/\/[^\s<>"]+$/i.test(l),f=(q.get('f')||'').slice(0,300).trim(),okF=/^https:\/\/[^\s<>"]+$/i.test(f);
 if(okL){var lg=document.getElementById('eigen-logo');lg.onload=function(){lg.hidden=false};lg.onerror=function(){lg.remove()};lg.src=l}
 var n=v('n'),k=v('k'),t=v('t'),e=v('e'),w=v('w'),r=v('r');if(!(n||k||t||e||w))return;
 var zk=document.getElementById('zoek');if(zk)zk.remove();
@@ -220,7 +220,8 @@ var SVG={tel:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-
  mail:'<path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/>',web:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>'};
 var el=function(tag,cls,txt){var x=document.createElement(tag);if(cls)x.className=cls;if(txt)x.textContent=txt;return x};
 var beeld=document.getElementById('adv-beeld');
-if(okL){var bi=new Image();bi.alt='';bi.onload=function(){beeld.textContent='';beeld.appendChild(bi)};bi.src=l}
+var zet=function(src,cls){var bi=new Image();bi.alt='';bi.referrerPolicy='no-referrer';bi.onload=function(){beeld.textContent='';beeld.className='adv-beeld '+cls;beeld.appendChild(bi)};bi.onerror=function(){if(cls==='foto'&&okL)zet(l,'logo')};bi.src=src};
+if(okF)zet(f,'foto');else if(okL)zet(l,'logo');
 var ini=(n||k).split(/\s+/).filter(Boolean);beeld.textContent=((ini[0]||'')[0]||'').toUpperCase()+(ini.length>1?(ini[ini.length-1][0]||'').toUpperCase():'');
 var tx=document.getElementById('adv-tekst');
 tx.appendChild(el('p','adv-naam',n||k));
@@ -327,8 +328,8 @@ b.append('<section class="card" aria-labelledby="mk-zo"><h2 class="card-h" id="m
          '<li><strong>Maak je profiel:</strong> naam, kantoor, contactgegevens en je eigen logo. Ze komen in elke afbeelding, onder elk bericht en op de deelpagina.</li>'
          '<li><strong>Bewaar je profiel</strong> op dit apparaat, of exporteer het als bestand voor een ander apparaat. Er gaat niets naar FINrecht.nl.</li>'
          '<li><strong>Kies een formaat en onderwerp</strong> en pas de tekst aan; ook je aangepaste teksten worden bewaard.</li>'
-         '<li><strong>Deel.</strong> E-mail en WhatsApp nemen de tekst direct over. Bij LinkedIn en Facebook wordt de tekst gekopieerd, zodat je hem plakt. '
-         'Bij Instagram deel je de afbeelding (op je telefoon via het deelmenu) en plak je de tekst als bijschrift.</li></ol></section>')
+         '<li><strong>Deel.</strong> Elke knop stuurt de afbeelding mee met de tekst. Op je telefoon opent het deelmenu: kies de app en alles staat klaar. '
+         'Op de computer wordt de afbeelding gedownload en opent de app of website; voeg daar de afbeelding toe (bij LinkedIn, Facebook en Instagram staat de tekst al op het klembord).</li></ol></section>')
 
 b.append('<section class="card mk-gegevens" aria-labelledby="mk-geg"><h2 class="card-h" id="mk-geg">Jouw profiel</h2>'
          '<div class="mk-prof"><div class="mk-form">'
@@ -338,7 +339,9 @@ b.append('<section class="card mk-gegevens" aria-labelledby="mk-geg"><h2 class="
          '<label>E-mail<input id="mk-e" type="email" autocomplete="email" maxlength="80" placeholder="naam@kantoor.nl"></label>'
          '<label>Website<input id="mk-w" type="url" autocomplete="url" maxlength="120" placeholder="https://www.kantoor.nl"></label>'
          '<label class="mk-breed">Link naar je logo (voor de deelpagina)<input id="mk-l" type="url" maxlength="300" placeholder="https://www.kantoor.nl/logo.png" aria-describedby="mk-l-uitleg">'
-         '<span class="mk-noot" id="mk-l-uitleg">Het logo hierboven komt in je afbeeldingen. Wil je het ook op de deelpagina voor je klant? Plak dan de link naar je logo op je eigen website (rechtermuisknop op je logo › Afbeeldingsadres kopiëren). Alleen https.</span></label>'
+         '<span class="mk-noot" id="mk-l-uitleg">Het logo hierboven komt in je afbeeldingen. Wil je het ook op de deelpagina voor je klant? Plak dan de link naar je logo op je eigen website (rechtermuisknop op je logo › Afbeeldingsadres kopiëren). Alleen https.</span><span class="mk-urlcheck" id="mk-l-check" role="status" aria-live="polite"></span></label>'
+         '<label class="mk-breed">Link naar je profielfoto (voor de deelpagina, optioneel)<input id="mk-f" type="url" maxlength="300" placeholder="https://www.kantoor.nl/foto.jpg" aria-describedby="mk-f-uitleg">'
+         '<span class="mk-noot" id="mk-f-uitleg">Je foto komt in de contactkaart op de deelpagina. Rechtermuisknop op je foto op je eigen website › Afbeeldingsadres kopiëren. Alleen https.</span><span class="mk-urlcheck" id="mk-f-check" role="status" aria-live="polite"></span></label>'
          '<label class="mk-check"><input id="mk-r" type="checkbox"> Ik sta ingeschreven als Erkend Hypothecair Planner (NVHP)</label>'
          '</div><div class="mk-logo"><p class="mk-lbl" id="mk-logo-lbl">Eigen logo</p>'
          '<div class="mk-logo-vak" id="mk-logo-vak"><span>Nog geen logo</span></div>'
@@ -395,13 +398,13 @@ JS = r'''
 (function(){
 var D=JSON.parse(document.getElementById('mk-data').textContent);
 var $=function(id){return document.getElementById(id)};
-var SLEUTEL='finrecht-marketing-v1',VELDEN=['n','k','t','e','w','l'];
+var SLEUTEL='finrecht-marketing-v1',VELDEN=['n','k','t','e','w','l','f'];
 var P={n:'',k:'',t:'',e:'',w:'',l:'',r:false,logo:'',teksten:{}};
 var logoImg=null,nvhp=null,fotos={},fmt='vierkant';
 /* ---------- opslag (alleen in deze browser) ---------- */
 function lees(){try{var s=localStorage.getItem(SLEUTEL);return s?JSON.parse(s):null}catch(e){return null}}
 function schoon(o){var x={n:'',k:'',t:'',e:'',w:'',l:'',r:false,logo:'',teksten:{}};if(!o||typeof o!=='object')return x;
- VELDEN.forEach(function(k){if(typeof o[k]==='string')x[k]=o[k].slice(0,k==='l'?300:k==='w'?120:80)});x.r=!!o.r;
+ VELDEN.forEach(function(k){if(typeof o[k]==='string')x[k]=o[k].slice(0,(k==='l'||k==='f')?300:k==='w'?120:80)});x.r=!!o.r;
  if(typeof o.logo==='string'&&/^data:image\/png;base64,[A-Za-z0-9+\/=]+$/.test(o.logo)&&o.logo.length<1500000)x.logo=o.logo;
  if(o.teksten&&typeof o.teksten==='object')D.forEach(function(d){var t=o.teksten[d.s];if(typeof t==='string')x.teksten[d.s]=t.slice(0,3000)});return x}
 function status(m){$('mk-status').textContent=m}
@@ -410,7 +413,7 @@ function bewaar(){if(!$('mk-bewaar').checked){status('Niet bewaard (vinkje staat
  catch(e){status('Bewaren lukt niet in deze browser (privévenster of opslag vol). Exporteer je profiel als bestand.')}}
 var bewaarT;function bewaarLater(){clearTimeout(bewaarT);bewaarT=setTimeout(bewaar,500)}
 /* ---------- profiel in formulier ---------- */
-function naarForm(){VELDEN.forEach(function(k){$('mk-'+k).value=P[k]});$('mk-r').checked=P.r;toonLogo()}
+function naarForm(){VELDEN.forEach(function(k){$('mk-'+k).value=P[k]});$('mk-r').checked=P.r;toonLogo();urlCheck('l');urlCheck('f')}
 function uitForm(){VELDEN.forEach(function(k){P[k]=($('mk-'+k).value||'').trim()});P.r=$('mk-r').checked}
 function toonLogo(){var v=$('mk-logo-vak');v.textContent='';
  if(P.logo){var i=new Image();i.src=P.logo;i.alt='Jouw logo';v.appendChild(i);$('mk-logo-weg').hidden=false;
@@ -425,6 +428,12 @@ $('mk-logo').addEventListener('change',function(){var f=this.files&&this.files[0
    URL.revokeObjectURL(u);P.logo=c.toDataURL('image/png');toonLogo();bewaarLater()};
  im.onerror=function(){toast('Dit bestand kan niet als afbeelding worden gelezen.')};im.src=u});
 $('mk-logo-weg').addEventListener('click',function(){P.logo='';toonLogo();herteken();bewaarLater()});
+function urlCheck(k){var el=$('mk-'+k+'-check'),v=($('mk-'+k).value||'').trim();clearTimeout(urlCheck['t'+k]);el.className='mk-urlcheck';el.textContent='';
+ if(!v)return;if(!/^https:\/\/[^\s<>"]+$/i.test(v)){el.className='mk-urlcheck fout';el.textContent='Gebruik een link die begint met https://';return}
+ urlCheck['t'+k]=setTimeout(function(){var i=new Image();i.referrerPolicy='no-referrer';
+  i.onload=function(){if(($('mk-'+k).value||'').trim()!==v)return;el.className='mk-urlcheck ok';el.textContent='';var t=new Image();t.src=v;t.alt='';el.appendChild(t);el.appendChild(document.createTextNode(' Afbeelding gevonden. Deze komt op de deelpagina.'))};
+  i.onerror=function(){if(($('mk-'+k).value||'').trim()!==v)return;el.className='mk-urlcheck fout';el.textContent='Deze link opent geen afbeelding, maar een webpagina. Ga naar je website, klik met de rechtermuisknop op '+(k==='f'?'je foto':'je logo')+' en kies Afbeeldingsadres kopiëren. Die link eindigt meestal op .png, .jpg, .svg of .webp.'};i.src=v},500)}
+['l','f'].forEach(function(k){$('mk-'+k).addEventListener('input',function(){urlCheck(k)})});
 VELDEN.concat(['r']).forEach(function(k){$('mk-'+k).addEventListener('input',function(){uitForm();vulTeksten();hertekenLater();bewaarLater()})});
 $('mk-bewaar').addEventListener('change',function(){if(this.checked)bewaar();else{try{localStorage.removeItem(SLEUTEL)}catch(e){}status('Bewaren uitgezet; opgeslagen gegevens verwijderd.')}});
 $('mk-wis').addEventListener('click',function(){try{localStorage.removeItem(SLEUTEL)}catch(e){}
@@ -437,13 +446,16 @@ $('mk-import').addEventListener('change',function(){var f=this.files&&this.files
    document.querySelectorAll('.mk-txt').forEach(function(t){delete t.dataset.bewerkt});vulTeksten();herteken();bewaar();toast('Profiel geïmporteerd.')}
    catch(e){toast('Dit is geen geldig profielbestand.')}};r.readAsText(f)});
 /* ---------- teksten ---------- */
-function link(d){var q=[];[['n',P.n],['k',P.k],['t',P.t],['e',P.e],['w',/^https?:\/\//i.test(P.w)?P.w:''],['l',/^https:\/\/[^\s<>"]+$/i.test(P.l)?P.l:'']].forEach(function(p){if(p[1])q.push(p[0]+'='+encodeURIComponent(p[1]))});
+function link(d){var q=[];[['n',P.n],['k',P.k],['t',P.t],['e',P.e],['w',/^https?:\/\//i.test(P.w)?P.w:''],['l',/^https:\/\/[^\s<>"]+$/i.test(P.l)?P.l:''],['f',/^https:\/\/[^\s<>"]+$/i.test(P.f)?P.f:'']].forEach(function(p){if(p[1])q.push(p[0]+'='+encodeURIComponent(p[1]))});
  if(P.r&&P.n)q.push('r=1');return d.u+(q.length?'?'+q.join('&'):'')}
 function handtekening(){var r=[];if(P.n)r.push(P.n+(P.r?', Erkend Hypothecair Planner':', hypotheekadviseur'));
  var c=[P.k,P.t,P.e,P.w].filter(Boolean);if(c.length)r.push(c.join(' · '));return r.join('\n')}
 function tags(d){return d.tags.map(function(x){return '#'+x}).join(' ')+' #NVHP'}
 function tekst(i,kanaal){var d=D[i],t=$('mk-txt-'+i).value.trim(),s=handtekening(),l=link(d);
  if(kanaal==='ig')return t+(s?'\n\n'+s:'')+'\n\nLink in bio of vraag me om de brochure.\n\n'+tags(d);
+ if(kanaal==='wa'){var w=[];if(P.n)w.push('*'+P.n+'*');var rol=[P.n?(P.r?'Erkend Hypothecair Planner':'Hypotheekadviseur'):'',P.k].filter(Boolean).join(' · ');if(rol)w.push(P.n?rol:'*'+rol+'*');
+   if(P.t)w.push('📞 '+P.t);if(P.e)w.push('✉️ '+P.e);if(/^https?:\/\//i.test(P.w))w.push('🌐 '+P.w.replace(/^https?:\/\/(www\.)?/i,'').replace(/\/$/,''));
+   return '*'+d.t+'*\n\n'+t+'\n\n👉 Lees meer en download de brochure:\n'+l+(w.length?'\n\n'+w.join('\n'):'')}
  var uit=t+'\n\nLees meer: '+l;if(s)uit+='\n\n'+s;if(kanaal==='social')uit+='\n\n'+tags(d);return uit}
 function vulTeksten(){D.forEach(function(d,i){var ta=$('mk-txt-'+i);if(!ta.dataset.bewerkt){var eigen=P.teksten[d.s];ta.value=eigen||d.kort;if(eigen)ta.dataset.bewerkt='1'}})}
 document.querySelectorAll('.mk-txt').forEach(function(ta){ta.addEventListener('input',function(){ta.dataset.bewerkt='1';P.teksten[D[+ta.dataset.i].s]=ta.value;bewaarLater()})});
@@ -474,21 +486,23 @@ var toastT;function toast(m){var t=$('mk-toast');t.textContent=m;t.classList.add
 function kopieer(s){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(s).catch(function(){});
  var ta=document.createElement('textarea');ta.value=s;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
  try{document.execCommand('copy')}catch(e){}document.body.removeChild(ta);return Promise.resolve()}
-function open_(u){var w=window.open(u,'_blank','noopener');if(!w)location.href=u}
+function open_(u){if(/^mailto:/i.test(u)){location.href=u;return}var a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}
 function naam(i,f){return 'nvhp-'+D[i].s+'-'+f+'.png'}
 function download(i,f){return render(i,f).then(blob).then(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=naam(i,f);
  document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},4000)})}
+function kanBestanden(){try{return !!(navigator.canShare&&window.File&&navigator.canShare({files:[new File([''],'x.png',{type:'image/png'})]}))}catch(e){return false}}
+var mobiel=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform));
+function deelBeeld(i,f,t,melding,anders){
+ if(mobiel&&kanBestanden()){render(i,f).then(blob).then(function(bl){var fl=new File([bl],naam(i,f),{type:'image/png'});
+   return navigator.share({files:[fl],text:t}).catch(function(e){if(e&&e.name!=='AbortError'){kopieer(t);toast('Delen lukte niet. Tekst gekopieerd; gebruik Download voor de afbeelding.')}})});return}
+ download(i,f).then(function(){toast(melding)});anders()}
 document.addEventListener('click',function(ev){var b=ev.target.closest('.mk-b[data-act]');if(!b)return;var i=+b.dataset.i,d=D[i],act=b.dataset.act;
- if(act==='mail'){open_('mailto:?subject='+encodeURIComponent(d.t)+'&body='+encodeURIComponent(tekst(i,'mail')))}
- else if(act==='wa'){open_('https://wa.me/?text='+encodeURIComponent(tekst(i,'wa')))}
- else if(act==='li'){kopieer(tekst(i,'social')).then(function(){toast('Tekst gekopieerd. Plak hem in je LinkedIn-bericht.')});
-   open_('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(link(d)))}
- else if(act==='fb'){kopieer(tekst(i,'social')).then(function(){toast('Tekst gekopieerd. Plak hem in je Facebook-bericht.')});
-   open_('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(link(d)))}
- else if(act==='ig'){var t=tekst(i,'ig'),f=fmt==='liggend'?'vierkant':fmt;kopieer(t).then(function(){return render(i,f)}).then(blob).then(function(bl){
-   var fl=new File([bl],naam(i,f),{type:'image/png'});
-   if(navigator.canShare&&navigator.canShare({files:[fl]}))return navigator.share({files:[fl],text:t}).catch(function(){});
-   return download(i,f).then(function(){toast('Afbeelding gedownload en bijschrift gekopieerd. Plaats de afbeelding in Instagram en plak het bijschrift.')})})}
+ var t,f;
+ if(act==='mail'){t=tekst(i,'mail');deelBeeld(i,fmt,t,'Afbeelding gedownload. Voeg hem als bijlage toe aan je e-mail; de tekst staat al klaar.',function(){open_('mailto:?subject='+encodeURIComponent(d.t)+'&body='+encodeURIComponent(t))})}
+ else if(act==='wa'){t=tekst(i,'wa');deelBeeld(i,fmt==='liggend'?'vierkant':fmt,t,'Afbeelding gedownload. Voeg hem in WhatsApp toe met de paperclip; de tekst staat al klaar.',function(){open_('https://wa.me/?text='+encodeURIComponent(t))})}
+ else if(act==='li'){t=tekst(i,'social');deelBeeld(i,fmt==='story'?'vierkant':fmt,t,'Afbeelding gedownload en tekst gekopieerd. Voeg in LinkedIn de afbeelding toe en plak de tekst.',function(){kopieer(t);open_('https://www.linkedin.com/feed/?shareActive=true')})}
+ else if(act==='fb'){t=tekst(i,'social');deelBeeld(i,fmt==='story'?'vierkant':fmt,t,'Afbeelding gedownload en tekst gekopieerd. Voeg in Facebook de afbeelding toe en plak de tekst.',function(){kopieer(t);open_('https://www.facebook.com/')})}
+ else if(act==='ig'){t=tekst(i,'ig');kopieer(t);deelBeeld(i,fmt==='liggend'?'vierkant':fmt,t,'Afbeelding gedownload en bijschrift gekopieerd. Plaats de afbeelding in Instagram en plak het bijschrift.',function(){})}
  else if(act==='kop'){kopieer(tekst(i,'mail')).then(function(){toast('Tekst met link gekopieerd.')})}
  else if(act==='dl'){var m=MKRender.MATEN[fmt];download(i,fmt).then(function(){toast('Afbeelding gedownload ('+m[0]+' × '+m[1]+').')})}
 });
