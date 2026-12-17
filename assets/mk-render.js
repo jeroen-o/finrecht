@@ -81,8 +81,9 @@
     if (img && img.width) contain(c, img, x + 14, y + 10, w - 28, h - 20);
   }
   // onderbalk met gegevens van de adviseur (of NVHP-pay-off)
-  function adviseur(c, p, logo, x, y, w, h, schaal) {
-    var heeft = p && (p.n || p.k || logo);
+  function adviseur(c, p, b, x, y, w, h, schaal) {
+    var logo = b.logo, pf = b.pf;
+    var heeft = p && (p.n || p.k || logo || pf);
     c.fillStyle = WIT; c.fillRect(x, y, w, h);
     c.fillStyle = ROOD; c.fillRect(x, y, w, 6 * schaal);
     var pad = 44 * schaal, tx = x + pad;
@@ -90,6 +91,13 @@
       payoff(c, tx, y + h / 2 + 14 * schaal, 40 * schaal, NAVY, ROOD);
       c.font = '500 ' + (24 * schaal) + 'px ' + TXT; c.fillStyle = '#5b6573';
       c.fillText('Vraag je Erkend Hypothecair Planner', tx, y + h / 2 + 52 * schaal); return;
+    }
+    if (pf && pf.width) {
+      var dm = h - 56 * schaal, cy = y + 6 * schaal + (h - 6 * schaal) / 2;
+      c.save(); c.beginPath(); c.arc(tx + dm / 2, cy, dm / 2, 0, Math.PI * 2); c.closePath(); c.clip();
+      c.drawImage(pf, tx, cy - dm / 2, dm, dm); c.restore();
+      c.strokeStyle = ROOD; c.lineWidth = 4 * schaal; c.beginPath(); c.arc(tx + dm / 2, cy, dm / 2 + 2 * schaal, 0, Math.PI * 2); c.stroke();
+      tx += dm + 26 * schaal;
     }
     if (logo && logo.width) {
       var lh = h - 50 * schaal, lw = Math.min(260 * schaal, lh * 2.6);
@@ -107,7 +115,7 @@
   }
 
   function vierkant(c, it, p, b) {
-    var W = 1080, H = 1080, FH = (p && (p.n || p.k || b.logo)) ? 190 : 170, fotoH = 560;
+    var W = 1080, H = 1080, FH = (p && (p.n || p.k || b.logo || b.pf)) ? 190 : 170, fotoH = 560;
     c.fillStyle = WIT; c.fillRect(0, 0, W, H);
     cover(c, b.foto, 0, 0, W, fotoH + 60);
     var g = c.createLinearGradient(0, fotoH - 220, 0, fotoH + 60); g.addColorStop(0, 'rgba(0,31,82,0)'); g.addColorStop(1, 'rgba(0,31,82,.55)');
@@ -125,7 +133,7 @@
     if (ruimte >= 1) { var k = passend(c, it.kort, W - 140, Math.min(ruimte, 3), 32, 28, '500', TXT); c.fillStyle = '#cdd8ee';
       k.r.forEach(function (r, i) { c.fillText(r, 70, y + i * k.g * 1.38); }); }
     c.textBaseline = 'alphabetic';
-    adviseur(c, p, b.logo, 0, H - FH, W, FH, 1);
+    adviseur(c, p, b, 0, H - FH, W, FH, 1);
   }
 
   function story(c, it, p, b) {
@@ -144,7 +152,7 @@
     k.r.forEach(function (r, i) { c.fillText(r, 80, y + i * k.g * 1.38); });
     c.textBaseline = 'alphabetic';
     payoff(c, 80, H - FH - 56, 40, WIT, '#ff5a78');
-    adviseur(c, p, b.logo, 0, H - FH, W, FH, 1.15);
+    adviseur(c, p, b, 0, H - FH, W, FH, 1.15);
   }
 
   function liggend(c, it, p, b) {
@@ -158,7 +166,7 @@
     var y = 46; pil(c, it.kicker, 54, y, 18, ROOD, WIT); y += 62;
     var t = inVak(c, it.titel, fx - 110, 4, H - FH - 20 - y, 54, 32, '700', KOP, 1.06); c.fillStyle = WIT; c.textBaseline = 'top';
     t.r.forEach(function (r, i) { c.fillText(r, 54, y + i * t.g * 1.06); });
-    adviseur(c, p, b.logo, 0, H - FH, W, FH, 0.85);
+    adviseur(c, p, b, 0, H - FH, W, FH, 0.85);
   }
 
   window.MKRender = {

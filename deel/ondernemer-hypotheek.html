@@ -73,7 +73,10 @@ footer{padding:22px 0 40px;font-size:13px;color:var(--muted);line-height:1.6}
 Brochures en thema's: <a href="https://www.hypothecairplanner.nl/consument/brochures" target="_blank" rel="noopener">NVHP</a>. Pagina gemaakt via <a href="../marketing-materialen.html">FINrecht.nl</a>.</div></footer>
 <script>
 (function(){var q=new URLSearchParams(location.search),v=function(k){return (q.get(k)||'').slice(0,120).trim()};
-var l=(q.get('l')||'').slice(0,300).trim(),okL=/^https:\/\/[^\s<>"]+$/i.test(l),f=(q.get('f')||'').slice(0,300).trim(),okF=/^https:\/\/[^\s<>"]+$/i.test(f);
+var h=new URLSearchParams(location.hash.slice(1));
+var bron=function(k){var m=h.get(k)||'';if(/^[wjp][A-Za-z0-9_-]{20,8000}$/.test(m)){var b=m.slice(1).replace(/-/g,'+').replace(/_/g,'/');while(b.length%4)b+='=';
+  return 'data:'+{w:'image/webp',j:'image/jpeg',p:'image/png'}[m[0]]+';base64,'+b}var u=(q.get(k)||'').slice(0,300).trim();return /^https:\/\/[^\s<>"]+$/i.test(u)?u:''};
+var l=bron('l'),okL=!!l,f=bron('f'),okF=!!f;
 if(okL){var lg=document.getElementById('eigen-logo');lg.onload=function(){lg.hidden=false};lg.onerror=function(){lg.remove()};lg.src=l}
 var n=v('n'),k=v('k'),t=v('t'),e=v('e'),w=v('w'),r=v('r');if(!(n||k||t||e||w))return;
 var zk=document.getElementById('zoek');if(zk)zk.remove();
