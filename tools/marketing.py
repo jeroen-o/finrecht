@@ -207,7 +207,6 @@ footer{padding:22px 0 40px;font-size:13px;color:var(--muted);line-height:1.6}
 '''
 
 ICO_DL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>'
-ICO_ZK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>'
 
 DEEL_JS = r'''
 (function(){var q=new URLSearchParams(location.search),v=function(k){return (q.get(k)||'').slice(0,120).trim()};
@@ -217,7 +216,6 @@ var bron=function(k){var m=h.get(k)||'';if(/^[wjp][A-Za-z0-9_-]{20,8000}$/.test(
 var l=bron('l'),okL=!!l,f=bron('f'),okF=!!f;
 if(okL){var lg=document.getElementById('eigen-logo');lg.onload=function(){lg.hidden=false};lg.onerror=function(){lg.remove()};lg.src=l}
 var n=v('n'),k=v('k'),t=v('t'),e=v('e'),w=v('w'),r=v('r');if(!(n||k||t||e||w))return;
-var zk=document.getElementById('zoek');if(zk)zk.remove();
 var box=document.getElementById('adviseur');box.hidden=false;
 var SVG={tel:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>',
  mail:'<path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/>',web:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>'};
@@ -247,7 +245,6 @@ def deelpagina(it):
     knoppen = ''
     if it['pdf_url']:
         knoppen += f'<a class="knop p" href="{esc(it["pdf_url"])}" target="_blank" rel="noopener">{ICO_DL}Download de brochure (PDF)</a>'
-    knoppen += f'<a class="knop s" id="zoek" href="{ZOEK}" target="_blank" rel="noopener">{ICO_ZK}Zoek een Erkend Hypothecair Planner</a>'
     tekst = ''.join(f'<p>{esc(p)}</p>' for p in it['tekst'])
     foto = f'../assets/img/marketing/foto/{it["slug"]}.jpg'
     return f'''<!doctype html>
