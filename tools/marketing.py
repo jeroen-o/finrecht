@@ -1,0 +1,383 @@
+#!/usr/bin/env python3
+"""FINrecht.nl – Marketingmaterialen voor de Hypothecair Planner.
+
+Bouwt:
+- marketing-materialen.html: kant-en-klare berichten en afbeeldingen op basis van de NVHP-brochures
+  (hypothecairplanner.nl/consument/brochures) en NVHP-thema's (hypothecairplanner.nl/adviseur/themas),
+  met deelknoppen voor e-mail, WhatsApp, LinkedIn, Facebook en Instagram en eigen contactgegevens.
+- deel/<slug>.html: een deelpagina per item voor de consument (met Open Graph-afbeelding), waarop de
+  contactgegevens van de adviseur via de link (querystring) worden getoond.
+- marketing/items.json: invoer voor tools/marketing_beelden.js (afbeeldingen 1080×1080 en 1200×630).
+- zoekindex-items (p 'marketing').
+
+Teksten zijn eigen samenvattingen; geen cijfers, rentes of productbeloftes.
+Gebruik:  python3 tools/marketing.py   (daarna node tools/marketing_beelden.js en python3 tools/seo.py)
+"""
+import html
+import json
+import os
+import re
+
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(R)
+FN = 'marketing-materialen.html'
+SITE = 'https://finrecht.nl/'
+PEIL = '2026-12-17'
+TITEL = 'Marketingmaterialen voor de Hypothecair Planner'
+OMS = ('Kant-en-klare berichten en afbeeldingen op basis van de NVHP-brochures en -thema\'s. Vul je eigen gegevens in '
+       'en deel direct via e-mail, WhatsApp, LinkedIn, Facebook of Instagram.')
+NVHP = 'https://www.hypothecairplanner.nl'
+PDF = NVHP + '/sites/default/files/2026-08/'
+ZOEK = NVHP + '/zoek-een-hypotheekadviseur-voor-het-beste-advies'
+BROCHURES = NVHP + '/consument/brochures'
+THEMAS = NVHP + '/adviseur/themas'
+
+# ---- inhoud ----------------------------------------------------------------------------------
+# soort, slug, titel, kicker, kort (social), tekst (deelpagina), pdf, tags
+ITEMS = [
+    # Brochures (titels zoals op hypothecairplanner.nl/consument/brochures)
+    dict(soort='brochure', slug='stap-voor-stap-hypotheek', titel='Stap voor stap uitleg over een hypotheek',
+         kicker='Brochure · Eerste woning',
+         kort='Een huis kopen en geen idee waar je moet beginnen? De NVHP zet de stappen van oriëntatie tot de sleutel op een rij, in begrijpelijke taal.',
+         tekst=['Een hypotheek afsluiten is voor de meeste mensen een eenmalige, grote beslissing. Deze brochure van de NVHP loopt het hele traject stap voor stap door: van je eerste oriëntatie en de vraag wat je kunt lenen, tot het advies, de offerte en het moment bij de notaris.',
+                'Zo weet je vooraf wat er komt, welke keuzes je moet maken en welke vragen je aan je adviseur kunt stellen.'],
+         pdf='Stap%20voor%20stap%20uitleg%20over%20een%20hypotheek.pdf', tags=['hypotheek', 'huiskopen', 'starters']),
+    dict(soort='brochure', slug='laten-we-gaan-bouwen', titel='Laten we gaan bouwen!', kicker='Brochure · Nieuwbouw en zelfbouw',
+         kort='Plannen om te bouwen? Bij nieuwbouw of zelfbouw komt er bij de financiering meer kijken dan bij een bestaande woning. Lees waar je op let.',
+         tekst=['Bouwen vraagt om een andere financiering dan het kopen van een bestaande woning. Denk aan een bouwdepot, betalen in termijnen en de periode waarin je mogelijk dubbele lasten hebt.',
+                'In deze brochure legt de NVHP op hoofdlijnen uit hoe financieren bij nieuwbouw en zelfbouw werkt en welke punten je met je adviseur bespreekt.'],
+         pdf='Laten%20we%20gaan%20bouwen.pdf', tags=['nieuwbouw', 'zelfbouw', 'hypotheek']),
+    dict(soort='brochure', slug='echtscheiding-hypotheek', titel='Echtscheiding en de gevolgen voor je hypotheek', kicker='Brochure · Scheiding',
+         kort='Uit elkaar gaan is ingrijpend. Wat gebeurt er met het huis en de hypotheek? De NVHP zet de belangrijkste vragen op een rij.',
+         tekst=['Bij een scheiding komen veel vragen tegelijk: kan een van beiden in de woning blijven, wat gebeurt er met de hypotheek en hoe zit het met de renteaftrek en het pensioen?',
+                'Deze brochure van de NVHP helpt je overzicht te krijgen. Een Hypothecair Planner kijkt met je mee naar de financiële gevolgen, nu en later.'],
+         pdf='Echtscheiding%20en%20de%20gevolgen%20voor%20je%20hypotheek.pdf', tags=['scheiding', 'hypotheek', 'financieleplanning']),
+    dict(soort='brochure', slug='aflossingsvrije-hypotheek', titel='De aflossingsvrije hypotheek', kicker='Brochure · Aflossingsvrij',
+         kort='Heb je een aflossingsvrije hypotheek? Dan is het verstandig om op tijd na te denken over het einde van de looptijd. De NVHP legt uit waarom.',
+         tekst=['Bij een aflossingsvrije hypotheek los je tijdens de looptijd niet af. Aan het einde staat de schuld dus nog open. Geldverstrekkers kijken hier steeds kritischer naar, bijvoorbeeld bij het verlengen van de rente, verhuizen of verhogen.',
+                'Deze brochure legt uit wat een aflossingsvrije hypotheek is en waarom het loont om tijdig met je adviseur te bespreken hoe je er aan het einde van de looptijd voor staat.'],
+         pdf='De%20aflossingsvrije%20hypotheek.pdf', tags=['aflossingsvrij', 'hypotheek', 'zorgplicht']),
+    dict(soort='brochure', slug='aflossing-hypotheek', titel='De aflossing van je hypotheek', kicker='Brochure · Aflossen',
+         kort='Extra aflossen, sparen of beleggen? Wat past bij jou hangt af van je situatie en plannen. Lees de NVHP-brochure over aflossen.',
+         tekst=['Aflossen verlaagt je schuld en je maandlasten, maar het geld zit daarna in je huis. Of extra aflossen verstandig is, hangt af van je inkomen, je buffer, je plannen en de fiscale gevolgen.',
+                'In deze brochure zet de NVHP de mogelijkheden en aandachtspunten op een rij. Bespreek met je adviseur wat in jouw situatie past.'],
+         pdf='Aflossing%20hypotheek.pdf', tags=['aflossen', 'hypotheek', 'geldzaken']),
+    dict(soort='brochure', slug='duurzaam-verbouwen', titel='Duurzaam verbouwen', kicker='Brochure · Verduurzamen',
+         kort='Je huis verduurzamen: minder energieverbruik, meer comfort. Maar hoe financier je het? De NVHP geeft een overzicht.',
+         tekst=['Isoleren, een warmtepomp of zonnepanelen: verduurzamen kost geld, maar kan je woonlasten op termijn verlagen en je woning aantrekkelijker maken.',
+                'Deze brochure van de NVHP laat zien welke maatregelen er zijn en welke financieringsmogelijkheden je met je adviseur kunt bespreken.'],
+         pdf='Duurzaamheid_0.pdf', tags=['duurzaamheid', 'verduurzamen', 'hypotheek']),
+    dict(soort='brochure', slug='omdat-het-om-jouw-toekomst-gaat', titel='Omdat het om jouw toekomst gaat', kicker='Brochure · Hypothecair Planner',
+         kort='Een hypotheek loopt vaak dertig jaar mee. Een Hypothecair Planner kijkt daarom verder dan vandaag: naar je hele financiële toekomst.',
+         tekst=['Een hypotheek is geen handtekening op één dag, maar een verbintenis die jaren meegaat. Een Erkend Hypothecair Planner kijkt daarom niet alleen naar de lening, maar ook naar wat er in je leven kan veranderen: gezin, werk, pensioen en onvoorziene situaties.',
+                'In deze brochure lees je hoe de Hypothecair Planner werkt en waarom dat verschil maakt.'],
+         pdf='Omdat%20het%20om%20jouw%20toekomst%20gaat.pdf', tags=['hypothecairplanner', 'financieleplanning', 'hypotheek']),
+    dict(soort='brochure', slug='huren-of-kopen', titel='Woning: huren of kopen?', kicker='Brochure · Huren of kopen',
+         kort='Blijven huren of toch kopen? Het antwoord hangt af van meer dan alleen de maandlast. De NVHP helpt je de afweging te maken.',
+         tekst=['Kopen geeft vrijheid en kan vermogen opbouwen, huren geeft flexibiliteit. Welke keuze bij jou past, hangt af van je inkomen, je plannen en hoe zeker je je toekomst inschat.',
+                'Deze brochure van de NVHP zet de voor- en nadelen op een rij, zodat je goed voorbereid het gesprek met een adviseur ingaat.'],
+         pdf='Huren%20of%20kopen.pdf', tags=['hurenofkopen', 'woning', 'starters']),
+    dict(soort='brochure', slug='maandlasten-huishouding', titel='Passen de maandlasten in jouw financiële huishouding?', kicker='Brochure · Leenruimte',
+         kort='Wat je mag lenen is niet altijd wat je wilt betalen. Kijk ook naar wat er overblijft voor de rest van je leven.',
+         tekst=['De maximale hypotheek volgt uit de leennormen. Maar of de maandlasten echt passen, hangt af van jouw uitgaven, je wensen en wat je opzij wilt zetten.',
+                'In deze brochure helpt de NVHP je om je leenruimte te zien in het licht van je hele huishoudboekje.'],
+         pdf='Leenruimte.pdf', tags=['leenruimte', 'maandlasten', 'hypotheek']),
+    dict(soort='brochure', slug='hypotheek-onderhoud', titel='Je hypotheek is jouw en onze blijvende aandacht waard', kicker='Brochure · Onderhoud',
+         kort='Je hypotheek afgesloten? Dan begint het eigenlijk pas. Je leven verandert, dus je hypotheek verdient regelmatig aandacht.',
+         tekst=['Een nieuwe baan, gezinsuitbreiding, een scheiding of het einde van je rentevaste periode: je situatie verandert, en daarmee soms ook wat de beste hypotheek voor je is.',
+                'Deze brochure van de NVHP legt uit waarom het verstandig is je hypotheek periodiek te laten bekijken en wat je daarbij kunt verwachten.'],
+         pdf='Hypotheek%20onderhoud.pdf', tags=['hypotheekonderhoud', 'nazorg', 'hypotheek']),
+    dict(soort='brochure', slug='ondernemer-hypotheek', titel='De ondernemer en "zijn" hypotheek', kicker='Brochure · Ondernemers',
+         kort='Ondernemer en een hypotheek nodig? Je inkomen wordt anders beoordeeld dan dat van iemand in loondienst. De NVHP legt uit hoe.',
+         tekst=['Voor ondernemers is het aanvragen van een hypotheek vaak ingewikkelder. Geldverstrekkers kijken naar je cijfers over meerdere jaren en naar de vooruitzichten van je onderneming.',
+                'In deze brochure zet de NVHP op een rij waar je als ondernemer op let, ook rond pensioen en arbeidsongeschiktheid.'],
+         pdf='De%20ondernemer%20en%20zijn%20hypotheek.pdf', tags=['ondernemer', 'zzp', 'hypotheek']),
+    dict(soort='brochure', slug='schenking-familie', titel='Schenking vanuit familie voor de eigen woning', kicker='Brochure · Schenken',
+         kort='Wil (schoon)familie helpen bij de aankoop van een huis? Een schenking kan, maar de regels luisteren nauw.',
+         tekst=['Een schenking van ouders of familie kan helpen om een woning te kopen of de hypotheek te verlagen. Voor de schenkbelasting en de gevolgen voor je hypotheek gelden wel voorwaarden.',
+                'Deze brochure van de NVHP geeft een overzicht. Laat je adviseur meekijken voordat de schenking plaatsvindt.'],
+         pdf='Schenking%20vanuit%20familie.pdf', tags=['schenken', 'familie', 'eigenwoning']),
+    dict(soort='brochure', slug='gedragscode', titel='Waarom de NVHP-gedragscode van belang is', kicker='Brochure · Gedragscode',
+         kort='Een Erkend Hypothecair Planner werkt volgens de gedragscode van de NVHP. Wat betekent dat voor jou als klant?',
+         tekst=['Naast de wettelijke eisen houdt een Erkend Hypothecair Planner zich aan de gedragscode van de NVHP. Die gaat over deskundigheid, zorgvuldigheid en het belang van de klant.',
+                'In deze brochure lees je wat de gedragscode inhoudt en waarom die voor jou als klant belangrijk is.'],
+         pdf='Gedragscode.pdf', tags=['gedragscode', 'hypothecairplanner', 'kwaliteit']),
+    dict(soort='brochure', slug='familiehypotheek-brochure', titel='Familiehypotheek', kicker='Brochure · Lenen in de familie',
+         kort='Geld lenen van je ouders voor je huis? Een familiehypotheek kan aantrekkelijk zijn, mits je het goed vastlegt.',
+         tekst=['Bij een familiehypotheek leen je (een deel van) het geld voor je woning van familie. Dat kan voordelen hebben, maar de Belastingdienst stelt eisen en ook de onderlinge verhoudingen verdienen aandacht.',
+                'Deze brochure van de NVHP legt uit hoe een familiehypotheek werkt en wat je goed moet regelen.'],
+         pdf='Familiehypotheek.pdf', tags=['familiehypotheek', 'lenen', 'eigenwoning']),
+    # Thema's (naar hypothecairplanner.nl/adviseur/themas; consumentgerichte vertaling)
+    dict(soort='thema', slug='thema-aflossingsvrij', titel='Aflossingsvrije hypotheek: geldverstrekkers worden kritischer', kicker='Thema · Aflossingsvrij',
+         kort='Geldverstrekkers passen sinds 2026 hun beleid voor aflossingsvrije hypotheken aan. Heb jij een aflossingsvrij deel? Laat tijdig bekijken wat dit voor je betekent.',
+         tekst=['Toezichthouders DNB en de ECB vragen banken om scherper te kijken naar aflossingsvrije hypotheken. Geldverstrekkers passen daarom hun beleid aan. Dat kan gevolgen hebben bij het verlengen van je rentevaste periode, bij verhuizen, oversluiten of verhogen.',
+                'Het beleid verschilt per geldverstrekker en verandert nog. Een Hypothecair Planner kijkt met je mee hoe je er aan het einde van de looptijd voor staat en welke stappen nu verstandig zijn.'],
+         pdf='De%20aflossingsvrije%20hypotheek.pdf', tags=['aflossingsvrij', 'hypotheek', 'geldzaken'],
+         bron=NVHP + '/themas/aflossingsvrije-hypotheek'),
+    dict(soort='thema', slug='thema-fundering', titel='Funderingsrisico: bespreek het vóór je een bod doet', kicker='Thema · Fundering',
+         kort='Sinds 1 april 2026 staat in elk taxatierapport een funderingsrisicoklasse. Die komt vaak pas na het kopen op tafel. Bespreek het daarom vóór je bod.',
+         tekst=['In het taxatierapport staat sinds 1 april 2026 een funderingsrisicoklasse, van A tot en met E. Het taxatierapport komt meestal pas na het tekenen van de koopovereenkomst. Bij een ongunstige klasse kan financieren lastig worden, juist op een moment dat je weinig meer kunt veranderen.',
+                'Vraag daarom vóór je een bod doet naar informatie over de fundering en bespreek het risico met je adviseur.'],
+         pdf=None, tags=['fundering', 'huiskopen', 'taxatie'], bron=NVHP + '/themas/funderingsrisicos-het-hypotheekadvies'),
+    dict(soort='thema', slug='thema-onderhoud-nazorg', titel='Je hypotheek na het afsluiten: maak heldere afspraken', kicker='Thema · Onderhoud en nazorg',
+         kort='Wat doet je adviseur nog voor je nadat de hypotheek is afgesloten? Spreek het vooraf af, dan weet je waar je aan toe bent.',
+         tekst=['Na het afsluiten verandert je leven en soms ook je product. Je adviseur moet je informeren bij een belangrijke wijziging van je product. Wat daarnaast gebeurt, zoals periodiek je hypotheek bekijken of je waarschuwen voor het einde van je rentevaste periode, hangt af van de afspraken die je maakt.',
+                'Vraag je adviseur welke nazorg bij de dienstverlening hoort en laat dat vastleggen.'],
+         pdf='Hypotheek%20onderhoud.pdf', tags=['nazorg', 'hypotheekonderhoud', 'hypotheek'], bron=NVHP + '/themas/onderhoud-en-nazorg'),
+    dict(soort='thema', slug='thema-familiehypotheek', titel='Familiehypotheek: zakelijk vastleggen voorkomt problemen', kicker='Thema · Familiehypotheek',
+         kort='Lenen binnen de familie wordt steeds vaker gebruikt om een huis te kopen. Het werkt alleen goed als je het zakelijk regelt en ook echt zo uitvoert.',
+         tekst=['Voor renteaftrek op een familielening gelden dezelfde eisen als bij een gewone eigenwoningschuld: het geld gaat naar de woning, je lost af binnen maximaal dertig jaar, je betaalt een marktconforme rente en je geeft de lening elk jaar op in je aangifte.',
+                'In de praktijk gaat het vaak mis bij de uitvoering, bijvoorbeeld als de rente niet echt wordt betaald. Een adviseur helpt je het goed vast te leggen en kijkt ook naar schenken als alternatief.'],
+         pdf='Familiehypotheek.pdf', tags=['familiehypotheek', 'schenken', 'eigenwoning'], bron=NVHP + '/themas/familiehypotheek'),
+    dict(soort='thema', slug='thema-verzilveren', titel='Overwaarde opnemen zonder te verhuizen', kicker='Thema · Verzilveren',
+         kort='Wil je op latere leeftijd de waarde van je huis gebruiken zonder te verhuizen? Er zijn verschillende vormen. Laat je goed informeren.',
+         tekst=['Steeds meer senioren willen een deel van de overwaarde van hun woning gebruiken, bijvoorbeeld om de woning aan te passen of om meer te kunnen besteden. Daarvoor zijn grofweg twee vormen: een lening waarover je rente betaalt, of een lening waarbij de rente wordt bijgeschreven en de schuld dus groeit.',
+                'Welke vorm past, hangt af van je inkomen, je wensen en wat je wilt nalaten. Een Hypothecair Planner zet de mogelijkheden en gevolgen voor je op een rij.'],
+         pdf=None, tags=['overwaarde', 'senioren', 'wonen'], bron=NVHP + '/themas/verzilveren-overwaarde-opnemen'),
+    dict(soort='thema', slug='thema-duurzaamheid', titel='Verduurzamen hoort bij een goed hypotheekadvies', kicker='Thema · Duurzaamheid',
+         kort='Bij een hypotheekadvies hoort ook de vraag: hoe duurzaam is je woning, en wat wil je daaraan doen? Neem het mee in je plannen.',
+         tekst=['Verduurzamen raakt je woonlasten, het comfort en de waarde van je woning. Daarom hoort het thuis in het hypotheekadvies: welke maatregelen passen bij je woning, je budget en je plannen, en hoe financier je ze?',
+                'Een Hypothecair Planner brengt samen met jou in beeld welke stappen logisch zijn.'],
+         pdf='Duurzaamheid_0.pdf', tags=['duurzaamheid', 'verduurzamen', 'woning'], bron=NVHP + '/adviseur/themas/duurzaamheid-informatie'),
+]
+
+
+def esc(s):
+    return html.escape(str(s), quote=True)
+
+
+for it in ITEMS:
+    it['url'] = f'{SITE}deel/{it["slug"]}.html'
+    it['pdf_url'] = PDF + it['pdf'] if it.get('pdf') else None
+    it['sq'] = f'assets/img/marketing/{it["slug"]}.png'
+    it['og'] = f'assets/img/marketing/og-{it["slug"]}.png'
+
+os.makedirs('marketing', exist_ok=True)
+json.dump({'peildatum': PEIL, 'items': [{k: it[k] for k in ('slug', 'soort', 'titel', 'kicker')} for it in ITEMS]},
+          open('marketing/items.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+# ---- deelpagina's voor de consument ------------------------------------------------------------
+DEEL_CSS = '''
+:root{--navy:#234765;--mint:#80c7a4;--mint-t:#2b7552;--heart:#a3123a;--text:#2b3138;--muted:#5f6b76;--line:#e3e6e9;--soft:#eef5f1}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--text);font:400 16px/1.65 Ruda,Arial,sans-serif}
+.w{max-width:720px;margin:0 auto;padding:0 16px}header{border-bottom:1px solid var(--line);padding:14px 0}
+header img{height:64px;width:auto;display:block}h1{font:700 30px/1.15 "League Spartan",Arial,sans-serif;color:var(--navy);margin:26px 0 12px}
+.k{display:inline-block;background:var(--mint);color:var(--navy);font:700 12px/1 Ruda,sans-serif;letter-spacing:1.5px;text-transform:uppercase;padding:7px 10px;border-radius:3px;margin-top:22px}
+.hero{width:100%;height:auto;border-radius:6px;margin:18px 0 6px}
+a{color:var(--navy);font-weight:700}.knop{display:inline-block;background:var(--navy);color:#fff!important;text-decoration:none;padding:12px 16px;border-radius:4px;margin:6px 8px 6px 0}
+.knop.m{background:var(--mint);color:var(--navy)!important}
+.adv{background:var(--soft);border-left:4px solid var(--mint);padding:14px 16px;border-radius:4px;margin:22px 0}
+.adv h2{font:700 18px/1.2 "League Spartan",Arial,sans-serif;margin:0 0 6px;color:var(--navy)}.adv p{margin:2px 0}
+footer{border-top:1px solid var(--line);margin-top:34px;padding:16px 0 30px;font-size:13px;color:var(--muted)}
+.pay{font:700 17px "League Spartan",Arial,sans-serif;color:var(--navy)}.pay span{color:var(--heart)}
+'''
+
+DEEL_JS = r'''
+(function(){var q=new URLSearchParams(location.search),v=function(k){return (q.get(k)||'').slice(0,120).trim()};
+var n=v('n'),k=v('k'),t=v('t'),e=v('e'),w=v('w'),r=v('r');if(!(n||k||t||e||w))return;
+var box=document.getElementById('adviseur');box.hidden=false;
+var add=function(tag,txt,href){var el=document.createElement(href?'a':tag);el.textContent=txt;if(href){el.href=href;el.rel='noopener'}var p=document.createElement('p');p.appendChild(el);box.appendChild(p)};
+document.getElementById('adv-h').textContent='Vragen? Neem contact op met je adviseur';
+if(n)add('strong',n+(r==='1'?', Erkend Hypothecair Planner':''));if(k)add('span',k);
+if(t&&/^[+0-9 ()-]{6,20}$/.test(t))add('a','Bel '+t,'tel:'+t.replace(/[^+0-9]/g,''));
+if(e&&/^[^@\s<>]+@[^@\s<>]+\.[a-z]{2,}$/i.test(e))add('a','Mail '+e,'mailto:'+e);
+if(w&&/^https?:\/\/[^\s<>"]+$/i.test(w))add('a',w.replace(/^https?:\/\//,''),w);})();
+'''
+
+
+def deelpagina(it):
+    titel = it['titel']
+    oms = it['kort']
+    knoppen = ''
+    if it['pdf_url']:
+        knoppen += f'<a class="knop" href="{esc(it["pdf_url"])}" target="_blank" rel="noopener">Download de brochure (PDF)</a>'
+    knoppen += f'<a class="knop m" href="{ZOEK}" target="_blank" rel="noopener">Zoek een Erkend Hypothecair Planner</a>'
+    tekst = ''.join(f'<p>{esc(p)}</p>' for p in it['tekst'])
+    return f'''<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(titel)} | NVHP</title>
+<meta name="description" content="{esc(oms)}">
+<link rel="canonical" href="{esc(it['url'])}">
+<meta property="og:type" content="article"><meta property="og:locale" content="nl_NL"><meta property="og:site_name" content="NVHP · FINrecht.nl">
+<meta property="og:title" content="{esc(titel)}"><meta property="og:description" content="{esc(oms)}">
+<meta property="og:url" content="{esc(it['url'])}"><meta property="og:image" content="{SITE}{it['og']}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{esc(titel)}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/finrecht-icoon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Ruda:wght@400;700&display=swap" rel="stylesheet">
+<style>{DEEL_CSS}</style></head>
+<body><header><div class="w"><a href="{NVHP}" target="_blank" rel="noopener"><img src="../assets/img/nvhp-logo.png" alt="NVHP – Nederlandse Vereniging van Hypothecair Planners" width="640" height="430"></a></div></header>
+<main class="w"><span class="k">{esc(it['kicker'])}</span><h1>{esc(titel)}</h1>
+<img class="hero" src="../{it['og']}" alt="" width="1200" height="630">
+{tekst}
+<p>{knoppen}</p>
+<section class="adv" id="adviseur" hidden aria-labelledby="adv-h"><h2 id="adv-h">Je adviseur</h2></section>
+<p class="pay">Voor een hypotheek die kl<span role="img" aria-label="o">&#9829;</span>pt</p>
+</main>
+<footer><div class="w">Deze pagina geeft algemene informatie en is geen persoonlijk advies. Voor advies over jouw situatie neem je contact op met een hypotheekadviseur, bij voorkeur een Erkend Hypothecair Planner.
+Brochures en thema's: <a href="{BROCHURES}" target="_blank" rel="noopener">NVHP</a>. Pagina gemaakt via <a href="../{FN}">FINrecht.nl</a>.</div></footer>
+<script>{DEEL_JS}</script></body></html>
+'''
+
+
+os.makedirs('deel', exist_ok=True)
+geldig = set()
+for it in ITEMS:
+    f = f'deel/{it["slug"]}.html'
+    geldig.add(f)
+    open(f, 'w', encoding='utf-8').write(deelpagina(it))
+for f in os.listdir('deel'):
+    if f'deel/{f}' not in geldig:
+        os.remove(f'deel/{f}')
+
+# ---- hoofdpagina ------------------------------------------------------------------------------
+T = open('disclaimer.html', encoding='utf-8').read()
+HEAD, rest = T.split('<main id="inhoud">', 1)
+HEAD = re.sub(r'<!--seo-->.*?<!--/seo-->\n?', '', HEAD, flags=re.S)
+FOOT = rest[rest.index('\n<section class="band">'):]
+
+data_js = [{'s': it['slug'], 'soort': it['soort'], 't': it['titel'], 'kort': it['kort'], 'u': it['url'],
+            'sq': it['sq'], 'tags': it['tags']} for it in ITEMS]
+
+ICO = {
+    'mail': '<path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/>',
+    'wa': '<path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1.2-1.2 2 1-.5 1.7c-3.5.3-7.5-3.7-7.2-7.2l1.7-.5 1 2z"/>',
+    'li': '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/>',
+    'fb': '<path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8z"/>',
+    'ig': '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/>',
+    'kop': '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/>',
+    'dl': '<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
+}
+
+
+def ico(k):
+    return (f'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+            f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICO[k]}</svg>')
+
+
+KNOPPEN = [('mail', 'E-mail'), ('wa', 'WhatsApp'), ('li', 'LinkedIn'), ('fb', 'Facebook'), ('ig', 'Instagram'),
+           ('kop', 'Kopieer tekst'), ('dl', 'Afbeelding')]
+
+b = []
+b.append('<div class="intro-box"><p class="kicker">Marketing</p><h1 class="mk-h1">Marketingmaterialen voor de Hypothecair Planner</h1>'
+         '<p class="kort-antwoord">Kant-en-klare berichten en afbeeldingen die aansluiten bij de '
+         f'<a href="{BROCHURES}" target="_blank" rel="noopener">NVHP-brochures</a> en de <a href="{THEMAS}" target="_blank" rel="noopener">NVHP-thema\'s</a>. '
+         'Vul je eigen gegevens in, pas de tekst eventueel aan en deel direct via e-mail, WhatsApp, LinkedIn, Facebook of Instagram. '
+         'Elke link opent een deelpagina voor je klant met de brochure en jouw contactgegevens.</p>'
+         f'<p class="meta">{len([i for i in ITEMS if i["soort"] == "brochure"])} brochures · {len([i for i in ITEMS if i["soort"] == "thema"])} thema\'s · stand 17 december 2026</p></div>')
+
+b.append('<section class="card" aria-labelledby="mk-zo"><h2 class="card-h" id="mk-zo">Zo werkt het</h2><ol class="mk-stap">'
+         '<li><strong>Vul je gegevens in.</strong> Ze worden onder elk bericht en op de deelpagina getoond. Er wordt niets opgeslagen of verstuurd naar FINrecht.nl.</li>'
+         '<li><strong>Kies een onderwerp</strong> en pas de tekst aan naar je eigen toon.</li>'
+         '<li><strong>Deel.</strong> E-mail en WhatsApp nemen de tekst direct over. Bij LinkedIn en Facebook wordt de tekst gekopieerd, zodat je hem in je bericht plakt. '
+         'Bij Instagram deel je de afbeelding (op je telefoon via het deelmenu) en plak je de tekst als bijschrift.</li></ol></section>')
+
+b.append('<section class="card mk-gegevens" aria-labelledby="mk-geg"><h2 class="card-h" id="mk-geg">Jouw gegevens</h2>'
+         '<div class="mk-form">'
+         '<label>Naam<input id="mk-n" autocomplete="name" maxlength="80" placeholder="Voornaam Achternaam"></label>'
+         '<label>Kantoor<input id="mk-k" autocomplete="organization" maxlength="80" placeholder="Naam adviespraktijk"></label>'
+         '<label>Telefoon<input id="mk-t" type="tel" autocomplete="tel" maxlength="20" placeholder="06 12345678"></label>'
+         '<label>E-mail<input id="mk-e" type="email" autocomplete="email" maxlength="80" placeholder="naam@kantoor.nl"></label>'
+         '<label>Website<input id="mk-w" type="url" autocomplete="url" maxlength="120" placeholder="https://www.kantoor.nl"></label>'
+         '<label class="mk-check"><input id="mk-r" type="checkbox"> Ik sta ingeschreven als Erkend Hypothecair Planner (NVHP)</label>'
+         '</div><p class="mk-noot">Je gegevens blijven alleen in deze browsertab en verdwijnen als je de pagina sluit.</p></section>')
+
+b.append('<div class="mk-filter" role="group" aria-label="Filter materialen">'
+         '<button type="button" class="mk-f" aria-pressed="true" data-f="alle">Alles</button>'
+         '<button type="button" class="mk-f" aria-pressed="false" data-f="brochure">Brochures</button>'
+         '<button type="button" class="mk-f" aria-pressed="false" data-f="thema">Thema\'s</button></div>')
+
+kaarten = []
+for i, it in enumerate(ITEMS):
+    links = ''
+    if it['pdf_url']:
+        links += f'<a href="{esc(it["pdf_url"])}" target="_blank" rel="noopener">Brochure (PDF)</a>'
+    links += f'<a href="deel/{it["slug"]}.html" target="_blank" rel="noopener">Deelpagina bekijken</a>'
+    if it.get('bron'):
+        links += f'<a href="{esc(it["bron"])}" target="_blank" rel="noopener">NVHP-thema (leden)</a>'
+    knoppen = ''.join(f'<button type="button" class="mk-b mk-{k}" data-act="{k}" data-i="{i}">{ico(k)}<span>{lbl}</span></button>'
+                      for k, lbl in KNOPPEN)
+    kaarten.append(
+        f'<article class="mk-kaart" id="{it["slug"]}" data-soort="{it["soort"]}">'
+        f'<img src="{it["sq"]}" alt="Deelafbeelding: {esc(it["titel"])}" width="1080" height="1080" loading="lazy">'
+        f'<div class="mk-in"><p class="mk-kick">{esc(it["kicker"])}</p><h2 class="mk-t">{esc(it["titel"])}</h2>'
+        f'<label class="sr" for="mk-txt-{i}">Berichttekst {esc(it["titel"])}</label>'
+        f'<textarea id="mk-txt-{i}" class="mk-txt" rows="6" data-i="{i}"></textarea>'
+        f'<div class="mk-knoppen">{knoppen}</div><p class="mk-links">{links}</p></div></article>')
+b.append('<div class="mk-grid">' + '\n'.join(kaarten) + '</div>')
+
+b.append('<div class="status-bar" role="note"><p><strong>Let op: jij bent verantwoordelijk voor wat je deelt.</strong> '
+         'Marketinguitingen over financiële diensten moeten correct, duidelijk en niet misleidend zijn (art. 4:19 Wft). '
+         'Noem geen rentes of bedragen zonder actuele bron en doe geen toezeggingen over acceptatie of uitkomsten. '
+         'Voer de titel Erkend Hypothecair Planner en het NVHP-logo alleen als je in het register van de NVHP staat. '
+         'De brochures zijn van de NVHP (stand augustus 2026); de NVHP aanvaardt geen aansprakelijkheid voor inhoud of gebruik. '
+         'Deel geen klantgegevens via sociale media.</p></div>')
+b.append('<div class="mk-toast" role="status" aria-live="polite" id="mk-toast"></div>')
+
+JS = r'''
+<script id="mk-data" type="application/json">%DATA%</script>
+<script>
+(function(){
+var D=JSON.parse(document.getElementById('mk-data').textContent);
+var $=function(id){return document.getElementById(id)};
+var veld=function(id){return ($(id).value||'').trim()};
+function geg(){return {n:veld('mk-n'),k:veld('mk-k'),t:veld('mk-t'),e:veld('mk-e'),w:veld('mk-w'),r:$('mk-r').checked}}
+function link(d){var g=geg(),q=[];
+ [['n',g.n],['k',g.k],['t',g.t],['e',g.e],['w',/^https?:\/\//i.test(g.w)?g.w:'']].forEach(function(p){if(p[1])q.push(p[0]+'='+encodeURIComponent(p[1]))});
+ if(g.r&&g.n)q.push('r=1');return d.u+(q.length?'?'+q.join('&'):'')}
+function handtekening(){var g=geg(),r=[];
+ if(g.n)r.push(g.n+(g.r?', Erkend Hypothecair Planner':', hypotheekadviseur'));
+ var c=[g.k,g.t,g.e,g.w].filter(Boolean);if(c.length)r.push(c.join(' · '));return r.join('\n')}
+function basis(d){return d.kort}
+function tekst(i,kanaal){var d=D[i],t=$('mk-txt-'+i).value.trim(),s=handtekening(),l=link(d);
+ var uit=t+'\n\nLees meer: '+l;if(s)uit+='\n\n'+s;
+ if(kanaal==='social')uit+='\n\n'+d.tags.map(function(x){return '#'+x}).join(' ')+' #NVHP';
+ if(kanaal==='ig')uit=t+(s?'\n\n'+s:'')+'\n\nLink in bio of vraag me om de brochure.\n\n'+d.tags.map(function(x){return '#'+x}).join(' ')+' #NVHP';
+ return uit}
+function vul(){D.forEach(function(d,i){var ta=$('mk-txt-'+i);if(!ta.dataset.bewerkt)ta.value=basis(d)})}
+document.querySelectorAll('.mk-txt').forEach(function(ta){ta.addEventListener('input',function(){ta.dataset.bewerkt='1'})});
+vul();
+var toastT;function toast(m){var t=$('mk-toast');t.textContent=m;t.classList.add('aan');clearTimeout(toastT);toastT=setTimeout(function(){t.classList.remove('aan')},4200)}
+function kopieer(s){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(s);
+ var ta=document.createElement('textarea');ta.value=s;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
+ try{document.execCommand('copy')}catch(e){}document.body.removeChild(ta);return Promise.resolve()}
+function open_(u){var w=window.open(u,'_blank','noopener');if(!w)location.href=u}
+function bestand(d){return fetch(d.sq).then(function(r){return r.blob()}).then(function(b){return new File([b],d.s+'.png',{type:'image/png'})})}
+function download(d){var a=document.createElement('a');a.href=d.sq;a.download='nvhp-'+d.s+'.png';document.body.appendChild(a);a.click();a.remove()}
+document.addEventListener('click',function(ev){var b=ev.target.closest('.mk-b');if(!b)return;var i=+b.dataset.i,d=D[i],act=b.dataset.act;
+ if(act==='mail'){open_('mailto:?subject='+encodeURIComponent(d.t)+'&body='+encodeURIComponent(tekst(i,'mail')))}
+ else if(act==='wa'){open_('https://wa.me/?text='+encodeURIComponent(tekst(i,'wa')))}
+ else if(act==='li'){kopieer(tekst(i,'social')).then(function(){toast('Tekst gekopieerd. Plak hem in je LinkedIn-bericht.')});
+   open_('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(link(d)))}
+ else if(act==='fb'){kopieer(tekst(i,'social')).then(function(){toast('Tekst gekopieerd. Plak hem in je Facebook-bericht.')});
+   open_('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(link(d)))}
+ else if(act==='ig'){var t=tekst(i,'ig');kopieer(t).then(function(){
+   bestand(d).then(function(f){if(navigator.canShare&&navigator.canShare({files:[f]})){return navigator.share({files:[f],text:t}).catch(function(){})}
+     download(d);toast('Afbeelding gedownload en bijschrift gekopieerd. Plaats de afbeelding in Instagram en plak het bijschrift.')})
+   .catch(function(){download(d);toast('Afbeelding gedownload en bijschrift gekopieerd.')})})}
+ else if(act==='kop'){kopieer(tekst(i,'mail')).then(function(){toast('Tekst met link gekopieerd.')})}
+ else if(act==='dl'){download(d);toast('Afbeelding gedownload (1080 × 1080).')}
+});
+document.querySelectorAll('.mk-f').forEach(function(f){f.addEventListener('click',function(){
+ document.querySelectorAll('.mk-f').forEach(function(x){x.setAttribute('aria-pressed',x===f?'true':'false')});
+ document.querySelectorAll('.mk-kaart').forEach(function(k){k.hidden=!(f.dataset.f==='alle'||k.dataset.soort===f.dataset.f)})})});
+})();
+</script>'''.replace('%DATA%', json.dumps(data_js, ensure_ascii=False).replace('</', '<\\/'))
+
+h = re.sub(r'<title>.*?</title>', f'<title>{esc(TITEL)} | FINrecht.nl</title>', HEAD, flags=re.S)
+h = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(OMS)}">', h)
+h = h.replace(' class="active" aria-current="page"', '')
+p = h + '<main id="inhoud">\n<section class="band top"><div class="wrap">\n' + '\n'.join(b) + '\n</div></section>' + FOOT
+p = p.replace('</body>', JS + '\n</body>', 1)
+open(FN, 'w', encoding='utf-8').write(p)
+
+# ---- zoekindex ----
+zi = open('assets/zoekindex.js', encoding='utf-8').read()
+idx = json.loads(zi[zi.index('['):zi.rindex(']') + 1])
+idx = [r for r in idx if r.get('p') != 'marketing']
+idx.append({'t': TITEL, 'd': OMS, 'u': FN, 'c': 'Marketing', 'p': 'marketing'})
+for it in ITEMS:
+    idx.append({'t': f'Marketing – {it["titel"]}', 'd': it['kort'], 'u': f'{FN}#{it["slug"]}', 'c': 'Marketingmaterialen', 'p': 'marketing'})
+open('assets/zoekindex.js', 'w', encoding='utf-8').write(
+    'window.FR_INDEX=' + json.dumps(idx, ensure_ascii=False, separators=(',', ':')) + ';\n')
+print(f'marketing: {len(ITEMS)} items, {len(geldig)} deelpagina\'s')

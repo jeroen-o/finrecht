@@ -55,6 +55,9 @@ PAGINAS = {
     'opleiding-hypothecair-planner.html': ('Opleiding hypotheekadviseur: word Erkend Hypothecair Planner | FINrecht.nl',
                                            'Opleiding hypotheekadviseur op hbo-niveau: van Wft Hypothecair Krediet naar Erkend Hypothecair Planner. Leergang (10 lesdagen), examen, kosten, startdata en de drie opleidingsinstituten op een rij.',
                                            'Opleiding Hypothecair Planner', '0.9'),
+    'marketing-materialen.html': ('Marketingmaterialen voor de Hypothecair Planner | FINrecht.nl',
+                                  'Kant-en-klare berichten en afbeeldingen bij de NVHP-brochures en -thema\'s. Vul je eigen gegevens in en deel via e-mail, WhatsApp, LinkedIn, Facebook of Instagram.',
+                                  'Marketingmaterialen', '0.7'),
     'wettenbundel.html': ('NVHP Wettenbundel 2027 – Wetgeving Financiële Dienstverlening | FINrecht.nl',
                           'NVHP Wettenbundel 2027: Wetgeving Financiële Dienstverlening, compleet naslagwerk per 1 januari 2027 voor de financieel adviseur en Hypothecair Planner.',
                           'Wettenbundel', '0.6'),
@@ -320,6 +323,9 @@ for fn, (url, _, _) in resultaten.items():
     freq = 'weekly' if fn in ('nvhp-nieuws.html', 'masterclasses.html', 'index.html') else 'monthly'
     lm = ARTS[fn]['editie'] if fn in ARTS else gitdatum(fn)
     regels.append(f'  <url><loc>{url}</loc><lastmod>{lm}</lastmod><changefreq>{freq}</changefreq><priority>{prio}</priority></url>')
+for fn in sorted(os.listdir('deel')) if os.path.isdir('deel') else []:
+    if fn.endswith('.html'):
+        regels.append(f'  <url><loc>{SITE}deel/{fn}</loc><lastmod>{gitdatum("deel/" + fn)}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>')
 regels.append('</urlset>')
 open('sitemap.xml', 'w', encoding='utf-8').write('\n'.join(regels) + '\n')
 

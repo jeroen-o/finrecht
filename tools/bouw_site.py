@@ -2,7 +2,7 @@
 
 Bouwt alle vaste pagina's (home, alfabet, afkortingen, Belastingplan 2027, wettenbundel, syllabus,
 disclaimer) opnieuw uit tools/bouw/ en draait daarna alle generatoren: nieuws, masterclasses, normen,
-kifid, belastingplan 2026, opleiding en seo. Brontekst Belastingplan 2027: tools/bouw/bp2027.html.
+kifid, belastingplan 2026, opleiding, marketing en seo. Brontekst Belastingplan 2027: tools/bouw/bp2027.html.
 Gebruik:  python3 tools/bouw_site.py   (CSS-cachebuster: CSSV hieronder ophogen na CSS-wijzigingen)
 """
 import re, os
@@ -12,7 +12,7 @@ BOUW = _os.path.dirname(_os.path.abspath(__file__)) + '/bouw/'
 _os.chdir(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
 ORIG = BOUW + 'orig/'
 os.chdir(R)
-CSSV = '20261206zn'
+CSSV = '20261217mk'
 
 PAGES = [('index.html', 'Home'), ('alfabet.html', 'Alfabet'), ('afkortingen.html', 'Afkortingen'),
          ('belastingplan-2027.html', 'Belastingplan 2027'), ('wettenbundel.html', 'Wettenbundel'), ('syllabus.html', 'Syllabus'), ('disclaimer.html', 'Disclaimer')]
@@ -171,6 +171,12 @@ def footer(src):
       <p><a href="opleiding-hypothecair-planner.html">Alles over de opleiding tot Hypothecair Planner: stappen, kosten, examen en veelgestelde vragen</a></p>
       <p>{btn(LID, 'Lid worden van de NVHP', True)}</p>
     </div>
+    <div class="card">
+      <p class="kicker k-grey">Marketing</p>
+      <h2 class="card-h">Deel de NVHP-brochures met je klanten</h2>
+      <p>Kant-en-klare berichten en afbeeldingen bij de NVHP-brochures en -thema's, met je eigen contactgegevens. Deel ze per e-mail, WhatsApp, LinkedIn, Facebook of Instagram.</p>
+      <p><a href="marketing-materialen.html">Naar de marketingmaterialen</a></p>
+    </div>
     <p class="note">Mist u een wet of heeft u een aanvulling die andere adviseurs kunnen gebruiken? Laat het weten via <a href="{MAIL}">info@hypothecairplanner.nl</a>.</p>
     <div class="slogan"><p class="slogan-t">Voor een hypotheek die <span class="nw">kl<span class="hart" aria-hidden="true">&#9829;</span><span class="sr">o</span>pt</span></p><p class="slogan-s">Nederlandse Vereniging van Hypothecair Planners</p></div>
   </div>
@@ -315,5 +321,5 @@ for r in idx:
 open('assets/zoekindex.js','w').write('window.FR_INDEX=' + json.dumps(idx, ensure_ascii=False, separators=(',',':')) + ';\n')
 print('index', len(idx))
 
-import subprocess; subprocess.run(['python3','tools/nieuws.py'], check=True); subprocess.run(['python3','tools/masterclasses.py'], check=True); subprocess.run(['python3','tools/normen.py'], check=True); subprocess.run(['python3','tools/kifid.py'], check=True); subprocess.run(['python3','tools/belastingplan2026.py'], check=True); subprocess.run(['python3','tools/opleiding.py'], check=True)
+import subprocess; subprocess.run(['python3','tools/nieuws.py'], check=True); subprocess.run(['python3','tools/masterclasses.py'], check=True); subprocess.run(['python3','tools/normen.py'], check=True); subprocess.run(['python3','tools/kifid.py'], check=True); subprocess.run(['python3','tools/belastingplan2026.py'], check=True); subprocess.run(['python3','tools/opleiding.py'], check=True); subprocess.run(['python3','tools/marketing.py'], check=True)
 subprocess.run(['python3','tools/seo.py'], check=True)

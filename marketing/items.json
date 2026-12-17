@@ -1,0 +1,125 @@
+{
+ "peildatum": "2026-12-17",
+ "items": [
+  {
+   "slug": "stap-voor-stap-hypotheek",
+   "soort": "brochure",
+   "titel": "Stap voor stap uitleg over een hypotheek",
+   "kicker": "Brochure · Eerste woning"
+  },
+  {
+   "slug": "laten-we-gaan-bouwen",
+   "soort": "brochure",
+   "titel": "Laten we gaan bouwen!",
+   "kicker": "Brochure · Nieuwbouw en zelfbouw"
+  },
+  {
+   "slug": "echtscheiding-hypotheek",
+   "soort": "brochure",
+   "titel": "Echtscheiding en de gevolgen voor je hypotheek",
+   "kicker": "Brochure · Scheiding"
+  },
+  {
+   "slug": "aflossingsvrije-hypotheek",
+   "soort": "brochure",
+   "titel": "De aflossingsvrije hypotheek",
+   "kicker": "Brochure · Aflossingsvrij"
+  },
+  {
+   "slug": "aflossing-hypotheek",
+   "soort": "brochure",
+   "titel": "De aflossing van je hypotheek",
+   "kicker": "Brochure · Aflossen"
+  },
+  {
+   "slug": "duurzaam-verbouwen",
+   "soort": "brochure",
+   "titel": "Duurzaam verbouwen",
+   "kicker": "Brochure · Verduurzamen"
+  },
+  {
+   "slug": "omdat-het-om-jouw-toekomst-gaat",
+   "soort": "brochure",
+   "titel": "Omdat het om jouw toekomst gaat",
+   "kicker": "Brochure · Hypothecair Planner"
+  },
+  {
+   "slug": "huren-of-kopen",
+   "soort": "brochure",
+   "titel": "Woning: huren of kopen?",
+   "kicker": "Brochure · Huren of kopen"
+  },
+  {
+   "slug": "maandlasten-huishouding",
+   "soort": "brochure",
+   "titel": "Passen de maandlasten in jouw financiële huishouding?",
+   "kicker": "Brochure · Leenruimte"
+  },
+  {
+   "slug": "hypotheek-onderhoud",
+   "soort": "brochure",
+   "titel": "Je hypotheek is jouw en onze blijvende aandacht waard",
+   "kicker": "Brochure · Onderhoud"
+  },
+  {
+   "slug": "ondernemer-hypotheek",
+   "soort": "brochure",
+   "titel": "De ondernemer en \"zijn\" hypotheek",
+   "kicker": "Brochure · Ondernemers"
+  },
+  {
+   "slug": "schenking-familie",
+   "soort": "brochure",
+   "titel": "Schenking vanuit familie voor de eigen woning",
+   "kicker": "Brochure · Schenken"
+  },
+  {
+   "slug": "gedragscode",
+   "soort": "brochure",
+   "titel": "Waarom de NVHP-gedragscode van belang is",
+   "kicker": "Brochure · Gedragscode"
+  },
+  {
+   "slug": "familiehypotheek-brochure",
+   "soort": "brochure",
+   "titel": "Familiehypotheek",
+   "kicker": "Brochure · Lenen in de familie"
+  },
+  {
+   "slug": "thema-aflossingsvrij",
+   "soort": "thema",
+   "titel": "Aflossingsvrije hypotheek: geldverstrekkers worden kritischer",
+   "kicker": "Thema · Aflossingsvrij"
+  },
+  {
+   "slug": "thema-fundering",
+   "soort": "thema",
+   "titel": "Funderingsrisico: bespreek het vóór je een bod doet",
+   "kicker": "Thema · Fundering"
+  },
+  {
+   "slug": "thema-onderhoud-nazorg",
+   "soort": "thema",
+   "titel": "Je hypotheek na het afsluiten: maak heldere afspraken",
+   "kicker": "Thema · Onderhoud en nazorg"
+  },
+  {
+   "slug": "thema-familiehypotheek",
+   "soort": "thema",
+   "titel": "Familiehypotheek: zakelijk vastleggen voorkomt problemen",
+   "kicker": "Thema · Familiehypotheek"
+  },
+  {
+   "slug": "thema-verzilveren",
+   "soort": "thema",
+   "titel": "Overwaarde opnemen zonder te verhuizen",
+   "kicker": "Thema · Verzilveren"
+  },
+  {
+   "slug": "thema-duurzaamheid",
+   "soort": "thema",
+   "titel": "Verduurzamen hoort bij een goed hypotheekadvies",
+   "kicker": "Thema · Duurzaamheid"
+  }
+ ]
+}
