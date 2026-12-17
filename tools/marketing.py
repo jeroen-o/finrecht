@@ -349,7 +349,8 @@ b.append('<section class="card mk-gegevens" aria-labelledby="mk-geg"><h2 class="
          '<div class="mk-knoppen"><label class="mk-b mk-kop mk-upl">Foto kiezen<input id="mk-foto" type="file" accept="image/png,image/jpeg,image/webp" class="sr" aria-describedby="mk-foto-lbl"></label>'
          '<button type="button" class="mk-b mk-kop" id="mk-foto-weg" hidden>Verwijderen</button></div>'
          '<p class="mk-noot">Je logo en foto komen in je afbeeldingen.</p>'
-         '<label class="mk-check"><input id="mk-mee" type="checkbox" checked> Logo en foto ook tonen op de pagina die je klant opent (de link wordt daardoor langer)</label></div></div>'
+         '<label class="mk-check"><input id="mk-mee" type="checkbox" checked> Logo en foto ook tonen op de pagina die je klant opent (de link wordt daardoor langer)</label>'
+         '<button type="button" class="mk-b mk-kop" id="mk-voorbeeld">Bekijk je klantpagina</button></div></div>'
          '<div class="mk-opslag"><label class="mk-check"><input id="mk-bewaar" type="checkbox" checked> Profiel en teksten bewaren op dit apparaat</label>'
          '<span class="mk-status" id="mk-status" role="status" aria-live="polite"></span>'
          '<div class="mk-knoppen"><button type="button" class="mk-b mk-kop" id="mk-export">Profiel exporteren</button>'
@@ -443,6 +444,7 @@ $('mk-foto').addEventListener('change',function(){var f=this.files&&this.files[0
    var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,(im.width-z)/2,Math.max(0,(im.height-z)*0.3),z,z,0,0,c.width,c.height);
    URL.revokeObjectURL(u);P.foto=c.toDataURL('image/jpeg',0.86);toonFoto();herteken();bewaarLater()};
  im.onerror=function(){toast('Dit bestand kan niet als afbeelding worden gelezen.')};im.src=u});
+$('mk-voorbeeld').addEventListener('click',function(){uitForm();var go=function(){open_(link(D[0]))};if((P.foto&&!mini.f)||(P.logo&&!mini.l))setTimeout(go,400);else go()});
 $('mk-foto-weg').addEventListener('click',function(){P.foto='';toonFoto();herteken();bewaarLater()});
 /* kleine versies van logo en foto voor de link naar de deelpagina */
 function maakMini(k){var src=k==='l'?P.logo:P.foto;if(!src){mini[k]='';return}var im=new Image();im.onload=function(){
