@@ -701,3 +701,4 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 /* hoofdmenu met 13 items op 1 regel */
 @media (min-width:961px){.mainnav ul{gap:4px 5px;flex-wrap:nowrap}.mainnav a{font-size:12px}}
 @media (min-width:1042px){.mainnav ul{gap:4px 6px}.mainnav a{font-size:12.5px}}
+.mk-form .mk-breed{grid-column:1/-1}.mk-breed .mk-noot{font-weight:400;margin:2px 0 0}
