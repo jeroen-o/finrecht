@@ -28,7 +28,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding:16px 0 30px;font
 <main class="w"><span class="k">Thema · Verzilveren</span><h1>Overwaarde opnemen zonder te verhuizen</h1>
 <img class="hero" src="../assets/img/marketing/og-thema-verzilveren.jpg" alt="" width="1200" height="630">
 <p>Steeds meer senioren willen een deel van de overwaarde van hun woning gebruiken, bijvoorbeeld om de woning aan te passen of om meer te kunnen besteden. Daarvoor zijn grofweg twee vormen: een lening waarover je rente betaalt, of een lening waarbij de rente wordt bijgeschreven en de schuld dus groeit.</p><p>Welke vorm past, hangt af van je inkomen, je wensen en wat je wilt nalaten. Een Hypothecair Planner zet de mogelijkheden en gevolgen voor je op een rij.</p>
-<p><a class="knop m" href="https://www.hypothecairplanner.nl/zoek-een-hypotheekadviseur-voor-het-beste-advies" target="_blank" rel="noopener">Zoek een Erkend Hypothecair Planner</a></p>
+<p><a class="knop m" id="zoek" href="https://www.hypothecairplanner.nl/zoek-een-hypotheekadviseur-voor-het-beste-advies" target="_blank" rel="noopener">Zoek een Erkend Hypothecair Planner</a></p>
 <section class="adv" id="adviseur" hidden aria-labelledby="adv-h"><h2 id="adv-h">Je adviseur</h2></section>
 <p class="pay">Voor een hypotheek die kl<span role="img" aria-label="o">&#9829;</span>pt</p>
 </main>
@@ -37,7 +37,7 @@ Brochures en thema's: <a href="https://www.hypothecairplanner.nl/consument/broch
 <script>
 (function(){var q=new URLSearchParams(location.search),v=function(k){return (q.get(k)||'').slice(0,120).trim()};
 var n=v('n'),k=v('k'),t=v('t'),e=v('e'),w=v('w'),r=v('r');if(!(n||k||t||e||w))return;
-var box=document.getElementById('adviseur');box.hidden=false;
+var zk=document.getElementById('zoek');if(zk)zk.remove();var box=document.getElementById('adviseur');box.hidden=false;
 var add=function(tag,txt,href){var el=document.createElement(href?'a':tag);el.textContent=txt;if(href){el.href=href;el.rel='noopener'}var p=document.createElement('p');p.appendChild(el);box.appendChild(p)};
 document.getElementById('adv-h').textContent='Vragen? Neem contact op met je adviseur';
 if(n)add('strong',n+(r==='1'?', Erkend Hypothecair Planner':''));if(k)add('span',k);

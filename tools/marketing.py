@@ -176,7 +176,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding:16px 0 30px;font
 DEEL_JS = r'''
 (function(){var q=new URLSearchParams(location.search),v=function(k){return (q.get(k)||'').slice(0,120).trim()};
 var n=v('n'),k=v('k'),t=v('t'),e=v('e'),w=v('w'),r=v('r');if(!(n||k||t||e||w))return;
-var box=document.getElementById('adviseur');box.hidden=false;
+var zk=document.getElementById('zoek');if(zk)zk.remove();var box=document.getElementById('adviseur');box.hidden=false;
 var add=function(tag,txt,href){var el=document.createElement(href?'a':tag);el.textContent=txt;if(href){el.href=href;el.rel='noopener'}var p=document.createElement('p');p.appendChild(el);box.appendChild(p)};
 document.getElementById('adv-h').textContent='Vragen? Neem contact op met je adviseur';
 if(n)add('strong',n+(r==='1'?', Erkend Hypothecair Planner':''));if(k)add('span',k);
@@ -192,7 +192,7 @@ def deelpagina(it):
     knoppen = ''
     if it['pdf_url']:
         knoppen += f'<a class="knop" href="{esc(it["pdf_url"])}" target="_blank" rel="noopener">Download de brochure (PDF)</a>'
-    knoppen += f'<a class="knop m" href="{ZOEK}" target="_blank" rel="noopener">Zoek een Erkend Hypothecair Planner</a>'
+    knoppen += f'<a class="knop m" id="zoek" href="{ZOEK}" target="_blank" rel="noopener">Zoek een Erkend Hypothecair Planner</a>'
     tekst = ''.join(f'<p>{esc(p)}</p>' for p in it['tekst'])
     return f'''<!doctype html>
 <html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
