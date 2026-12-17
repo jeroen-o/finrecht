@@ -5,121 +5,141 @@
    "slug": "stap-voor-stap-hypotheek",
    "soort": "brochure",
    "titel": "Stap voor stap uitleg over een hypotheek",
-   "kicker": "Brochure · Eerste woning"
+   "kicker": "Brochure · Eerste woning",
+   "kort": "Een huis kopen en geen idee waar je moet beginnen? De NVHP zet de stappen van oriëntatie tot de sleutel op een rij, in begrijpelijke taal."
   },
   {
    "slug": "laten-we-gaan-bouwen",
    "soort": "brochure",
    "titel": "Laten we gaan bouwen!",
-   "kicker": "Brochure · Nieuwbouw en zelfbouw"
+   "kicker": "Brochure · Nieuwbouw en zelfbouw",
+   "kort": "Plannen om te bouwen? Bij nieuwbouw of zelfbouw komt er bij de financiering meer kijken dan bij een bestaande woning. Lees waar je op let."
   },
   {
    "slug": "echtscheiding-hypotheek",
    "soort": "brochure",
    "titel": "Echtscheiding en de gevolgen voor je hypotheek",
-   "kicker": "Brochure · Scheiding"
+   "kicker": "Brochure · Scheiding",
+   "kort": "Uit elkaar gaan is ingrijpend. Wat gebeurt er met het huis en de hypotheek? De NVHP zet de belangrijkste vragen op een rij."
   },
   {
    "slug": "aflossingsvrije-hypotheek",
    "soort": "brochure",
    "titel": "De aflossingsvrije hypotheek",
-   "kicker": "Brochure · Aflossingsvrij"
+   "kicker": "Brochure · Aflossingsvrij",
+   "kort": "Heb je een aflossingsvrije hypotheek? Dan is het verstandig om op tijd na te denken over het einde van de looptijd. De NVHP legt uit waarom."
   },
   {
    "slug": "aflossing-hypotheek",
    "soort": "brochure",
    "titel": "De aflossing van je hypotheek",
-   "kicker": "Brochure · Aflossen"
+   "kicker": "Brochure · Aflossen",
+   "kort": "Extra aflossen, sparen of beleggen? Wat past bij jou hangt af van je situatie en plannen. Lees de NVHP-brochure over aflossen."
   },
   {
    "slug": "duurzaam-verbouwen",
    "soort": "brochure",
    "titel": "Duurzaam verbouwen",
-   "kicker": "Brochure · Verduurzamen"
+   "kicker": "Brochure · Verduurzamen",
+   "kort": "Je huis verduurzamen: minder energieverbruik, meer comfort. Maar hoe financier je het? De NVHP geeft een overzicht."
   },
   {
    "slug": "omdat-het-om-jouw-toekomst-gaat",
    "soort": "brochure",
    "titel": "Omdat het om jouw toekomst gaat",
-   "kicker": "Brochure · Hypothecair Planner"
+   "kicker": "Brochure · Hypothecair Planner",
+   "kort": "Een hypotheek loopt vaak dertig jaar mee. Een Hypothecair Planner kijkt daarom verder dan vandaag: naar je hele financiële toekomst."
   },
   {
    "slug": "huren-of-kopen",
    "soort": "brochure",
    "titel": "Woning: huren of kopen?",
-   "kicker": "Brochure · Huren of kopen"
+   "kicker": "Brochure · Huren of kopen",
+   "kort": "Blijven huren of toch kopen? Het antwoord hangt af van meer dan alleen de maandlast. De NVHP helpt je de afweging te maken."
   },
   {
    "slug": "maandlasten-huishouding",
    "soort": "brochure",
    "titel": "Passen de maandlasten in jouw financiële huishouding?",
-   "kicker": "Brochure · Leenruimte"
+   "kicker": "Brochure · Leenruimte",
+   "kort": "Wat je mag lenen is niet altijd wat je wilt betalen. Kijk ook naar wat er overblijft voor de rest van je leven."
   },
   {
    "slug": "hypotheek-onderhoud",
    "soort": "brochure",
    "titel": "Je hypotheek is jouw en onze blijvende aandacht waard",
-   "kicker": "Brochure · Onderhoud"
+   "kicker": "Brochure · Onderhoud",
+   "kort": "Je hypotheek afgesloten? Dan begint het eigenlijk pas. Je leven verandert, dus je hypotheek verdient regelmatig aandacht."
   },
   {
    "slug": "ondernemer-hypotheek",
    "soort": "brochure",
    "titel": "De ondernemer en \"zijn\" hypotheek",
-   "kicker": "Brochure · Ondernemers"
+   "kicker": "Brochure · Ondernemers",
+   "kort": "Ondernemer en een hypotheek nodig? Je inkomen wordt anders beoordeeld dan dat van iemand in loondienst. De NVHP legt uit hoe."
   },
   {
    "slug": "schenking-familie",
    "soort": "brochure",
    "titel": "Schenking vanuit familie voor de eigen woning",
-   "kicker": "Brochure · Schenken"
+   "kicker": "Brochure · Schenken",
+   "kort": "Wil (schoon)familie helpen bij de aankoop van een huis? Een schenking kan, maar de regels luisteren nauw."
   },
   {
    "slug": "gedragscode",
    "soort": "brochure",
    "titel": "Waarom de NVHP-gedragscode van belang is",
-   "kicker": "Brochure · Gedragscode"
+   "kicker": "Brochure · Gedragscode",
+   "kort": "Een Erkend Hypothecair Planner werkt volgens de gedragscode van de NVHP. Wat betekent dat voor jou als klant?"
   },
   {
    "slug": "familiehypotheek-brochure",
    "soort": "brochure",
    "titel": "Familiehypotheek",
-   "kicker": "Brochure · Lenen in de familie"
+   "kicker": "Brochure · Lenen in de familie",
+   "kort": "Geld lenen van je ouders voor je huis? Een familiehypotheek kan aantrekkelijk zijn, mits je het goed vastlegt."
   },
   {
    "slug": "thema-aflossingsvrij",
    "soort": "thema",
    "titel": "Aflossingsvrije hypotheek: geldverstrekkers worden kritischer",
-   "kicker": "Thema · Aflossingsvrij"
+   "kicker": "Thema · Aflossingsvrij",
+   "kort": "Geldverstrekkers passen sinds 2026 hun beleid voor aflossingsvrije hypotheken aan. Heb jij een aflossingsvrij deel? Laat tijdig bekijken wat dit voor je betekent."
   },
   {
    "slug": "thema-fundering",
    "soort": "thema",
    "titel": "Funderingsrisico: bespreek het vóór je een bod doet",
-   "kicker": "Thema · Fundering"
+   "kicker": "Thema · Fundering",
+   "kort": "Sinds 1 april 2026 staat in elk taxatierapport een funderingsrisicoklasse. Die komt vaak pas na het kopen op tafel. Bespreek het daarom vóór je bod."
   },
   {
    "slug": "thema-onderhoud-nazorg",
    "soort": "thema",
    "titel": "Je hypotheek na het afsluiten: maak heldere afspraken",
-   "kicker": "Thema · Onderhoud en nazorg"
+   "kicker": "Thema · Onderhoud en nazorg",
+   "kort": "Wat doet je adviseur nog voor je nadat de hypotheek is afgesloten? Spreek het vooraf af, dan weet je waar je aan toe bent."
   },
   {
    "slug": "thema-familiehypotheek",
    "soort": "thema",
    "titel": "Familiehypotheek: zakelijk vastleggen voorkomt problemen",
-   "kicker": "Thema · Familiehypotheek"
+   "kicker": "Thema · Familiehypotheek",
+   "kort": "Lenen binnen de familie wordt steeds vaker gebruikt om een huis te kopen. Het werkt alleen goed als je het zakelijk regelt en ook echt zo uitvoert."
   },
   {
    "slug": "thema-verzilveren",
    "soort": "thema",
    "titel": "Overwaarde opnemen zonder te verhuizen",
-   "kicker": "Thema · Verzilveren"
+   "kicker": "Thema · Verzilveren",
+   "kort": "Wil je op latere leeftijd de waarde van je huis gebruiken zonder te verhuizen? Er zijn verschillende vormen. Laat je goed informeren."
   },
   {
    "slug": "thema-duurzaamheid",
    "soort": "thema",
    "titel": "Verduurzamen hoort bij een goed hypotheekadvies",
-   "kicker": "Thema · Duurzaamheid"
+   "kicker": "Thema · Duurzaamheid",
+   "kort": "Bij een hypotheekadvies hoort ook de vraag: hoe duurzaam is je woning, en wat wil je daaraan doen? Neem het mee in je plannen."
   }
  ]
 }

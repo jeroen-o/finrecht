@@ -13,6 +13,7 @@ Bouwt:
 Teksten zijn eigen samenvattingen; geen cijfers, rentes of productbeloftes.
 Gebruik:  python3 tools/marketing.py   (daarna node tools/marketing_beelden.js en python3 tools/seo.py)
 """
+import hashlib
 import html
 import json
 import os
@@ -149,24 +150,24 @@ def esc(s):
 for it in ITEMS:
     it['url'] = f'{SITE}deel/{it["slug"]}.html'
     it['pdf_url'] = PDF + it['pdf'] if it.get('pdf') else None
-    it['sq'] = f'assets/img/marketing/{it["slug"]}.png'
-    it['og'] = f'assets/img/marketing/og-{it["slug"]}.png'
+    it['sq'] = f'assets/img/marketing/{it["slug"]}.jpg'
+    it['og'] = f'assets/img/marketing/og-{it["slug"]}.jpg'
 
 os.makedirs('marketing', exist_ok=True)
-json.dump({'peildatum': PEIL, 'items': [{k: it[k] for k in ('slug', 'soort', 'titel', 'kicker')} for it in ITEMS]},
+json.dump({'peildatum': PEIL, 'items': [{k: it[k] for k in ('slug', 'soort', 'titel', 'kicker', 'kort')} for it in ITEMS]},
           open('marketing/items.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 # ---- deelpagina's voor de consument ------------------------------------------------------------
 DEEL_CSS = '''
-:root{--navy:#234765;--mint:#80c7a4;--mint-t:#2b7552;--heart:#a3123a;--text:#2b3138;--muted:#5f6b76;--line:#e3e6e9;--soft:#eef5f1}
+:root{--navy:#003078;--mint:#b00038;--mint-t:#b00038;--heart:#b00038;--text:#2b3138;--muted:#5f6b76;--line:#e3e6e9;--soft:#eef5f1}
 *{box-sizing:border-box}body{margin:0;background:#fff;color:var(--text);font:400 16px/1.65 Ruda,Arial,sans-serif}
 .w{max-width:720px;margin:0 auto;padding:0 16px}header{border-bottom:1px solid var(--line);padding:14px 0}
 header img{height:64px;width:auto;display:block}h1{font:700 30px/1.15 "League Spartan",Arial,sans-serif;color:var(--navy);margin:26px 0 12px}
-.k{display:inline-block;background:var(--mint);color:var(--navy);font:700 12px/1 Ruda,sans-serif;letter-spacing:1.5px;text-transform:uppercase;padding:7px 10px;border-radius:3px;margin-top:22px}
+.k{display:inline-block;background:var(--mint);color:#fff;font:700 12px/1 Ruda,sans-serif;letter-spacing:1.5px;text-transform:uppercase;padding:7px 10px;border-radius:3px;margin-top:22px}
 .hero{width:100%;height:auto;border-radius:6px;margin:18px 0 6px}
 a{color:var(--navy);font-weight:700}.knop{display:inline-block;background:var(--navy);color:#fff!important;text-decoration:none;padding:12px 16px;border-radius:4px;margin:6px 8px 6px 0}
-.knop.m{background:var(--mint);color:var(--navy)!important}
-.adv{background:var(--soft);border-left:4px solid var(--mint);padding:14px 16px;border-radius:4px;margin:22px 0}
+.knop.m{background:var(--mint);color:#fff!important}
+.adv{background:#fbe9ee;border-left:4px solid var(--mint);padding:14px 16px;border-radius:4px;margin:22px 0}
 .adv h2{font:700 18px/1.2 "League Spartan",Arial,sans-serif;margin:0 0 6px;color:var(--navy)}.adv p{margin:2px 0}
 footer{border-top:1px solid var(--line);margin-top:34px;padding:16px 0 30px;font-size:13px;color:var(--muted)}
 .pay{font:700 17px "League Spartan",Arial,sans-serif;color:var(--navy)}.pay span{color:var(--heart)}
@@ -236,8 +237,8 @@ HEAD, rest = T.split('<main id="inhoud">', 1)
 HEAD = re.sub(r'<!--seo-->.*?<!--/seo-->\n?', '', HEAD, flags=re.S)
 FOOT = rest[rest.index('\n<section class="band">'):]
 
-data_js = [{'s': it['slug'], 'soort': it['soort'], 't': it['titel'], 'kort': it['kort'], 'u': it['url'],
-            'sq': it['sq'], 'tags': it['tags']} for it in ITEMS]
+data_js = [{'s': it['slug'], 'soort': it['soort'], 't': it['titel'], 'kicker': it['kicker'], 'kort': it['kort'], 'u': it['url'],
+            'sq': it['sq'], 'foto': f'assets/img/marketing/foto/{it["slug"]}.jpg', 'tags': it['tags']} for it in ITEMS]
 
 ICO = {
     'mail': '<path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/>',
@@ -256,7 +257,7 @@ def ico(k):
 
 
 KNOPPEN = [('mail', 'E-mail'), ('wa', 'WhatsApp'), ('li', 'LinkedIn'), ('fb', 'Facebook'), ('ig', 'Instagram'),
-           ('kop', 'Kopieer tekst'), ('dl', 'Afbeelding')]
+           ('kop', 'Kopieer tekst'), ('dl', 'Download')]
 
 b = []
 b.append('<div class="intro-box"><p class="kicker">Marketing</p><h1 class="mk-h1">Marketingmaterialen voor de Hypothecair Planner</h1>'
@@ -267,25 +268,40 @@ b.append('<div class="intro-box"><p class="kicker">Marketing</p><h1 class="mk-h1
          f'<p class="meta">{len([i for i in ITEMS if i["soort"] == "brochure"])} brochures · {len([i for i in ITEMS if i["soort"] == "thema"])} thema\'s · stand 17 december 2026</p></div>')
 
 b.append('<section class="card" aria-labelledby="mk-zo"><h2 class="card-h" id="mk-zo">Zo werkt het</h2><ol class="mk-stap">'
-         '<li><strong>Vul je gegevens in.</strong> Ze worden onder elk bericht en op de deelpagina getoond. Er wordt niets opgeslagen of verstuurd naar FINrecht.nl.</li>'
-         '<li><strong>Kies een onderwerp</strong> en pas de tekst aan naar je eigen toon.</li>'
-         '<li><strong>Deel.</strong> E-mail en WhatsApp nemen de tekst direct over. Bij LinkedIn en Facebook wordt de tekst gekopieerd, zodat je hem in je bericht plakt. '
+         '<li><strong>Maak je profiel:</strong> naam, kantoor, contactgegevens en je eigen logo. Ze komen in elke afbeelding, onder elk bericht en op de deelpagina.</li>'
+         '<li><strong>Bewaar je profiel</strong> op dit apparaat, of exporteer het als bestand voor een ander apparaat. Er gaat niets naar FINrecht.nl.</li>'
+         '<li><strong>Kies een formaat en onderwerp</strong> en pas de tekst aan; ook je aangepaste teksten worden bewaard.</li>'
+         '<li><strong>Deel.</strong> E-mail en WhatsApp nemen de tekst direct over. Bij LinkedIn en Facebook wordt de tekst gekopieerd, zodat je hem plakt. '
          'Bij Instagram deel je de afbeelding (op je telefoon via het deelmenu) en plak je de tekst als bijschrift.</li></ol></section>')
 
-b.append('<section class="card mk-gegevens" aria-labelledby="mk-geg"><h2 class="card-h" id="mk-geg">Jouw gegevens</h2>'
-         '<div class="mk-form">'
+b.append('<section class="card mk-gegevens" aria-labelledby="mk-geg"><h2 class="card-h" id="mk-geg">Jouw profiel</h2>'
+         '<div class="mk-prof"><div class="mk-form">'
          '<label>Naam<input id="mk-n" autocomplete="name" maxlength="80" placeholder="Voornaam Achternaam"></label>'
          '<label>Kantoor<input id="mk-k" autocomplete="organization" maxlength="80" placeholder="Naam adviespraktijk"></label>'
          '<label>Telefoon<input id="mk-t" type="tel" autocomplete="tel" maxlength="20" placeholder="06 12345678"></label>'
          '<label>E-mail<input id="mk-e" type="email" autocomplete="email" maxlength="80" placeholder="naam@kantoor.nl"></label>'
          '<label>Website<input id="mk-w" type="url" autocomplete="url" maxlength="120" placeholder="https://www.kantoor.nl"></label>'
          '<label class="mk-check"><input id="mk-r" type="checkbox"> Ik sta ingeschreven als Erkend Hypothecair Planner (NVHP)</label>'
-         '</div><p class="mk-noot">Je gegevens blijven alleen in deze browsertab en verdwijnen als je de pagina sluit.</p></section>')
+         '</div><div class="mk-logo"><p class="mk-lbl" id="mk-logo-lbl">Eigen logo</p>'
+         '<div class="mk-logo-vak" id="mk-logo-vak"><span>Nog geen logo</span></div>'
+         '<div class="mk-knoppen"><label class="mk-b mk-kop mk-upl">Logo kiezen<input id="mk-logo" type="file" accept="image/png,image/jpeg,image/webp" class="sr" aria-describedby="mk-logo-lbl"></label>'
+         '<button type="button" class="mk-b mk-kop" id="mk-logo-weg" hidden>Verwijderen</button></div>'
+         '<p class="mk-noot">PNG met transparante achtergrond werkt het mooist. Max. 5 MB.</p></div></div>'
+         '<div class="mk-opslag"><label class="mk-check"><input id="mk-bewaar" type="checkbox" checked> Profiel en teksten bewaren op dit apparaat</label>'
+         '<span class="mk-status" id="mk-status" role="status" aria-live="polite"></span>'
+         '<div class="mk-knoppen"><button type="button" class="mk-b mk-kop" id="mk-export">Profiel exporteren</button>'
+         '<label class="mk-b mk-kop mk-upl">Profiel importeren<input id="mk-import" type="file" accept="application/json,.json" class="sr"></label>'
+         '<button type="button" class="mk-b mk-kop" id="mk-wis">Bewaarde gegevens wissen</button></div>'
+         '<p class="mk-noot">Bewaren gebeurt alleen in deze browser op dit apparaat. Gebruik je een gedeelde computer, zet het vinkje dan uit of wis je gegevens na afloop. '
+         'Met exporteren maak je een bestand dat je op een ander apparaat weer importeert.</p></div></section>')
 
-b.append('<div class="mk-filter" role="group" aria-label="Filter materialen">'
+b.append('<div class="mk-balk"><div class="mk-filter" role="group" aria-label="Filter materialen">'
          '<button type="button" class="mk-f" aria-pressed="true" data-f="alle">Alles</button>'
          '<button type="button" class="mk-f" aria-pressed="false" data-f="brochure">Brochures</button>'
-         '<button type="button" class="mk-f" aria-pressed="false" data-f="thema">Thema\'s</button></div>')
+         '<button type="button" class="mk-f" aria-pressed="false" data-f="thema">Thema\'s</button></div>'
+         '<label class="mk-fmt">Formaat afbeelding <select id="mk-fmt">'
+         '<option value="vierkant">Vierkant 1080 × 1080 (feed)</option><option value="story">Staand 1080 × 1920 (story, status)</option>'
+         '<option value="liggend">Liggend 1200 × 630 (LinkedIn, Facebook)</option></select></label></div>')
 
 kaarten = []
 for i, it in enumerate(ITEMS):
@@ -299,11 +315,11 @@ for i, it in enumerate(ITEMS):
                       for k, lbl in KNOPPEN)
     kaarten.append(
         f'<article class="mk-kaart" id="{it["slug"]}" data-soort="{it["soort"]}">'
-        f'<img src="{it["sq"]}" alt="Deelafbeelding: {esc(it["titel"])}" width="1080" height="1080" loading="lazy">'
+        f'<div class="mk-beeld"><img id="mk-img-{i}" src="{it["sq"]}" alt="Deelafbeelding: {esc(it["titel"])}" width="1080" height="1080" loading="lazy"></div>'
         f'<div class="mk-in"><p class="mk-kick">{esc(it["kicker"])}</p><h2 class="mk-t">{esc(it["titel"])}</h2>'
         f'<label class="sr" for="mk-txt-{i}">Berichttekst {esc(it["titel"])}</label>'
         f'<textarea id="mk-txt-{i}" class="mk-txt" rows="6" data-i="{i}"></textarea>'
-        f'<div class="mk-knoppen">{knoppen}</div><p class="mk-links">{links}</p></div></article>')
+        f'<div class="mk-knoppen">{knoppen}</div><p class="mk-links">{links}<button type="button" class="mk-herstel" data-i="{i}">Standaardtekst</button></p></div></article>')
 b.append('<div class="mk-grid">' + '\n'.join(kaarten) + '</div>')
 
 b.append('<div class="status-bar" role="note"><p><strong>Let op: jij bent verantwoordelijk voor wat je deelt.</strong> '
@@ -316,53 +332,116 @@ b.append('<div class="mk-toast" role="status" aria-live="polite" id="mk-toast"><
 
 JS = r'''
 <script id="mk-data" type="application/json">%DATA%</script>
+<script src="assets/mk-render.js?v=%V%"></script>
 <script>
 (function(){
 var D=JSON.parse(document.getElementById('mk-data').textContent);
 var $=function(id){return document.getElementById(id)};
-var veld=function(id){return ($(id).value||'').trim()};
-function geg(){return {n:veld('mk-n'),k:veld('mk-k'),t:veld('mk-t'),e:veld('mk-e'),w:veld('mk-w'),r:$('mk-r').checked}}
-function link(d){var g=geg(),q=[];
- [['n',g.n],['k',g.k],['t',g.t],['e',g.e],['w',/^https?:\/\//i.test(g.w)?g.w:'']].forEach(function(p){if(p[1])q.push(p[0]+'='+encodeURIComponent(p[1]))});
- if(g.r&&g.n)q.push('r=1');return d.u+(q.length?'?'+q.join('&'):'')}
-function handtekening(){var g=geg(),r=[];
- if(g.n)r.push(g.n+(g.r?', Erkend Hypothecair Planner':', hypotheekadviseur'));
- var c=[g.k,g.t,g.e,g.w].filter(Boolean);if(c.length)r.push(c.join(' · '));return r.join('\n')}
-function basis(d){return d.kort}
+var SLEUTEL='finrecht-marketing-v1',VELDEN=['n','k','t','e','w'];
+var P={n:'',k:'',t:'',e:'',w:'',r:false,logo:'',teksten:{}};
+var logoImg=null,nvhp=null,fotos={},fmt='vierkant';
+/* ---------- opslag (alleen in deze browser) ---------- */
+function lees(){try{var s=localStorage.getItem(SLEUTEL);return s?JSON.parse(s):null}catch(e){return null}}
+function schoon(o){var x={n:'',k:'',t:'',e:'',w:'',r:false,logo:'',teksten:{}};if(!o||typeof o!=='object')return x;
+ VELDEN.forEach(function(k){if(typeof o[k]==='string')x[k]=o[k].slice(0,k==='w'?120:80)});x.r=!!o.r;
+ if(typeof o.logo==='string'&&/^data:image\/png;base64,[A-Za-z0-9+\/=]+$/.test(o.logo)&&o.logo.length<1500000)x.logo=o.logo;
+ if(o.teksten&&typeof o.teksten==='object')D.forEach(function(d){var t=o.teksten[d.s];if(typeof t==='string')x.teksten[d.s]=t.slice(0,3000)});return x}
+function status(m){$('mk-status').textContent=m}
+function bewaar(){if(!$('mk-bewaar').checked){status('Niet bewaard (vinkje staat uit).');return}
+ try{localStorage.setItem(SLEUTEL,JSON.stringify(P));status('Bewaard op dit apparaat · '+new Date().toLocaleTimeString('nl-NL',{hour:'2-digit',minute:'2-digit'}))}
+ catch(e){status('Bewaren lukt niet in deze browser (privévenster of opslag vol). Exporteer je profiel als bestand.')}}
+var bewaarT;function bewaarLater(){clearTimeout(bewaarT);bewaarT=setTimeout(bewaar,500)}
+/* ---------- profiel in formulier ---------- */
+function naarForm(){VELDEN.forEach(function(k){$('mk-'+k).value=P[k]});$('mk-r').checked=P.r;toonLogo()}
+function uitForm(){VELDEN.forEach(function(k){P[k]=($('mk-'+k).value||'').trim()});P.r=$('mk-r').checked}
+function toonLogo(){var v=$('mk-logo-vak');v.textContent='';
+ if(P.logo){var i=new Image();i.src=P.logo;i.alt='Jouw logo';v.appendChild(i);$('mk-logo-weg').hidden=false;
+   logoImg=new Image();logoImg.onload=herteken;logoImg.src=P.logo}
+ else{var s=document.createElement('span');s.textContent='Nog geen logo';v.appendChild(s);$('mk-logo-weg').hidden=true;logoImg=null}}
+/* logo verkleinen en als PNG bewaren */
+$('mk-logo').addEventListener('change',function(){var f=this.files&&this.files[0];this.value='';if(!f)return;
+ if(!/^image\/(png|jpeg|webp)$/.test(f.type)){toast('Kies een PNG-, JPG- of WebP-bestand.');return}
+ if(f.size>5*1024*1024){toast('Het logo is groter dan 5 MB.');return}
+ var u=URL.createObjectURL(f),im=new Image();im.onload=function(){var m=Math.min(1,600/im.width,300/im.height),c=document.createElement('canvas');
+   c.width=Math.max(1,Math.round(im.width*m));c.height=Math.max(1,Math.round(im.height*m));c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+   URL.revokeObjectURL(u);P.logo=c.toDataURL('image/png');toonLogo();bewaarLater()};
+ im.onerror=function(){toast('Dit bestand kan niet als afbeelding worden gelezen.')};im.src=u});
+$('mk-logo-weg').addEventListener('click',function(){P.logo='';toonLogo();herteken();bewaarLater()});
+VELDEN.concat(['r']).forEach(function(k){$('mk-'+k).addEventListener('input',function(){uitForm();vulTeksten();hertekenLater();bewaarLater()})});
+$('mk-bewaar').addEventListener('change',function(){if(this.checked)bewaar();else{try{localStorage.removeItem(SLEUTEL)}catch(e){}status('Bewaren uitgezet; opgeslagen gegevens verwijderd.')}});
+$('mk-wis').addEventListener('click',function(){try{localStorage.removeItem(SLEUTEL)}catch(e){}
+ P=schoon(null);naarForm();document.querySelectorAll('.mk-txt').forEach(function(t){delete t.dataset.bewerkt});vulTeksten();herteken();status('Bewaarde gegevens gewist.')});
+$('mk-export').addEventListener('click',function(){var b=new Blob([JSON.stringify(P,null,1)],{type:'application/json'}),a=document.createElement('a');
+ a.href=URL.createObjectURL(b);a.download='finrecht-marketingprofiel.json';document.body.appendChild(a);a.click();a.remove();toast('Profiel geëxporteerd als bestand.')});
+$('mk-import').addEventListener('change',function(){var f=this.files&&this.files[0];this.value='';if(!f)return;
+ if(f.size>3*1024*1024){toast('Dit bestand is te groot voor een profiel.');return}
+ var r=new FileReader();r.onload=function(){try{P=schoon(JSON.parse(r.result));naarForm();
+   document.querySelectorAll('.mk-txt').forEach(function(t){delete t.dataset.bewerkt});vulTeksten();herteken();bewaar();toast('Profiel geïmporteerd.')}
+   catch(e){toast('Dit is geen geldig profielbestand.')}};r.readAsText(f)});
+/* ---------- teksten ---------- */
+function link(d){var q=[];[['n',P.n],['k',P.k],['t',P.t],['e',P.e],['w',/^https?:\/\//i.test(P.w)?P.w:'']].forEach(function(p){if(p[1])q.push(p[0]+'='+encodeURIComponent(p[1]))});
+ if(P.r&&P.n)q.push('r=1');return d.u+(q.length?'?'+q.join('&'):'')}
+function handtekening(){var r=[];if(P.n)r.push(P.n+(P.r?', Erkend Hypothecair Planner':', hypotheekadviseur'));
+ var c=[P.k,P.t,P.e,P.w].filter(Boolean);if(c.length)r.push(c.join(' · '));return r.join('\n')}
+function tags(d){return d.tags.map(function(x){return '#'+x}).join(' ')+' #NVHP'}
 function tekst(i,kanaal){var d=D[i],t=$('mk-txt-'+i).value.trim(),s=handtekening(),l=link(d);
- var uit=t+'\n\nLees meer: '+l;if(s)uit+='\n\n'+s;
- if(kanaal==='social')uit+='\n\n'+d.tags.map(function(x){return '#'+x}).join(' ')+' #NVHP';
- if(kanaal==='ig')uit=t+(s?'\n\n'+s:'')+'\n\nLink in bio of vraag me om de brochure.\n\n'+d.tags.map(function(x){return '#'+x}).join(' ')+' #NVHP';
- return uit}
-function vul(){D.forEach(function(d,i){var ta=$('mk-txt-'+i);if(!ta.dataset.bewerkt)ta.value=basis(d)})}
-document.querySelectorAll('.mk-txt').forEach(function(ta){ta.addEventListener('input',function(){ta.dataset.bewerkt='1'})});
-vul();
+ if(kanaal==='ig')return t+(s?'\n\n'+s:'')+'\n\nLink in bio of vraag me om de brochure.\n\n'+tags(d);
+ var uit=t+'\n\nLees meer: '+l;if(s)uit+='\n\n'+s;if(kanaal==='social')uit+='\n\n'+tags(d);return uit}
+function vulTeksten(){D.forEach(function(d,i){var ta=$('mk-txt-'+i);if(!ta.dataset.bewerkt){var eigen=P.teksten[d.s];ta.value=eigen||d.kort;if(eigen)ta.dataset.bewerkt='1'}})}
+document.querySelectorAll('.mk-txt').forEach(function(ta){ta.addEventListener('input',function(){ta.dataset.bewerkt='1';P.teksten[D[+ta.dataset.i].s]=ta.value;bewaarLater()})});
+document.querySelectorAll('.mk-herstel').forEach(function(b){b.addEventListener('click',function(){var i=+b.dataset.i,ta=$('mk-txt-'+i);
+ delete P.teksten[D[i].s];delete ta.dataset.bewerkt;ta.value=D[i].kort;bewaarLater();toast('Standaardtekst teruggezet.')})});
+/* ---------- afbeeldingen ---------- */
+function laad(src){return new Promise(function(ok,nok){var i=new Image();i.onload=function(){ok(i)};i.onerror=nok;i.src=src})}
+var klaar=Promise.all([document.fonts?Promise.all([document.fonts.load('700 60px "League Spartan"'),document.fonts.load('700 30px Ruda'),document.fonts.load('500 30px Ruda')]):0,
+ laad('assets/img/nvhp-logo.png').then(function(i){nvhp=i})]).catch(function(){});
+function foto(d){if(!fotos[d.s])fotos[d.s]=laad(d.foto).catch(function(){return null});return fotos[d.s]}
+function render(i,f){var d=D[i];return klaar.then(function(){return foto(d)}).then(function(fo){var c=document.createElement('canvas');
+ MKRender.teken(c,{titel:d.t,kicker:d.kicker,kort:d.kort,soort:d.soort},P,f,{foto:fo,nvhp:nvhp,logo:logoImg});return c})}
+function blob(c){return new Promise(function(ok){c.toBlob(ok,'image/png')})}
+var heeftProfiel=function(){return !!(P.n||P.k||P.logo)};
+var urls={};
+function voorbeeld(i){var img=$('mk-img-'+i);
+ if(!heeftProfiel()&&fmt==='vierkant'){if(urls[i]){URL.revokeObjectURL(urls[i]);delete urls[i]}img.src=D[i].sq;img.width=1080;img.height=1080;return Promise.resolve()}
+ return render(i,fmt).then(blob).then(function(b){if(urls[i])URL.revokeObjectURL(urls[i]);urls[i]=URL.createObjectURL(b);img.src=urls[i];
+  var m=MKRender.MATEN[fmt];img.width=m[0];img.height=m[1]})}
+var zichtbaar={},io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){var i=+e.target.dataset.i;
+ if(e.isIntersecting&&!zichtbaar[i]){zichtbaar[i]=1;voorbeeld(i)}})},{rootMargin:'400px'}):null;
+function herteken(){zichtbaar={};document.querySelectorAll('.mk-kaart').forEach(function(k,i){k.dataset.i=i;
+ if(io){io.unobserve(k);io.observe(k)}else voorbeeld(i)})}
+var hT;function hertekenLater(){clearTimeout(hT);hT=setTimeout(herteken,350)}
+$('mk-fmt').addEventListener('change',function(){fmt=this.value;document.querySelector('.mk-grid').dataset.fmt=fmt;herteken()});
+/* ---------- delen ---------- */
 var toastT;function toast(m){var t=$('mk-toast');t.textContent=m;t.classList.add('aan');clearTimeout(toastT);toastT=setTimeout(function(){t.classList.remove('aan')},4200)}
-function kopieer(s){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(s);
+function kopieer(s){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(s).catch(function(){});
  var ta=document.createElement('textarea');ta.value=s;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
  try{document.execCommand('copy')}catch(e){}document.body.removeChild(ta);return Promise.resolve()}
 function open_(u){var w=window.open(u,'_blank','noopener');if(!w)location.href=u}
-function bestand(d){return fetch(d.sq).then(function(r){return r.blob()}).then(function(b){return new File([b],d.s+'.png',{type:'image/png'})})}
-function download(d){var a=document.createElement('a');a.href=d.sq;a.download='nvhp-'+d.s+'.png';document.body.appendChild(a);a.click();a.remove()}
-document.addEventListener('click',function(ev){var b=ev.target.closest('.mk-b');if(!b)return;var i=+b.dataset.i,d=D[i],act=b.dataset.act;
+function naam(i,f){return 'nvhp-'+D[i].s+'-'+f+'.png'}
+function download(i,f){return render(i,f).then(blob).then(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=naam(i,f);
+ document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},4000)})}
+document.addEventListener('click',function(ev){var b=ev.target.closest('.mk-b[data-act]');if(!b)return;var i=+b.dataset.i,d=D[i],act=b.dataset.act;
  if(act==='mail'){open_('mailto:?subject='+encodeURIComponent(d.t)+'&body='+encodeURIComponent(tekst(i,'mail')))}
  else if(act==='wa'){open_('https://wa.me/?text='+encodeURIComponent(tekst(i,'wa')))}
  else if(act==='li'){kopieer(tekst(i,'social')).then(function(){toast('Tekst gekopieerd. Plak hem in je LinkedIn-bericht.')});
    open_('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(link(d)))}
  else if(act==='fb'){kopieer(tekst(i,'social')).then(function(){toast('Tekst gekopieerd. Plak hem in je Facebook-bericht.')});
    open_('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(link(d)))}
- else if(act==='ig'){var t=tekst(i,'ig');kopieer(t).then(function(){
-   bestand(d).then(function(f){if(navigator.canShare&&navigator.canShare({files:[f]})){return navigator.share({files:[f],text:t}).catch(function(){})}
-     download(d);toast('Afbeelding gedownload en bijschrift gekopieerd. Plaats de afbeelding in Instagram en plak het bijschrift.')})
-   .catch(function(){download(d);toast('Afbeelding gedownload en bijschrift gekopieerd.')})})}
+ else if(act==='ig'){var t=tekst(i,'ig'),f=fmt==='liggend'?'vierkant':fmt;kopieer(t).then(function(){return render(i,f)}).then(blob).then(function(bl){
+   var fl=new File([bl],naam(i,f),{type:'image/png'});
+   if(navigator.canShare&&navigator.canShare({files:[fl]}))return navigator.share({files:[fl],text:t}).catch(function(){});
+   return download(i,f).then(function(){toast('Afbeelding gedownload en bijschrift gekopieerd. Plaats de afbeelding in Instagram en plak het bijschrift.')})})}
  else if(act==='kop'){kopieer(tekst(i,'mail')).then(function(){toast('Tekst met link gekopieerd.')})}
- else if(act==='dl'){download(d);toast('Afbeelding gedownload (1080 × 1080).')}
+ else if(act==='dl'){var m=MKRender.MATEN[fmt];download(i,fmt).then(function(){toast('Afbeelding gedownload ('+m[0]+' × '+m[1]+').')})}
 });
 document.querySelectorAll('.mk-f').forEach(function(f){f.addEventListener('click',function(){
  document.querySelectorAll('.mk-f').forEach(function(x){x.setAttribute('aria-pressed',x===f?'true':'false')});
  document.querySelectorAll('.mk-kaart').forEach(function(k){k.hidden=!(f.dataset.f==='alle'||k.dataset.soort===f.dataset.f)})})});
+/* ---------- start ---------- */
+var opgeslagen=lees();if(opgeslagen){P=schoon(opgeslagen);status('Profiel geladen van dit apparaat.')}
+naarForm();vulTeksten();herteken();
 })();
-</script>'''.replace('%DATA%', json.dumps(data_js, ensure_ascii=False).replace('</', '<\\/'))
+</script>'''.replace('%V%', hashlib.md5(open('assets/mk-render.js', 'rb').read()).hexdigest()[:8]).replace('%DATA%', json.dumps(data_js, ensure_ascii=False).replace('</', '<\\/'))
 
 h = re.sub(r'<title>.*?</title>', f'<title>{esc(TITEL)} | FINrecht.nl</title>', HEAD, flags=re.S)
 h = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(OMS)}">', h)
