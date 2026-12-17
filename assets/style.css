@@ -706,3 +706,4 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 .mk-urlcheck img{height:32px;max-width:96px;object-fit:contain;background:#fff;border:1px solid #e6e9ef;border-radius:4px;padding:2px}
 .mk-urlcheck.ok{color:#0b6b37}.mk-urlcheck.fout{color:#9b1c1c}
 .mk-foto-vak img{border-radius:50%;aspect-ratio:1;object-fit:cover;height:100%;width:auto}
+.mk-toastknop{margin-left:8px;background:#fff;color:var(--navy);border:0;border-radius:999px;padding:6px 14px;font:700 14px var(--body);cursor:pointer;min-height:32px}

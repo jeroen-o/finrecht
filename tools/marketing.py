@@ -329,7 +329,7 @@ b.append('<section class="card" aria-labelledby="mk-zo"><h2 class="card-h" id="m
          '<li><strong>Bewaar je profiel</strong> op dit apparaat, of exporteer het als bestand voor een ander apparaat. Er gaat niets naar FINrecht.nl.</li>'
          '<li><strong>Kies een formaat en onderwerp</strong> en pas de tekst aan; ook je aangepaste teksten worden bewaard.</li>'
          '<li><strong>Deel.</strong> Elke knop stuurt de afbeelding mee met de tekst. Op je telefoon opent het deelmenu: kies de app en alles staat klaar. '
-         'Op de computer wordt de afbeelding gedownload en opent de app of website; voeg daar de afbeelding toe (bij LinkedIn, Facebook en Instagram staat de tekst al op het klembord).</li></ol></section>')
+         'Op de computer opent WhatsApp met de tekst en staat de afbeelding op je klembord (plakken met Ctrl+V). Bij de andere knoppen wordt de afbeelding gedownload en opent de app of website; voeg daar de afbeelding toe (bij LinkedIn, Facebook en Instagram staat de tekst al op het klembord).</li></ol></section>')
 
 b.append('<section class="card mk-gegevens" aria-labelledby="mk-geg"><h2 class="card-h" id="mk-geg">Jouw profiel</h2>'
          '<div class="mk-prof"><div class="mk-form">'
@@ -509,14 +509,28 @@ function download(i,f){return render(i,f).then(blob).then(function(b){var a=docu
  document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},4000)})}
 function kanBestanden(){try{return !!(navigator.canShare&&window.File&&navigator.canShare({files:[new File([''],'x.png',{type:'image/png'})]}))}catch(e){return false}}
 var mobiel=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform));
-function deelBeeld(i,f,t,melding,anders){
- if(mobiel&&kanBestanden()){render(i,f).then(blob).then(function(bl){var fl=new File([bl],naam(i,f),{type:'image/png'});
-   return navigator.share({files:[fl],text:t}).catch(function(e){if(e&&e.name!=='AbortError'){kopieer(t);toast('Delen lukte niet. Tekst gekopieerd; gebruik Download voor de afbeelding.')}})});return}
+/* afbeeldingen vooraf klaarzetten, zodat delen direct in de klik kan (iPhone eist dat) */
+var cache={};function sleutel(i,f){return i+'|'+f+'|'+JSON.stringify([P.n,P.k,P.t,P.e,P.w,P.r,P.logo.length,P.foto.length])}
+function bereid(i,f){var k=sleutel(i,f);if(!cache[k])cache[k]=render(i,f).then(blob).then(function(b){cache[k].b=b;return b});return cache[k]}
+function deelFmt(act){return (act==='wa'||act==='ig')?(fmt==='liggend'?'vierkant':fmt):(act==='li'||act==='fb')?(fmt==='story'?'vierkant':fmt):fmt}
+document.addEventListener('pointerdown',function(ev){var b=ev.target.closest('.mk-b[data-act]');if(b&&b.dataset.act!=='kop')bereid(+b.dataset.i,deelFmt(b.dataset.act))},true);
+document.addEventListener('mouseover',function(ev){var k=ev.target.closest('.mk-kaart');if(k&&!k.dataset.vooraf){k.dataset.vooraf='1';var i=+k.dataset.i;['wa','li'].forEach(function(a){bereid(i,deelFmt(a))})}});
+function deel(i,f,t,b){var fl=new File([b],naam(i,f),{type:'image/png'});
+ return navigator.share({files:[fl],text:t}).then(function(){return true},function(e){if(e&&e.name==='AbortError')return true;throw e})}
+function deelBeeld(i,f,t,melding,anders,altijd){
+ if(mobiel&&kanBestanden()){var p=bereid(i,f);
+   var fout=function(){kopieer(t);toastKnop('Tik nog een keer om te delen.','Delen',function(){p.then(function(b){deel(i,f,t,b).catch(function(){toast('Delen lukte niet. Tekst gekopieerd; gebruik Download voor de afbeelding.')})})})};
+   if(p.b)deel(i,f,t,p.b).catch(fout);else p.then(function(b){return deel(i,f,t,b)}).catch(fout);return}
+ if(altijd&&window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write){
+   navigator.clipboard.write([new ClipboardItem({'image/png':bereid(i,f)})]).then(function(){toast('Afbeelding gekopieerd. Plak hem in WhatsApp met Ctrl+V (Mac: Cmd+V); de tekst staat al klaar.');anders()},
+     function(){download(i,f).then(function(){toast(melding)});anders()});return}
  download(i,f).then(function(){toast(melding)});anders()}
+function toastKnop(m,label,fn){var t=$('mk-toast');t.textContent=m+' ';var b=document.createElement('button');b.type='button';b.className='mk-toastknop';b.textContent=label;
+ b.addEventListener('click',function(){t.classList.remove('aan');fn()});t.appendChild(b);t.classList.add('aan');clearTimeout(toastT);clearTimeout(toastKnop.t);toastKnop.t=setTimeout(function(){t.classList.remove('aan')},12000)}
 document.addEventListener('click',function(ev){var b=ev.target.closest('.mk-b[data-act]');if(!b)return;var i=+b.dataset.i,d=D[i],act=b.dataset.act;
  var t,f;
  if(act==='mail'){t=tekst(i,'mail');deelBeeld(i,fmt,t,'Afbeelding gedownload. Voeg hem als bijlage toe aan je e-mail; de tekst staat al klaar.',function(){open_('mailto:?subject='+encodeURIComponent(d.t)+'&body='+encodeURIComponent(t))})}
- else if(act==='wa'){t=tekst(i,'wa');deelBeeld(i,fmt==='liggend'?'vierkant':fmt,t,'Afbeelding gedownload. Voeg hem in WhatsApp toe met de paperclip; de tekst staat al klaar.',function(){open_('https://wa.me/?text='+encodeURIComponent(t))})}
+ else if(act==='wa'){t=tekst(i,'wa');deelBeeld(i,deelFmt('wa'),t,'Afbeelding gedownload. Voeg hem in WhatsApp toe met de paperclip; de tekst staat al klaar.',function(){open_('https://wa.me/?text='+encodeURIComponent(t))},true)}
  else if(act==='li'){t=tekst(i,'social');deelBeeld(i,fmt==='story'?'vierkant':fmt,t,'Afbeelding gedownload en tekst gekopieerd. Voeg in LinkedIn de afbeelding toe en plak de tekst.',function(){kopieer(t);open_('https://www.linkedin.com/feed/?shareActive=true')})}
  else if(act==='fb'){t=tekst(i,'social');deelBeeld(i,fmt==='story'?'vierkant':fmt,t,'Afbeelding gedownload en tekst gekopieerd. Voeg in Facebook de afbeelding toe en plak de tekst.',function(){kopieer(t);open_('https://www.facebook.com/')})}
  else if(act==='ig'){t=tekst(i,'ig');kopieer(t);deelBeeld(i,fmt==='liggend'?'vierkant':fmt,t,'Afbeelding gedownload en bijschrift gekopieerd. Plaats de afbeelding in Instagram en plak het bijschrift.',function(){})}
