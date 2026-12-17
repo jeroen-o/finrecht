@@ -95,6 +95,7 @@ for t in themas:
             f'<h3 class="kf-t">{esc(u["titel"])}</h3>'
             f'<p><strong>Wat speelde er?</strong> {esc(u["feiten"])}</p>'
             f'<p><strong>Oordeel Kifid:</strong> {esc(u["oordeel"])}</p>'
+            + (f'<p class="kf-beroep" role="note"><strong>Hoger beroep:</strong> {esc(u["beroep"])}</p>' if u.get('beroep') else '') +
             f'<div class="kf-les"><p class="kf-les-t">Wat leert de hypotheekadviseur hiervan?</p><ul>{lessen}</ul></div>'
             + (f'<p class="kf-normen">{normen}</p>' if normen else '') +
             f'<a class="bd-link" href="{esc(u["url"])}" target="_blank" rel="noopener">Lees uitspraak {esc(u["nummer"])} op kifid.nl</a>'
