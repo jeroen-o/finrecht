@@ -12,7 +12,7 @@ BOUW = _os.path.dirname(_os.path.abspath(__file__)) + '/bouw/'
 _os.chdir(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
 ORIG = BOUW + 'orig/'
 os.chdir(R)
-CSSV = '20261217mk'
+CSSV = '20261217mn'
 
 PAGES = [('index.html', 'Home'), ('alfabet.html', 'Alfabet'), ('afkortingen.html', 'Afkortingen'),
          ('belastingplan-2027.html', 'Belastingplan 2027'), ('wettenbundel.html', 'Wettenbundel'), ('syllabus.html', 'Syllabus'), ('disclaimer.html', 'Disclaimer')]
@@ -77,6 +77,7 @@ def header(cur):
     items += f'<li><a href="opleiding-hypothecair-planner.html"{" class=\"active\" aria-current=\"page\"" if cur == "opleiding-hypothecair-planner.html" else ""}>Opleiding</a></li>'
     items += f'<li><a href="syllabus.html"{" class=\"active\" aria-current=\"page\"" if cur == "syllabus.html" else ""}>Syllabus</a></li>'
     items += f'<li><a href="masterclasses.html"{" class=\"active\" aria-current=\"page\"" if cur == "masterclasses.html" else ""}>Masterclasses</a></li>'
+    items += f'<li><a href="marketing-materialen.html"{" class=\"active\" aria-current=\"page\"" if cur == "marketing-materialen.html" else ""}>Marketing</a></li>'
     return f'''<header class="site-head">
   <div class="head-in">
     <a class="logo fr-logo" href="index.html" aria-label="FINrecht.nl – home"><img src="assets/img/finrecht-icoon.svg" alt="" width="52" height="52"><span class="fr-txt"><span class="fr-word">FIN<span>recht</span><em>.nl</em></span><span class="fr-tag">Wetten voor de financiële dienstverlening</span></span></a>

@@ -446,6 +446,7 @@ naarForm();vulTeksten();herteken();
 h = re.sub(r'<title>.*?</title>', f'<title>{esc(TITEL)} | FINrecht.nl</title>', HEAD, flags=re.S)
 h = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(OMS)}">', h)
 h = h.replace(' class="active" aria-current="page"', '')
+h = h.replace(f'<a href="{FN}">', f'<a href="{FN}" class="active" aria-current="page">')
 p = h + '<main id="inhoud">\n<section class="band top"><div class="wrap">\n' + '\n'.join(b) + '\n</div></section>' + FOOT
 p = p.replace('</body>', JS + '\n</body>', 1)
 open(FN, 'w', encoding='utf-8').write(p)

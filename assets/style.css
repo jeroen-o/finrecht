@@ -697,3 +697,7 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 .mk-herstel{background:none;border:0;padding:0;font:700 13px var(--body);color:var(--navy);text-decoration:underline;cursor:pointer}
 @media (max-width:760px){.mk-prof{grid-template-columns:1fr}}
 .mk-links a,.mk-herstel{display:inline-flex;align-items:center;min-height:24px}
+
+/* hoofdmenu met 13 items op 1 regel */
+@media (min-width:961px){.mainnav ul{gap:4px 5px;flex-wrap:nowrap}.mainnav a{font-size:12px}}
+@media (min-width:1042px){.mainnav ul{gap:4px 6px}.mainnav a{font-size:12.5px}}
