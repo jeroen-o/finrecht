@@ -17,7 +17,7 @@ Taal: Nederlands. De informatie is geen advies; raadpleeg altijd de actuele wett
 - [NVHP Wettenbundel 2027 – Wetgeving Financiële Dienstverlening](https://finrecht.nl/wettenbundel.html): NVHP Wettenbundel 2027: Wetgeving Financiële Dienstverlening, compleet naslagwerk per 1 januari 2027 voor de financieel adviseur en Hypothecair Planner.
 - [Syllabus Leergang Hypothecaire Planning (NVHP)](https://finrecht.nl/syllabus.html): De vier NVHP-leerboeken van de Leergang Hypothecaire Planning (editie 2025) voor de opleiding tot Erkend Hypothecair Planner: recht en fiscaliteit, planning, financieren en de klant in beeld.
 - [NVHP Nieuws – actueel voor de Hypothecair Planner](https://finrecht.nl/nvhp-nieuws.html): Wekelijks actueel nieuws voor de Hypothecair Planner (editie 2026-12-13): NVHP-standpunten, branchenieuws, Kennisgroepen Belastingdienst en praktijktips.
-- [NVHP Masterclasses – data, locaties en docenten](https://finrecht.nl/masterclasses.html): Overzicht van 30 aankomende NVHP-masterclasses voor de Hypothecair Planner: data, locaties, begin- en eindtijden, beschikbaarheid, PE-punten en docenten.
+- [NVHP Masterclasses – data, locaties en docenten](https://finrecht.nl/masterclasses.html): Overzicht van 31 aankomende NVHP-masterclasses voor de Hypothecair Planner: data, locaties, begin- en eindtijden, beschikbaarheid, PE-punten en docenten.
 - [Disclaimer](https://finrecht.nl/disclaimer.html): Disclaimer van FINrecht.nl: de informatie is met zorg samengesteld maar is geen advies; raadpleeg altijd de actuele wet- en regelgeving.
 
 ## NVHP Nieuws (laatste editie)
@@ -43,7 +43,7 @@ Taal: Nederlands. De informatie is geen advies; raadpleeg altijd de actuele wett
 - [Vaknotitie NVHP: hypotheekadvies verschuift van transactie naar klantbegeleiding](https://finrecht.nl/nieuws-2026-12-06-vaknotitie-van-transactie-naar-klantbegeleiding.html): In de vaknotitie ‘Fundamentele veranderingen bij hypotheken’ verwacht de NVHP strengere kredietvoorwaarden en meer monitoring tijdens de looptijd, mede door het prudentiële ECB-toezicht. Dat raakt… (2026-12-06, Branche)
 - [Renteherziening: klanten met 10 jaar rentevast tegen 2% of minder tijdig benaderen](https://finrecht.nl/nieuws-2026-12-06-renteherziening-lage-rente-2019-2021.html): Klanten die tussen 2019 en 2021 een rentevaste periode van tien jaar afsloten tegen 2% of lager, krijgen bij renteherziening te maken met aanzienlijk hogere lasten. Volgens de NVHP spelen banken en… (2026-12-06, Praktijk)
 
-## Normen 2026 en 2027 (stand 2026-12-13; status geldt voor 2027)
+## Normen 2026 en 2027 (stand 2026-12-17; status geldt voor 2027)
 
 - AFM-toetsrente (rentevast < 10 jaar): 2026 5% (geldt 4e kwartaal 2026; gepubliceerd 15-09-2026); 2027 5% (geldt 1e kwartaal 2027; gepubliceerd 11-12-2026) (definitief). Bron: https://www.afm.nl/nl-nl/sector/kredietaanbieders/hypothecair-krediet, https://www.afm.nl/nl-nl/sector/actueel/2026/dec/sb-toetsrente-hypotheken – https://finrecht.nl/normen-2027.html#hypotheek
 - Maximale LTV (hypotheek t.o.v. woningwaarde): 2026 100% (106% bij energiebesparende voorzieningen); 2027 100% (106% bij energiebesparende voorzieningen) (definitief). Bron: https://wetten.overheid.nl/BWBR0032503/, https://zoek.officielebekendmakingen.nl/stcrt-2026-38415.pdf – https://finrecht.nl/normen-2027.html#hypotheek
@@ -152,20 +152,20 @@ Pagina: https://finrecht.nl/opleiding-hypothecair-planner.html
 
 Bron en inschrijving: https://mc.hypothecairplanner.nl/ – overzicht op https://finrecht.nl/masterclasses.html
 
-- Actualiteiten: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (5 data)
-- AI Gespreksverslagen: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (3 data)
-- AI Onderhoud en Nazorg: eerstvolgende 2026-12-16 in Hoevelaken (1 data)
-- De Kracht van Aandacht: eerstvolgende 2026-12-17 in Hoevelaken (1 data)
-- De Nieuwe pensioenwet: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (2 data)
-- Estate Planning in Box 3: eerstvolgende 2026-12-15 in Zwolle (2 data)
-- Financiering buiten gedragscode: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (2 data)
-- Hypotheekmaster 2026: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (7 data)
+- Actualiteiten: eerstvolgende 2026-12-17 in Ridderkerk (6 data)
+- AI Gespreksverslagen: eerstvolgende 2027-01-27 in Hoevelaken (2 data)
+- AI Onderhoud en Nazorg: eerstvolgende 2027-02-24 in Eindhoven Van der Valk (1 data)
+- Alles wat je moet weten over de Wettelijke Verdeling: eerstvolgende 2027-01-28 in Eindhoven Van der Valk (2 data)
+- Beleggen voor de Hypothecair Planner: eerstvolgende 2027-02-17 in Ridderkerk (1 data)
+- De Nieuwe pensioenwet: eerstvolgende 2026-12-17 in Hoevelaken (2 data)
+- Hypotheekmaster 2026: eerstvolgende 2026-12-17 in Ridderkerk (8 data)
 - Hypotheken en Vermogen: alles over Box 3: eerstvolgende 2026-12-22 in Hoevelaken (1 data)
 - Inkomensbepaling zelfstandige ondernemers Zakelijk Inkomen: eerstvolgende 2026-12-17 in Ridderkerk (1 data)
 - Inventariseren fiscaal verleden 2026: eerstvolgende 2026-12-22 in Hoevelaken (1 data)
 - Kan de klant na overlijden in de woning blijven? Van testament naar hypotheekadvies (voorheen Testamentaire Clausules en hun impact op hypothecair advies): eerstvolgende 2026-12-21 in Hoevelaken (1 data)
 - Overwaarde slim benutten (voorheen Vierluik estate Planning): eerstvolgende 2026-12-17 in Ridderkerk (1 data)
-- Senioren en Overwaarde: eerstvolgende 2026-12-14 in Eindhoven Van der Valk (2 data)
+- Samengestelde gezinnen en de juridisch-fiscale-financiële spaghetti: eerstvolgende 2027-01-27 in Hoevelaken (2 data)
+- Senioren en Overwaarde: eerstvolgende 2026-12-17 in Hoevelaken (2 data)
 
 ## Optioneel
 

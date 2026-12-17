@@ -1,5 +1,5 @@
 {
- "peildatum": "2026-12-13",
+ "peildatum": "2026-12-17",
  "groepen": [
   {
    "id": "hypotheek",
@@ -419,7 +419,7 @@
      "w2026": "8%",
      "w2027": "7%",
      "status": "voorstel",
-     "toelichting": "Verlaging van het algemeen woningtarief uit het Belastingplan 2027; Eerste Kamer moet nog stemmen.",
+     "toelichting": "Verlaging van het algemeen woningtarief uit het Belastingplan 2027; aangenomen door de Eerste Kamer op 15 december 2026, publicatie in het Staatsblad volgt.",
      "bronnen": [
       [
        "Wet BRV art. 14 lid 2 (geconsolideerd 2026)",
@@ -432,10 +432,14 @@
       [
        "Rijksoverheid – Vrijstelling overdrachtsbelasting",
        "https://www.rijksoverheid.nl/onderwerpen/huis-kopen/vraag-en-antwoord/vrijstelling-overdrachtsbelasting"
+      ],
+      [
+       "Eerste Kamer – Belastingplan 2027 (37.022)",
+       "https://www.eerstekamer.nl/wetsvoorstel/37022_belastingplan_2027"
       ]
      ],
      "secundair": false,
-     "bewijs": "Art. 14 lid 2: '8 percent'; wetsvoorstel art. (Wet BRV): 'In artikel 14, tweede en zevende lid, wordt “8 percent” vervangen door “7 percent”'; Rijksoverheid: 'De Eerste Kamer moet het nog goedkeuren'."
+     "bewijs": "Art. 14 lid 2: '8 percent'; wetsvoorstel art. (Wet BRV): 'In artikel 14, tweede en zevende lid, wordt “8 percent” vervangen door “7 percent”'; Rijksoverheid: 'De Eerste Kamer moet het nog goedkeuren'. Eerstekamer.nl (geraadpleegd 17-12-2026): 'De Eerste Kamer heeft het voorstel op 15 december 2026 na stemming bij zitten en opstaan aangenomen.'"
     },
     {
      "norm": "Overdrachtsbelasting – niet-woningen (algemeen tarief)",

@@ -80,7 +80,7 @@ b.append('<div class="intro-box"><p class="kicker">Normen 2026 en 2027</p>'
          f'<p class="meta">Stand: {peil}</p></div>')
 b.append('<div class="status-bar" role="note"><p><strong>Let op: geen advies en niet in alle gevallen definitief.</strong> '
          'Waarden met de status <em>Voorstel</em> volgen uit wetsvoorstellen of aangekondigde regelingen en kunnen nog wijzigen, '
-         'onder meer door de behandeling van het Belastingplan 2027 in de Eerste Kamer. Controleer vóór gebruik in een advies altijd '
+         'bijvoorbeeld tot het Belastingplan 2027 (aangenomen door de Eerste Kamer op 15 december 2026) in het Staatsblad staat en de Belastingdienst de definitieve bedragen publiceert. Controleer vóór gebruik in een advies altijd '
          'de actuele bron. Bedragen gelden onder de genoemde voorwaarden; uitzonderingen staan in de bron.</p></div>')
 b.append('<div class="legend"><span class="tag ok">Vastgesteld</span><span class="tag vs">Voorstel</span>'
          '<span class="tag nb">Nog niet bekend</span></div>')

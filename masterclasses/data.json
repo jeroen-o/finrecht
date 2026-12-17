@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-13T15:42:28.487Z",
+ "opgehaald": "2026-12-17T15:41:08.930Z",
  "bron": "https://mc.hypothecairplanner.nl/",
  "cursussen": [
   {
@@ -25,40 +25,13 @@
    "imgs": [],
    "rijen": [
     {
-     "datum": "14-12-2026",
-     "begin": "09:15",
-     "eind": "13:00",
-     "docent": "Rob Timmermans",
-     "locatie": "Eindhoven Van der Valk",
-     "plaatsen": 0,
-     "prijs": "€ 162,50"
-    },
-    {
-     "datum": "15-12-2026",
-     "begin": "09:15",
-     "eind": "13:00",
-     "docent": "Rob Timmermans",
-     "locatie": "Zwolle",
-     "plaatsen": 0,
-     "prijs": "€ 162,50"
-    },
-    {
-     "datum": "16-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Rob Timmermans",
-     "locatie": "Hoevelaken",
-     "plaatsen": 0,
-     "prijs": "€ 162,50"
-    },
-    {
      "datum": "17-12-2026",
      "begin": "13:15",
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Ridderkerk",
      "plaatsen": 0,
-     "prijs": "€ 162,50"
+     "prijs": "€ 167,50"
     },
     {
      "datum": "18-12-2026",
@@ -66,8 +39,44 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "De Bonte Wever Assen",
-     "plaatsen": 3,
-     "prijs": "€ 162,50"
+     "plaatsen": 2,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "27-01-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Hoevelaken",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "28-01-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Eindhoven Van der Valk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "17-02-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Ridderkerk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "18-02-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Zwolle",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
     }
    ],
    "foto": ""
@@ -107,31 +116,22 @@
    "imgs": [],
    "rijen": [
     {
-     "datum": "14-12-2026",
+     "datum": "27-01-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Reinier Gunneman",
+     "locatie": "Hoevelaken",
+     "plaatsen": 16,
+     "prijs": "€ 251"
+    },
+    {
+     "datum": "28-01-2027",
      "begin": "09:15",
      "eind": "13:00",
      "docent": "Reinier Gunneman",
      "locatie": "Eindhoven Van der Valk",
-     "plaatsen": 0,
-     "prijs": "€ 243,50"
-    },
-    {
-     "datum": "15-12-2026",
-     "begin": "09:15",
-     "eind": "13:00",
-     "docent": "Reinier Gunneman",
-     "locatie": "Zwolle",
-     "plaatsen": 0,
-     "prijs": "€ 243,50"
-    },
-    {
-     "datum": "16-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Reinier Gunneman",
-     "locatie": "Hoevelaken",
-     "plaatsen": 1,
-     "prijs": "€ 243,50"
+     "plaatsen": 16,
+     "prijs": "€ 251"
     }
    ],
    "foto": ""
@@ -147,13 +147,13 @@
    "imgs": [],
    "rijen": [
     {
-     "datum": "16-12-2026",
+     "datum": "24-02-2027",
      "begin": "09:15",
      "eind": "13:00",
      "docent": "Reinier Gunneman",
-     "locatie": "Hoevelaken",
-     "plaatsen": 0,
-     "prijs": "€ 243,50"
+     "locatie": "Eindhoven Van der Valk",
+     "plaatsen": 16,
+     "prijs": "€ 251"
     }
    ],
    "foto": ""
@@ -167,7 +167,26 @@
    "oms": "Alles wat je moet weten over de Wettelijke Verdeling\n\nDoel:\n\nAlles wat je moet weten over de Wettelijke Verdeling\n\nUit recent consumentenonderzoek blijkt dat slechts 36% van de Nederlanders een testament heeft (RTL Z - september 2025). Dat betekent dat jouw cliënten in de meeste gevallen worden geconfronteerd met het wettelijke erfrecht en daarmee de wettelijke verdeling. Als er wel een testament is opgemaakt wordt daarin vaak aansluiting gezocht bij de wettelijke verdeling. Er ontstaan grote problemen wanneer erfgenamen geen goede afspraken met elkaar maken. Ben jij echt gesprekspartner voor jouw cliënten en kun je ze ondersteunen? De wettelijke verdeling lijkt misschien eenvoudig maar is dat zeker niet!\n\nDe volgende onderwerpen komen tijdens de bijeenkomst aan de orde: \n\nHoe werkt de wettelijke verdeling?\nSysteem van de wettelijke verdeling\nWie is aansprakelijk, draagplichtig en loopt het risico op verhaal van schulden van de nalatenschap? \nBoedelbeschrijving, recht op informatie en vaststellen geldvordering (inclusief modelovereenkomst)\nWat zijn de rechten van een kind met een geldvordering op de langstlevende?\nWat is het grote belang van de wettelijke wilsrechten?\nWelke regels gelden er als een ouder wil aflossen op de geldschuld aan (één van) de kinderen?\nWat zijn de aandachtspunten bij de wettelijke verdeling bij steeds vaker voorkomende stiefgezinnen?\nWaarom zou een client van jou willen afwijken van de wettelijke verdeling?\nJuridische aspecten niet-opeisbare geldvorderingen bij echtscheiding\nWaardering niet opeisbare geldvorderingen\nWelke fiscale aandachtspunten brengt de wettelijke verdeling met zich mee?\n\n \n\nLesmateriaal\n\nTijdens deze interactieve masterclass ga je naast het volgen van \"college\" aan de slag met diverse leuke en herkenbare praktijkcasussen. Daarbij krijg je de beschikking over waardevolle praktijkdocumenten waaronder een model boedelbeschrijving en een overeenkomst vaststellen geldvordering wettelijke verdeling.\n\n \n\nWil je voor de Masterclass graag een laptop of tablet meenemen? Deze heb je tijdens de Masterclass nodig.",
    "docent": "drs. J.O. (Jasper) Horsthuis MFP RES, directeur van De Scheidingsdeskundige. . Jasper heeft het afgelopen jaren meegewerkt aan diverse masterclasses en wordt door alle deelnemers zeer hoog werden gewaardeerd!\n\n1 PE punt NVHP, 3A punten SEH",
    "imgs": [],
-   "rijen": [],
+   "rijen": [
+    {
+     "datum": "28-01-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Jasper Horsthuis",
+     "locatie": "Eindhoven Van der Valk",
+     "plaatsen": 16,
+     "prijs": "€ 251"
+    },
+    {
+     "datum": "24-02-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Jasper Horsthuis",
+     "locatie": "Eindhoven Van der Valk",
+     "plaatsen": 16,
+     "prijs": "€ 251"
+    }
+   ],
    "foto": ""
   },
   {
@@ -179,7 +198,17 @@
    "oms": "Beleggen voor de Hypothecair Planner\n\nBeleggen is misschien niet het eerste onderwerp waar je als Hypothecair Planner aan denkt. Toch speelt beleggingsvermogen een steeds grotere rol in de financiële positie van klanten. Klanten beleggen via fondsen en ETF’s, hebben een beleggingsportefeuille naast hun hypotheek of bouwen vermogen op voor hun pensioen, de aflossing van de hypotheek of andere toekomstige doelen.\n\nMaar hoe zat het ook alweer met risicobereidheid en risicodraagkracht? Waarom daalt de koers van een obligatie als de rente stijgt? Wat is duration? Wat is het verschil tussen actief en passief beleggen? En wat zeggen begrippen als assetallocatie, rebalancing, tracking difference en TER eigenlijk?\n\nIn deze masterclass frissen we de belangrijkste beleggingstheorie op EFPA niveau 5 op. Geen opleiding tot beleggingsadviseur, maar precies de kennis die je als Hypothecair Planner nodig hebt om beleggingen te herkennen, te begrijpen en in de juiste context te kunnen plaatsen.\n\nWe behandelen onder andere:\n\n- beleggingsdoelen, horizon en risicoprofiel;\n\n- risicobereidheid versus risicodraagkracht;\n\n- assetallocatie, spreiding en rebalancing;\n\n- aandelen en belangrijke waarderingskengetallen;\n\n- obligaties, rente, kredietrisico en duration;\n\n- direct en indirect vastgoed;\n\n- beleggingsfondsen en ETF’s;\n\n- actief versus passief beleggen;\n\n- tracking difference en tracking error;\n\n- opties, futures en hefboomwerking;\n\n- de invloed van kosten op het uiteindelijke rendement.\n\nNa afloop heb je de belangrijkste beleggingsbegrippen weer scherp en kun je beter beoordelen welke rol beleggingen spelen binnen de totale financiële positie van je klant.\n\nSuccesvol beleggen begint niet met de vraag welk aandeel je moet kopen, maar met de juiste keuzes over doel, risico, spreiding en tijd.",
    "docent": "Monique Londema Professional op het gebied van totale financiële planning. Specialist in hypothecaire planning als bijzonder onderdeel van financiële planning.\n\n1 NVHP punt en 3B SEH",
    "imgs": [],
-   "rijen": [],
+   "rijen": [
+    {
+     "datum": "17-02-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Monique Londema Trainer en Opleider",
+     "locatie": "Ridderkerk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    }
+   ],
    "foto": ""
   },
   {
@@ -191,17 +220,7 @@
    "oms": "De Kracht van Aandacht\n\nMasterclass: De kracht van Aandacht (Communicatie & Adviesvaardigheid):\n\n1.    Klanten onthouden minder van wat je zegt dan van hoe je hen liet voelen\nVeel adviseurs focussen op inhoud en uitleg, terwijl vertrouwen vaak ontstaat door rust, aandacht en het gevoel écht gehoord te worden.\n\n2.    Weerstand is vaak geen tegenwerking, maar onzekerheid\nWanneer klanten twijfelen of afhaken, ligt de oorzaak meestal niet in onwil maar in onduidelijkheid, spanning of gebrek aan vertrouwen. Goed luisteren voorkomt onnodige druk in gesprekken.\n\n3.    Stiltes zijn krachtiger dan veel adviseurs denken\nAdviseurs vullen stiltes vaak te snel op met extra uitleg. Terwijl juist stilte ruimte geeft aan de klant om na te denken, emoties te verwerken en belangrijke informatie te delen.\n\n4.    De beste adviseurs praten vaak minder\nSterke communicatie draait niet om méér woorden, maar om betere vragen, oprechte aandacht en goed samenvatten.\n\n5.    Aandacht is commercieel relevanter dan veel mensen denken\nKlanten verwijzen niet alleen door vanwege inhoudelijke kennis, maar vooral omdat zij zich gezien, begrepen en serieus genomen voelden.",
    "docent": "Jan Kilkens is opgegroeid in de financiële dienstverlening en heeft altijd een duidelijk doel voor ogen. Jan is werkzaam als trainer bij Steyn en Allberg\n\n1 PE punt NVHP, 3B punten SEH",
    "imgs": [],
-   "rijen": [
-    {
-     "datum": "17-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Jan Kilkens",
-     "locatie": "Hoevelaken",
-     "plaatsen": 5,
-     "prijs": "€ 243,50"
-    }
-   ],
+   "rijen": [],
    "foto": ""
   },
   {
@@ -215,22 +234,22 @@
    "imgs": [],
    "rijen": [
     {
-     "datum": "14-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Frank Paalman",
-     "locatie": "Eindhoven Van der Valk",
-     "plaatsen": 14,
-     "prijs": "€ 162,50"
-    },
-    {
      "datum": "17-12-2026",
      "begin": "13:15",
      "eind": "17:00",
      "docent": "Frank Paalman",
      "locatie": "Hoevelaken",
-     "plaatsen": 6,
-     "prijs": "€ 162,50"
+     "plaatsen": 0,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "18-02-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Frank Paalman",
+     "locatie": "Zwolle",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
     }
    ],
    "foto": ""
@@ -256,26 +275,7 @@
    "oms": "Estate Planning in Box 3\n\nDoel:\n\nEstate planning en box 3, nieuwe regels, oud advies: wat nu?\n\nIn de afgelopen jaren zijn diverse strategieën ontwikkeld om vermogen fiscaal vriendelijk over te dragen. Denk aan familiehypotheken, schenkingen met teruglening, structuren met vruchtgebruik en bloot eigendom, of het gebruik van een Afgezonderd Particulier Vermogen (APV). Deze constructies waren gericht op het beperken van toekomstige erf- en schenkbelasting, het ondersteunen van kinderen, of het beperken van bijdragen aan het CAK.\n\nDoor recente én aangekondigde wijzigingen in wet- en regelgeving – waaronder aanpassingen in box 3, strengere eisen rond leningen en nieuwe interpretaties van de erfbelasting – komen veel van deze adviezen opnieuw onder de loep te liggen. Wat destijds optimaal leek, kan inmiddels fiscaal ongunstig of zelfs risicovol uitpakken.",
    "docent": "Harry is eigenaar van de Nederlandse Planners Associatie en een professional op het gebied van totale financiële planning. Specialist op het gebied van echtscheidingen, complexe vraagstukken op het gebied van pensioenen, estate planning en exclusieve vermogensplanning\n\n \n\n1 PE punt NVHP, 3B punten SEH",
    "imgs": [],
-   "rijen": [
-    {
-     "datum": "15-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Harry van Houdt",
-     "locatie": "Zwolle",
-     "plaatsen": 7,
-     "prijs": "€ 162,50"
-    },
-    {
-     "datum": "22-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Harry van Houdt",
-     "locatie": "Hoevelaken",
-     "plaatsen": 12,
-     "prijs": "€ 162,50"
-    }
-   ],
+   "rijen": [],
    "foto": ""
   },
   {
@@ -299,26 +299,7 @@
    "oms": "Financiering buiten gedragscode\n\nMasterclass: Financiering buiten gedragscode\n\n \n\n1.     “Nee” van de bank betekent niet automatisch “onverantwoord”\nSteeds vaker worden klanten afgewezen door bancaire acceptatiekaders — niet omdat de oplossing onmogelijk is, maar omdat maatwerk binnen bankregels lastig uitvoerbaar is. Juist daar ontstaat ruimte voor de adviseur die verder kijkt dan standaardoplossingen.\n\n2.    Familiehypotheken draaien niet alleen om fiscaliteit\nDe grootste risico’s bij familieconstructies zijn vaak niet financieel, maar relationeel. Goede vastlegging, verwachtingsmanagement en duidelijke afspraken zijn minstens zo belangrijk als de renteconstructie zelf.\n\n3.    Senioren hebben vaak geen inkomensprobleem, maar een systeemprobleem\nVeel senioren beschikken over forse overwaarde, maar lopen vast op traditionele inkomenstoetsen. Dat vraagt om andere adviesroutes én extra aandacht voor zorgplicht en toekomstbestendigheid.\n\n4.    Zorgplicht stopt niet buiten de bancaire regels\nOok wanneer financiering buiten reguliere gedragscodes plaatsvindt, blijft de adviseur verantwoordelijk voor zorgvuldigheid, begrijpelijkheid en het voorkomen van overkreditering.\n\n5.    De beste constructie is niet altijd de slimste constructie\nEen oplossing kan fiscaal aantrekkelijk lijken, maar emotioneel of praktisch onwenselijk zijn. Goed adviseren betekent ook: durven vertragen, spiegelen en risico’s bespreekbaar maken.",
    "docent": "Jan Kilkens is opgegroeid in de financiële dienstverlening en heeft altijd een duidelijk doel voor ogen. Jan is werkzaam als trainer bij Steyn en Allberg\n\n1 PE punt NVHP, 3B punten SEH",
    "imgs": [],
-   "rijen": [
-    {
-     "datum": "14-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Jan Kilkens",
-     "locatie": "Eindhoven Van der Valk",
-     "plaatsen": 4,
-     "prijs": "€ 162.50"
-    },
-    {
-     "datum": "17-12-2026",
-     "begin": "09:15",
-     "eind": "13:00",
-     "docent": "Jan Kilkens",
-     "locatie": "Hoevelaken",
-     "plaatsen": 3,
-     "prijs": "€ 162.50"
-    }
-   ],
+   "rijen": [],
    "foto": ""
   },
   {
@@ -344,40 +325,13 @@
    "imgs": [],
    "rijen": [
     {
-     "datum": "14-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Rob Timmermans",
-     "locatie": "Eindhoven Van der Valk",
-     "plaatsen": 0,
-     "prijs": "€ 162,50"
-    },
-    {
-     "datum": "15-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Rob Timmermans",
-     "locatie": "Zwolle",
-     "plaatsen": 0,
-     "prijs": "€ 162,50"
-    },
-    {
-     "datum": "16-12-2026",
-     "begin": "09:15",
-     "eind": "13:00",
-     "docent": "Rob Timmermans",
-     "locatie": "Hoevelaken",
-     "plaatsen": 1,
-     "prijs": "€ 162,50"
-    },
-    {
      "datum": "17-12-2026",
      "begin": "09:15",
      "eind": "13:00",
      "docent": "Rob Timmermans",
      "locatie": "Ridderkerk",
      "plaatsen": 0,
-     "prijs": "€ 162,50"
+     "prijs": "€ 167,50"
     },
     {
      "datum": "18-12-2026",
@@ -385,8 +339,8 @@
      "eind": "13:00",
      "docent": "Rob Timmermans",
      "locatie": "De Bonte Wever Assen",
-     "plaatsen": 13,
-     "prijs": "€ 162,50"
+     "plaatsen": 12,
+     "prijs": "€ 167,50"
     },
     {
      "datum": "21-12-2026",
@@ -395,7 +349,7 @@
      "docent": "Rob Timmermans",
      "locatie": "Hoevelaken",
      "plaatsen": 0,
-     "prijs": "€ 162,50"
+     "prijs": "€ 167,50"
     },
     {
      "datum": "21-12-2026",
@@ -403,8 +357,44 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Hoevelaken",
-     "plaatsen": 21,
-     "prijs": "€ 162,50"
+     "plaatsen": 20,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "27-01-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Hoevelaken",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "28-01-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Eindhoven Van der Valk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "17-02-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Ridderkerk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "18-02-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Zwolle",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
     }
    ],
    "foto": ""
@@ -425,8 +415,8 @@
      "eind": "17:00",
      "docent": "Frank Paalman",
      "locatie": "Hoevelaken",
-     "plaatsen": 18,
-     "prijs": "€ 162,50"
+     "plaatsen": 1,
+     "prijs": "€ 167,50"
     }
    ],
    "foto": ""
@@ -447,8 +437,8 @@
      "eind": "17:00",
      "docent": "Jasper Korrel",
      "locatie": "Ridderkerk",
-     "plaatsen": 8,
-     "prijs": "€ 162,50"
+     "plaatsen": 9,
+     "prijs": "€ 167,50"
     }
    ],
    "foto": ""
@@ -481,8 +471,8 @@
      "eind": "13:00",
      "docent": "Eric Bastiaan Pothoven",
      "locatie": "Hoevelaken",
-     "plaatsen": 15,
-     "prijs": "€ 162,50"
+     "plaatsen": 9,
+     "prijs": "€ 167,50"
     }
    ],
    "foto": ""
@@ -503,8 +493,8 @@
      "eind": "17:00",
      "docent": "Monique Londema Trainer en Opleider",
      "locatie": "Hoevelaken",
-     "plaatsen": 7,
-     "prijs": "€ 162,50"
+     "plaatsen": 1,
+     "prijs": "€ 167,50"
     }
    ],
    "foto": ""
@@ -561,8 +551,8 @@
      "eind": "13:00",
      "docent": "Monique Londema Trainer en Opleider",
      "locatie": "Ridderkerk",
-     "plaatsen": 0,
-     "prijs": "€ 162,50"
+     "plaatsen": 1,
+     "prijs": "€ 167,50"
     }
    ],
    "foto": ""
@@ -576,7 +566,26 @@
    "oms": "Samengestelde gezinnen en de juridisch-fiscale-financiële spaghetti\n\nDoel:\n\nSamengestelde gezinnen en de juridisch-fiscale-financiële spaghetti\n\nSamengestelde gezinnen zijn allang geen uitzondering meer – maar in de adviespraktijk blijven ze één van de meest complexe dossiers. Eigen woningen, kinderen uit eerdere relaties, ongelijke vermogens, oude afspraken, nieuwe wensen… en ondertussen verwacht de klant één helder advies.\n\nHerkenbaar? Dan is deze masterclass voor jou.\n\n \n\nWaarom deze masterclass?\n\nIn de praktijk gaat het hier vaak mis:\n\nAannames als “het huis is van ons samen”\nGeen of verouderde testamenten\nOnvoldoende vastgelegde inbreng\nKinderen die bij overlijden hun erfdeel opeisen\nEen langstlevende partner die financieel in de knel komt\n\nDeze masterclass laat zien waar het misgaat, waarom het misgaat en – vooral – hoe kan jij je klant helpen.\n\nWat leer je?\n\nJe krijgt inzicht én praktische handvatten om klanten met een samengesteld gezin goed te begeleiden, verder dan alleen de GHF-norm.\nWe brengen structuur aan door juridische, fiscale en financiële aspecten afzonderlijk te bekijken én te verbinden.\n\nNa afloop:\n\nherken je de belangrijkste valkuilen bij samengestelde gezinnen\nweet je welke vragen je móét stellen\nbegrijp je de gevolgen van overlijden voor partner én kinderen\nkun je tijdig schakelen met notaris en fiscalist\nadviseer je met meer zekerheid en regie",
    "docent": "Martine Glebbeek is RegisterExecuteur bij De Erfenisdeskundige. Zij helpt klanten bij het voorbereiden van hun nalatenschap (Estate Planning) en helpt klanten bij het afwikkelen van nalatenschappen\n\n1 PE punt NVHP, 3A punten SEH",
    "imgs": [],
-   "rijen": [],
+   "rijen": [
+    {
+     "datum": "27-01-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Martine Glebbeek",
+     "locatie": "Hoevelaken",
+     "plaatsen": 16,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "17-02-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Martine Glebbeek",
+     "locatie": "Ridderkerk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    }
+   ],
    "foto": ""
   },
   {
@@ -602,22 +611,22 @@
    "imgs": [],
    "rijen": [
     {
-     "datum": "14-12-2026",
-     "begin": "09:15",
-     "eind": "13:00",
-     "docent": "Frank Paalman",
-     "locatie": "Eindhoven Van der Valk",
-     "plaatsen": 12,
-     "prijs": "€ 162,50"
-    },
-    {
      "datum": "17-12-2026",
      "begin": "09:15",
      "eind": "13:00",
      "docent": "Frank Paalman",
      "locatie": "Hoevelaken",
-     "plaatsen": 3,
-     "prijs": "€ 162,50"
+     "plaatsen": 0,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "18-02-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Frank Paalman",
+     "locatie": "Zwolle",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
     }
    ],
    "foto": ""
