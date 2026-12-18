@@ -48,8 +48,6 @@ function html({ kicker, titel, sub }) {
     sub: 'Leennormen · NHG · eigen woning · box 3 · schenken · finrecht.nl' });
   taken.push({ bestand: 'kifid-uitspraken.png', kicker: 'Kifid-uitspraken', titel: 'Wat leert de hypotheekadviseur van Kifid?',
     sub: 'Uitspraken met duiding · finrecht.nl' });
-  taken.push({ bestand: 'marketing-materialen.png', kicker: 'Marketingmaterialen', titel: 'Deel de NVHP-brochures met je klanten',
-    sub: 'E-mail · WhatsApp · LinkedIn · Facebook · Instagram · finrecht.nl' });
   taken.push({ bestand: 'opleiding-hypothecair-planner.png', kicker: 'Opleiding hypotheekadviseur', titel: 'Word Erkend Hypothecair Planner',
     sub: 'Leergang · examen · kosten · opleidingsinstituten · finrecht.nl' });
   const b = await chromium.launch();
