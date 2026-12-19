@@ -12,7 +12,7 @@ BOUW = _os.path.dirname(_os.path.abspath(__file__)) + '/bouw/'
 _os.chdir(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
 ORIG = BOUW + 'orig/'
 os.chdir(R)
-CSSV = '20261217mq'
+CSSV = '20261219nav'
 
 PAGES = [('index.html', 'Home'), ('alfabet.html', 'Alfabet'), ('afkortingen.html', 'Afkortingen'),
          ('belastingplan-2027.html', 'Belastingplan 2027'), ('wettenbundel.html', 'Wettenbundel'), ('syllabus.html', 'Syllabus'), ('disclaimer.html', 'Disclaimer')]
