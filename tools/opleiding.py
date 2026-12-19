@@ -184,7 +184,7 @@ b.append('<section class="card" aria-labelledby="waarom"><h2 class="card-h" id="
          '<li><strong>Onderscheidend:</strong> volgens de NVHP voeren ongeveer 1.200 van de ruim 20.000 hypotheekadviseurs de titel.</li>'
          '<li><strong>Breder advies:</strong> je adviseert op basis van het besteedbaar inkomen en neemt de hele levensloop van de klant mee.</li>'
          '<li><strong>Sterker dossier:</strong> een onderbouwd plan sluit aan bij de zorgplicht; zie de lessen uit de <a href="kifid-uitspraken.html">Kifid-uitspraken</a>.</li>'
-         '<li><strong>Netwerk en kennis:</strong> als lid van de NVHP krijg je toegang tot de <a href="masterclasses.html">masterclasses</a> en het <a href="nvhp-nieuws.html">NVHP Nieuws</a>.</li>'
+         '<li><strong>Netwerk en kennis:</strong> als lid van de NVHP krijg je toegang tot de <a href="masterclasses.html">masterclasses</a>.</li>'
          '</ul></section>')
 
 b.append('<section class="card op-faq" aria-labelledby="faq"><h2 class="card-h" id="faq">Veelgestelde vragen over de opleiding</h2>'

@@ -61,8 +61,6 @@ PAGINAS = {
     'syllabus.html': ('Syllabus Leergang Hypothecaire Planning (NVHP) | FINrecht.nl',
                       'De vier NVHP-leerboeken van de Leergang Hypothecaire Planning (editie 2025) voor de opleiding tot Erkend Hypothecair Planner: recht en fiscaliteit, planning, financieren en de klant in beeld.',
                       'Syllabus', '0.7'),
-    'nvhp-nieuws.html': ('NVHP Nieuws – actueel voor de Hypothecair Planner | FINrecht.nl',
-                         None, 'NVHP Nieuws', '0.9'),
     'masterclasses.html': ('NVHP Masterclasses – data, locaties en docenten | FINrecht.nl',
                            None, 'Masterclasses', '0.9'),
     'disclaimer.html': ('Disclaimer | FINrecht.nl',
@@ -334,7 +332,7 @@ open('robots.txt', 'w', encoding='utf-8').write(
 L = [f'# {NAAM}', '',
      '> Naslagsite met wetten en regelgeving voor de financiële dienstverlening en de Hypothecair Planner: '
      'Wft, BGfo, Wwft, belastingen (eigen woning, box 1/2/3, schenken en erven), pensioen, toeslagen en sociale zekerheid, '
-     'met directe links naar de officiële tekst op wetten.overheid.nl. Daarnaast wekelijks NVHP Nieuws, het Belastingplan 2027, '
+     'met directe links naar de officiële tekst op wetten.overheid.nl. Daarnaast het Belastingplan 2027, '
      'een normen-overzicht 2026/2027 (leennormen, NHG, eigen woning, box 1/3, schenken en erven, AOW), Kifid-uitspraken over hypotheekadvies '
      'met lessen voor de adviseur, en een actueel overzicht van NVHP-masterclasses, plus uitleg over de opleiding tot hypotheekadviseur en Erkend Hypothecair Planner '
      '(Leergang Hypothecair Planner, examen, kosten en opleidingsinstituten).', '',

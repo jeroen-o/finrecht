@@ -34,16 +34,14 @@ function html({ kicker, titel, sub }) {
 }
 
 (async () => {
-  const data = JSON.parse(fs.readFileSync(path.join(R, 'nieuws/artikelen.json'), 'utf8')).artikelen;
+  const nf = path.join(R, 'nieuws/artikelen.json');
+  const data = fs.existsSync(nf) ? JSON.parse(fs.readFileSync(nf, 'utf8')).artikelen : [];
   const taken = data.map((a) => ({
     bestand: `nieuws-${a.slug}.png`,
     kicker: `NVHP Nieuws · ${a.categorie}`,
     titel: a.titel,
     sub: `${datumNl(a.datum)} · finrecht.nl`,
   }));
-  const laatste = data.map((a) => a.editie).sort().pop();
-  taken.push({ bestand: 'nvhp-nieuws.png', kicker: 'NVHP Nieuws', titel: 'Actueel nieuws voor de Hypothecair Planner',
-    sub: `Editie ${datumNl(laatste)} · ${data.length} berichten · finrecht.nl`, altijd: true });
   taken.push({ bestand: 'normen-2027.png', kicker: 'Normen 2026 en 2027', titel: 'Normen-overzicht voor de Hypothecair Planner',
     sub: 'Leennormen · NHG · eigen woning · box 3 · schenken · finrecht.nl' });
   taken.push({ bestand: 'kifid-uitspraken.png', kicker: 'Kifid-uitspraken', titel: 'Wat leert de hypotheekadviseur van Kifid?',

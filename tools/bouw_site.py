@@ -1,7 +1,7 @@
 """FINrecht.nl – volledige herbouw van de site.
 
 Bouwt alle vaste pagina's (home, alfabet, afkortingen, Belastingplan 2027, wettenbundel, syllabus,
-disclaimer) opnieuw uit tools/bouw/ en draait daarna alle generatoren: nieuws, masterclasses, normen,
+disclaimer) opnieuw uit tools/bouw/ en draait daarna alle generatoren: masterclasses, normen,
 kifid, belastingplan 2026, opleiding en seo. Brontekst Belastingplan 2027: tools/bouw/bp2027.html.
 Gebruik:  python3 tools/bouw_site.py   (CSS-cachebuster: CSSV hieronder ophogen na CSS-wijzigingen)
 """
@@ -72,7 +72,6 @@ def header(cur):
     items += f'<li><a href="belastingplan-2026.html"{" class=\"active\" aria-current=\"page\"" if cur == "belastingplan-2026.html" else ""}>Belastingplan 2026</a></li>'
     items += f'<li><a href="normen-2027.html"{" class=\"active\" aria-current=\"page\"" if cur == "normen-2027.html" else ""}>Normen 2027</a></li>'
     items += f'<li><a href="kifid-uitspraken.html"{" class=\"active\" aria-current=\"page\"" if cur == "kifid-uitspraken.html" else ""}>Kifid</a></li>'
-    items += f'<li><a href="nvhp-nieuws.html"{" class=\"active\" aria-current=\"page\"" if cur == "nvhp-nieuws.html" else ""}>NVHP Nieuws</a></li>'
     items += f'<li><a href="wettenbundel.html"{" class=\"active\" aria-current=\"page\"" if cur == "wettenbundel.html" else ""}>Wettenbundel</a></li>'
     items += f'<li><a href="opleiding-hypothecair-planner.html"{" class=\"active\" aria-current=\"page\"" if cur == "opleiding-hypothecair-planner.html" else ""}>Opleiding</a></li>'
     items += f'<li><a href="syllabus.html"{" class=\"active\" aria-current=\"page\"" if cur == "syllabus.html" else ""}>Syllabus</a></li>'
@@ -93,7 +92,7 @@ def header(cur):
     <div class="wrap">
       <form class="search" id="zoeker" role="search" autocomplete="off" onsubmit="return false">
         {SEARCH}
-        <input type="search" id="zoeker-q" role="combobox" placeholder="Zoek in wetten, afkortingen, nieuws, masterclasses en de syllabus…" aria-label="Zoek in wetten, afkortingen, nieuws, masterclasses en de NVHP-syllabus" aria-autocomplete="list" aria-controls="zoeker-res" aria-expanded="false">
+        <input type="search" id="zoeker-q" role="combobox" placeholder="Zoek in wetten, afkortingen, masterclasses en de syllabus…" aria-label="Zoek in wetten, afkortingen, nieuws, masterclasses en de NVHP-syllabus" aria-autocomplete="list" aria-controls="zoeker-res" aria-expanded="false">
         <div class="zoeker-res" id="zoeker-res" role="listbox" hidden></div>
       </form>
     </div>
@@ -315,5 +314,5 @@ for r in idx:
 open('assets/zoekindex.js','w').write('window.FR_INDEX=' + json.dumps(idx, ensure_ascii=False, separators=(',',':')) + ';\n')
 print('index', len(idx))
 
-import subprocess; subprocess.run(['python3','tools/nieuws.py'], check=True); subprocess.run(['python3','tools/masterclasses.py'], check=True); subprocess.run(['python3','tools/normen.py'], check=True); subprocess.run(['python3','tools/kifid.py'], check=True); subprocess.run(['python3','tools/belastingplan2026.py'], check=True); subprocess.run(['python3','tools/opleiding.py'], check=True)
+import subprocess; subprocess.run(['python3','tools/masterclasses.py'], check=True); subprocess.run(['python3','tools/normen.py'], check=True); subprocess.run(['python3','tools/kifid.py'], check=True); subprocess.run(['python3','tools/belastingplan2026.py'], check=True); subprocess.run(['python3','tools/opleiding.py'], check=True)
 subprocess.run(['python3','tools/seo.py'], check=True)

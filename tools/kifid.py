@@ -107,7 +107,7 @@ for t in themas:
              f'<h2 class="card-t">{esc(t)}</h2></div>' + ''.join(kaarten) + '</section>')
 
 b.append('<p class="note">Bron: <a href="https://www.kifid.nl/kifid-kennis-en-uitspraken/uitspraken/" target="_blank" rel="noopener">'
-         'Kifid – uitspraken</a>. Zie ook het <a href="nvhp-nieuws.html">NVHP Nieuws</a> en het <a href="normen-2027.html">Normen-overzicht 2027</a>. '
+         'Kifid – uitspraken</a>. Zie ook het <a href="normen-2027.html">Normen-overzicht 2027</a>. '
          'Mis je een uitspraak? Mail naar <a href="mailto:info@hypothecairplanner.nl">info@hypothecairplanner.nl</a>.</p>')
 
 JS = r'''<script>

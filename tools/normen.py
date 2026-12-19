@@ -112,7 +112,7 @@ for g in D['groepen']:
 
 b.append('<p class="note">Mis je een norm of zie je een fout? Mail naar '
          '<a href="mailto:info@hypothecairplanner.nl">info@hypothecairplanner.nl</a>. '
-         'Zie ook het <a href="belastingplan-2027.html">Belastingplan 2027</a> en het <a href="nvhp-nieuws.html">NVHP Nieuws</a>.</p>')
+         'Zie ook het <a href="belastingplan-2027.html">Belastingplan 2027</a>.</p>')
 
 JS = r'''<script>
 (function(){
