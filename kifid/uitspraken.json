@@ -1,5 +1,5 @@
 {
- "peildatum": "2026-12-13",
+ "peildatum": "2026-12-20",
  "uitspraken": [
   {
    "nummer": "2025-0906",
@@ -744,6 +744,73 @@
    ],
    "url": "https://www.kifid.nl/media/taxhohaz/uitspraak-2026-1250.pdf",
    "bewijs": "Uitkomst p. 1: 'Vordering afgewezen' (niet-bindend advies); r.o. 3.1–3.3 (geen adviesrelatie), 3.4 (informatie en kredietbeoordeling is geen advies), 3.6 (geen plicht om uitstel te adviseren)."
+  },
+  {
+   "nummer": "2026-1268",
+   "datum": "2026-12-07",
+   "instantie": "Geschillencommissie",
+   "thema": "Aflossingsvrij en renteaanpassing",
+   "partij": "geldverstrekker",
+   "uitkomst": "afgewezen",
+   "titel": "Verhuisregeling gebruikt, nieuwe woning snel weer verkocht: gunstige oude rente komt niet terug",
+   "feiten": "De consumenten namen bij de aankoop van een nieuwe woning met de verhuisregeling hun rentecondities mee in een nieuwe lening, met een overbruggingskrediet voor de oude woning. Binnen zes maanden verkochten zij niet de oude, maar de nieuwe woning en losten de nieuwe lening af. Zij bleven in de oude woning wonen en wilden de oorspronkelijke hypotheek met de oude, gunstiger rente terug.",
+   "oordeel": "De verhuisregeling leidde tot een nieuwe leningsovereenkomst; de oude overeenkomst was daarmee geëindigd. Aan de voorwaarden van de verhuisregeling in de nieuwe overeenkomst was niet voldaan, want er werd geen nieuwe lening voor een andere woning afgesloten. De bank hoefde de oude rentecondities niet opnieuw toe te passen. Omdat de bank niet de hypotheekadviseur was, hoefde zij ook niet te waarschuwen voor het risico de gunstige rente kwijt te raken.",
+   "lessen": [
+    "Leg bij gebruik van de verhuisregeling uit dat er een nieuwe overeenkomst ontstaat en dat de oude rentecondities niet terugkomen als de plannen veranderen.",
+    "Bespreek het scenario waarin de nieuwe woning toch weer wordt verkocht of de oude woning niet verkoopt, en wat dat betekent voor rente en overbrugging.",
+    "De geldverstrekker hoeft niet te waarschuwen als zij niet adviseert; die waarschuwingsplicht ligt dan bij de adviseur."
+   ],
+   "normen": [
+    "art. 6:248 BW",
+    "Voorwaarden geldverstrekker (verhuisregeling)"
+   ],
+   "url": "https://www.kifid.nl/media/5fzmzr4k/uitspraak-2026-1268.pdf",
+   "bewijs": "Uitkomst p. 1: 'Vordering afgewezen' (niet-bindend advies); r.o. 3.3–3.5 (verhuisregeling, verkoop nieuwe woning binnen zes maanden), 4.1–4.3 (nieuwe overeenkomst, niet voldaan aan voorwaarden), 4.4 (bank niet de adviseur, geen waarschuwingsplicht)."
+  },
+  {
+   "nummer": "2026-1294",
+   "datum": "2026-12-09",
+   "instantie": "Geschillencommissie",
+   "thema": "Zorgplicht en advies",
+   "partij": "adviseur",
+   "uitkomst": "afgewezen",
+   "titel": "Aanvraag afgewezen door autofinancieringen: adviseur hoefde niet eerder dieper te onderzoeken",
+   "feiten": "Ondernemers schakelden een adviseur in voor een hypotheek. De geldverstrekker wees de aanvraag af na vragen over twee autofinancieringen, waarna de consumenten de koop moesten ontbinden. Zij vonden dat de adviseur de fiscale verwerking van de auto's eerder had moeten uitzoeken en vorderden de advieskosten en bijkomende kosten (orde van grootte € 5.500) terug.",
+   "oordeel": "De adviseur moet handelen als een redelijk bekwaam en redelijk handelend vakgenoot. De consumenten hadden gezegd dat de auto's zakelijk werden gefinancierd en de lasten in de ondernemingen werden verwerkt, wat bij ondernemers gangbaar is. Dat de financieringen niet als zakelijke schuld op de balans stonden, was geen reden om aan die informatie te twijfelen; de verklaring daarvoor (de auto's waren om fiscale redenen als privévermogen aangemerkt) kwam pas later van de boekhouder. Een tekortkoming is niet vastgesteld.",
+   "lessen": [
+    "Vraag bij ondernemers door op leaseauto's en autofinancieringen: staan ze zakelijk of privé, en hoe beoordeelt de geldverstrekker ze?",
+    "Leg de informatie van de klant over lopende financieringen vast; daarop mag je in beginsel vertrouwen.",
+    "Overweeg bij twijfel over de fiscale verwerking vóór de aanvraag een verklaring van de boekhouder te vragen, om een afwijzing en ontbinding van de koop te voorkomen."
+   ],
+   "normen": [
+    "art. 7:401 BW"
+   ],
+   "url": "https://www.kifid.nl/media/xfyiquor/uitspraak-2026-1294.pdf",
+   "bewijs": "Uitkomst p. 1: 'Vordering afgewezen' (niet-bindend advies); r.o. 3.1 (maatstaf), 3.3–3.6 (informatie consumenten, jaarstukken, geen aanleiding tot twijfel), 3.7 (verklaring boekhouder), 3.8 (geen tekortkoming)."
+  },
+  {
+   "nummer": "2026-1302",
+   "datum": "2026-12-10",
+   "instantie": "Geschillencommissie",
+   "thema": "Aanvraag, acceptatie en NHG",
+   "partij": "geldverstrekker",
+   "uitkomst": "afgewezen",
+   "titel": "Wwft-onderzoek naar bedrijf van de klant niet afgerond: bank mag ook de hypotheek opzeggen",
+   "feiten": "De bank startte een cliëntenonderzoek naar de bedrijven van een van de consumenten. Hij kon vragen over bedrijfsactiviteiten, transacties en inkoop niet volledig beantwoorden, omdat de bedrijven waren gestopt en de administratie niet compleet was. De bank zegde de zakelijke én de particuliere relatie op, inclusief de hypotheek met de gekoppelde spaarrekening. De consumenten vorderden voortzetting van de hypotheek. Een vergelijkbare zaak (2026-1303) eindigde op dezelfde manier.",
+   "oordeel": "De bank mocht het onderzoek ook naar de consumenten uitstrekken, omdat het privégeld en de hypotheeklasten deels uit de bedrijven kwamen. Kon het onderzoek niet positief worden afgerond, dan was de bank op grond van de Wwft verplicht de relatie te beëindigen. De opzegging is niet onaanvaardbaar, ook niet gezien de grote gevolgen voor het gezin en het feit dat de partner geen rol had in de bedrijven. De consumenten hebben sinds de opzegging tijd gehad om een andere financiering te zoeken.",
+   "lessen": [
+    "Wijs ondernemers erop dat een Wwft-onderzoek naar hun (voormalige) bedrijf kan doorwerken naar de privérelatie, ook de hypotheek.",
+    "Adviseer ondernemers hun bedrijfsadministratie ook na beëindiging van de onderneming te bewaren; die kan later nodig zijn om vragen van de bank te beantwoorden.",
+    "Help bij een opzegging tijdig met een alternatieve financiering; houd rekening met strengere acceptatie na een beëindigde bankrelatie."
+   ],
+   "normen": [
+    "art. 3 lid 2 Wwft",
+    "art. 5 lid 3 Wwft",
+    "art. 35 ABV",
+    "art. 6:248 lid 2 BW"
+   ],
+   "url": "https://www.kifid.nl/media/rc1ac20p/uitspraak-2026-1302-bindend.pdf",
+   "bewijs": "Uitkomst p. 1: 'Vorderingen afgewezen' (bindend advies); r.o. 3.1–3.4 (bevoegdheid cliëntenonderzoek, onvolledige antwoorden, geld uit bedrijven), 3.5 (beëindigingsplicht Wwft), 3.6–3.11 (opzegging niet onaanvaardbaar). Gelijk: uitspraak 2026-1303 van dezelfde datum."
   }
  ]
 }
