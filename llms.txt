@@ -16,7 +16,7 @@ Taal: Nederlands. De informatie is geen advies; raadpleeg altijd de actuele wett
 - [Opleiding hypotheekadviseur: word Erkend Hypothecair Planner](https://finrecht.nl/opleiding-hypothecair-planner.html): Opleiding hypotheekadviseur op hbo-niveau: van Wft Hypothecair Krediet naar Erkend Hypothecair Planner. Leergang (10 lesdagen), examen, kosten, startdata en de drie opleidingsinstituten op een rij.
 - [NVHP Wettenbundel 2027 – Wetgeving Financiële Dienstverlening](https://finrecht.nl/wettenbundel.html): NVHP Wettenbundel 2027: Wetgeving Financiële Dienstverlening, compleet naslagwerk per 1 januari 2027 voor de financieel adviseur en Hypothecair Planner.
 - [Syllabus Leergang Hypothecaire Planning (NVHP)](https://finrecht.nl/syllabus.html): De vier NVHP-leerboeken van de Leergang Hypothecaire Planning (editie 2025) voor de opleiding tot Erkend Hypothecair Planner: recht en fiscaliteit, planning, financieren en de klant in beeld.
-- [NVHP Masterclasses – data, locaties en docenten](https://finrecht.nl/masterclasses.html): Overzicht van 23 aankomende NVHP-masterclasses voor de Hypothecair Planner: data, locaties, begin- en eindtijden, beschikbaarheid, PE-punten en docenten.
+- [NVHP Masterclasses – data, locaties en docenten](https://finrecht.nl/masterclasses.html): Overzicht van 18 aankomende NVHP-masterclasses voor de Hypothecair Planner: data, locaties, begin- en eindtijden, beschikbaarheid, PE-punten en docenten.
 - [Disclaimer](https://finrecht.nl/disclaimer.html): Disclaimer van FINrecht.nl: de informatie is met zorg samengesteld maar is geen advies; raadpleeg altijd de actuele wet- en regelgeving.
 
 ## Normen 2026 en 2027 (stand 2026-12-17; status geldt voor 2027)
@@ -137,10 +137,7 @@ Bron en inschrijving: https://mc.hypothecairplanner.nl/ – overzicht op https:/
 - Alles wat je moet weten over de Wettelijke Verdeling: eerstvolgende 2027-01-28 in Eindhoven Van der Valk (2 data)
 - Beleggen voor de Hypothecair Planner: eerstvolgende 2027-02-17 in Ridderkerk (1 data)
 - De Nieuwe pensioenwet: eerstvolgende 2027-02-18 in Zwolle (1 data)
-- Hypotheekmaster 2026: eerstvolgende 2026-12-21 in Hoevelaken (6 data)
-- Hypotheken en Vermogen: alles over Box 3: eerstvolgende 2026-12-22 in Hoevelaken (1 data)
-- Inventariseren fiscaal verleden 2026: eerstvolgende 2026-12-22 in Hoevelaken (1 data)
-- Kan de klant na overlijden in de woning blijven? Van testament naar hypotheekadvies (voorheen Testamentaire Clausules en hun impact op hypothecair advies): eerstvolgende 2026-12-21 in Hoevelaken (1 data)
+- Hypotheekmaster 2026: eerstvolgende 2027-01-27 in Hoevelaken (4 data)
 - Samengestelde gezinnen en de juridisch-fiscale-financiële spaghetti: eerstvolgende 2027-01-27 in Hoevelaken (2 data)
 - Senioren en Overwaarde: eerstvolgende 2027-02-18 in Zwolle (1 data)
 

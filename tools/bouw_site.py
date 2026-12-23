@@ -204,7 +204,7 @@ FOOT_WB = footer(_src).replace('{TEASER}', '')
 FOOT = FOOT_WB
 
 INTRO = {
- 'index.html': ('FINrecht.nl', '<p>Alle relevante wet- en regelgeving voor de financiële dienstverlening op een rij: Wft, BGfo, TRHK, Wwft, NHG, Kifid en de fiscale wetgeving, met directe links naar de wetteksten.</p><p class="meta">Laatste update: 22 februari 2026</p>'),
+ 'index.html': ('FINrecht.nl', '<p>Alle relevante wet- en regelgeving voor de financiële dienstverlening op een rij: Wft, BGfo, TRHK, Wwft, NHG, Kifid en de fiscale wetgeving, met directe links naar de wetteksten.</p>'),
  'afkortingen.html': ('Afkortingen', '<p>Veelgebruikte afkortingen uit de wet- en regelgeving, elk met een directe link naar de wettekst op wetten.overheid.nl.</p>'),
  'zoeken-in-alle-wetten.html': ('Zoeken', '<p>Vul je zoekopdracht in onderstaande balk in en krijg je antwoord uit het wetboek.</p>'),
  'disclaimer.html': ('Disclaimer', '<p>De voorwaarden voor het gebruik van de informatie op FINrecht.nl.</p>'),
