@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-20T15:41:20.203Z",
+ "opgehaald": "2026-12-24T15:41:19.426Z",
  "bron": "https://mc.hypothecairplanner.nl/",
  "cursussen": [
   {
@@ -30,7 +30,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Hoevelaken",
-     "plaatsen": 22,
+     "plaatsen": 18,
      "prijs": "€ 167,50"
     },
     {
@@ -39,7 +39,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Eindhoven Van der Valk",
-     "plaatsen": 22,
+     "plaatsen": 18,
      "prijs": "€ 167,50"
     },
     {
@@ -48,7 +48,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Ridderkerk",
-     "plaatsen": 22,
+     "plaatsen": 20,
      "prijs": "€ 167,50"
     },
     {
@@ -57,6 +57,96 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Zwolle",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "05-03-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Heerenveen",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "08-03-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Oostzaan",
+     "plaatsen": 21,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "16-03-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Hoevelaken",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "08-04-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Hengelo",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "09-04-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Zwolle",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "15-04-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Monique Londema",
+     "locatie": "Ridderkerk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "20-04-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Eindhoven Van der Valk",
+     "plaatsen": 20,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "12-05-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "De Bonte Wever Assen",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "14-05-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Ridderkerk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "27-05-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Oostzaan",
      "plaatsen": 22,
      "prijs": "€ 167,50"
     }
@@ -98,20 +188,29 @@
    "imgs": [],
    "rijen": [
     {
-     "datum": "27-01-2027",
-     "begin": "09:15",
-     "eind": "13:00",
-     "docent": "Reinier Gunneman",
-     "locatie": "Hoevelaken",
-     "plaatsen": 16,
-     "prijs": "€ 251"
-    },
-    {
      "datum": "28-01-2027",
      "begin": "09:15",
      "eind": "13:00",
      "docent": "Reinier Gunneman",
      "locatie": "Eindhoven Van der Valk",
+     "plaatsen": 16,
+     "prijs": "€ 251"
+    },
+    {
+     "datum": "05-03-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Reinier Gunneman",
+     "locatie": "Heerenveen",
+     "plaatsen": 14,
+     "prijs": "€ 251"
+    },
+    {
+     "datum": "14-05-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Reinier Gunneman",
+     "locatie": "Ridderkerk",
      "plaatsen": 16,
      "prijs": "€ 251"
     }
@@ -165,6 +264,24 @@
      "eind": "13:00",
      "docent": "Jasper Horsthuis",
      "locatie": "Eindhoven Van der Valk",
+     "plaatsen": 14,
+     "prijs": "€ 251"
+    },
+    {
+     "datum": "25-02-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Jasper Horsthuis",
+     "locatie": "Hoevelaken",
+     "plaatsen": 16,
+     "prijs": "€ 251"
+    },
+    {
+     "datum": "08-04-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Jasper Horsthuis",
+     "locatie": "Hengelo",
      "plaatsen": 16,
      "prijs": "€ 251"
     }
@@ -187,6 +304,15 @@
      "eind": "13:00",
      "docent": "Monique Londema Trainer en Opleider",
      "locatie": "Ridderkerk",
+     "plaatsen": 21,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "21-05-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Monique Londema Trainer en Opleider",
+     "locatie": "Eindhoven Van der Valk",
      "plaatsen": 22,
      "prijs": "€ 167,50"
     }
@@ -221,6 +347,24 @@
      "eind": "17:00",
      "docent": "Frank Paalman",
      "locatie": "Zwolle",
+     "plaatsen": 21,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "20-04-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Frank Paalman",
+     "locatie": "Zwolle",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "21-05-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Frank Paalman",
+     "locatie": "Eindhoven Van der Valk",
      "plaatsen": 22,
      "prijs": "€ 167,50"
     }
@@ -236,7 +380,53 @@
    "oms": "Draagplichtovereenkomst\n\nDoel\n\n\"Wil jij ook zelfverzekerd een draagplichtovereenkomst aan je klanten kunnen adviseren en uitleggen? Laat je in deze Masterclass in een halve dag alles uitleggen over de (on-)mogelijkheden van de draagplichtovereenkomst!\n\nWil je voor de Masterclass graag een laptop of tablet meenemen? Deze heb je tijdens de Masterclass nodig.",
    "docent": "Eric Pothoven is ervaren financieel adviseur. In 2019 heb ik de stap gemaakt om bij Lindenhaeghe de fiscale trainingen te gaan geven en schrijven. De eigenwoningregeling kent daarom weinig geheimen meer voor mij. Daarbij geef ik zelf ook nog actief hypotheekadvies. Een supermooie combinatie! Ik heb er zin in om jullie helemaal bij te praten over de (on-)mogelijkheden van het toepassen van de afwijkende interne draagplicht (draagplichtovereenkomst)\n\n1 PE punt NVHP, 3A punten SEH",
    "imgs": [],
-   "rijen": [],
+   "rijen": [
+    {
+     "datum": "08-03-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Eric Bastiaan Pothoven",
+     "locatie": "Oostzaan",
+     "plaatsen": 16,
+     "prijs": "€ 251"
+    },
+    {
+     "datum": "16-03-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Eric Bastiaan Pothoven",
+     "locatie": "Hoevelaken",
+     "plaatsen": 16,
+     "prijs": "€ 251"
+    },
+    {
+     "datum": "25-03-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Eric Bastiaan Pothoven",
+     "locatie": "Eindhoven Van der Valk",
+     "plaatsen": 22,
+     "prijs": "€ 251"
+    },
+    {
+     "datum": "12-05-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Eric Bastiaan Pothoven",
+     "locatie": "Assen",
+     "plaatsen": 16,
+     "prijs": "€ 251"
+    },
+    {
+     "datum": "19-05-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Eric Bastiaan Pothoven",
+     "locatie": "Hoevelaken",
+     "plaatsen": 15,
+     "prijs": "€ 251"
+    }
+   ],
    "foto": ""
   },
   {
@@ -248,7 +438,26 @@
    "oms": "Estate Planning in Box 3\n\nDoel:\n\nEstate planning en box 3, nieuwe regels, oud advies: wat nu?\n\nIn de afgelopen jaren zijn diverse strategieën ontwikkeld om vermogen fiscaal vriendelijk over te dragen. Denk aan familiehypotheken, schenkingen met teruglening, structuren met vruchtgebruik en bloot eigendom, of het gebruik van een Afgezonderd Particulier Vermogen (APV). Deze constructies waren gericht op het beperken van toekomstige erf- en schenkbelasting, het ondersteunen van kinderen, of het beperken van bijdragen aan het CAK.\n\nDoor recente én aangekondigde wijzigingen in wet- en regelgeving – waaronder aanpassingen in box 3, strengere eisen rond leningen en nieuwe interpretaties van de erfbelasting – komen veel van deze adviezen opnieuw onder de loep te liggen. Wat destijds optimaal leek, kan inmiddels fiscaal ongunstig of zelfs risicovol uitpakken.",
    "docent": "Harry is eigenaar van de Nederlandse Planners Associatie en een professional op het gebied van totale financiële planning. Specialist op het gebied van echtscheidingen, complexe vraagstukken op het gebied van pensioenen, estate planning en exclusieve vermogensplanning\n\n \n\n1 PE punt NVHP, 3B punten SEH",
    "imgs": [],
-   "rijen": [],
+   "rijen": [
+    {
+     "datum": "25-02-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Harry van Houdt",
+     "locatie": "Hoevelaken",
+     "plaatsen": 16,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "14-05-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Harry van Houdt",
+     "locatie": "Ridderkerk",
+     "plaatsen": 16,
+     "prijs": "€ 167,50"
+    }
+   ],
    "foto": ""
   },
   {
@@ -276,6 +485,100 @@
    "foto": ""
   },
   {
+   "url": "https://mc.hypothecairplanner.nl/cursus-nvhp/funderingsrisico-s-bij-aan-en-verkoop-van-woningen",
+   "titel": "Funderingsrisico’s bij aan- en verkoop van woningen",
+   "pe": "1",
+   "prijs": "€ 275,-",
+   "seh": "6A",
+   "oms": "Funderingsrisico’s bij aan- en verkoop van woningen\n\nWeet jij wat er onder de woning van je klant speelt?\n\nSinds 1 april 2026 maakt funderingsinformatie deel uit van het taxatierapport. Maar vaak is de koopovereenkomst dan al getekend. Juist vóór het uitbrengen van een bod kun jij als hypothecair planner het verschil maken.\n\nNVHP organiseert in samenwerking met Impact Financiële Opleidingen en het Kennis Centrum Aanpak Funderingsproblematiek (KCAF) speciaal voor haar leden een eendaagse masterclass.\n\nWat levert deze masterclass je op?\n\nJe leert funderingsrisico’s op de juiste momenten in de klantreis signaleren, beoordelen en bespreekbaar maken. Van de eerste oriëntatie op een woning tot en met de uiteindelijke verkoop.\n\nBeoordelen van risicoklassen en de betrouwbaarheid van beschikbare funderingsinformatie.\n\nInschatten wanneer een QuickScan volstaat en wanneer nader funderingsonderzoek nodig is.\n\nBespreken van gevolgen voor financiering, bouwdepot, financiële buffer, woningwaarde en verkoopbaarheid.\n\nZorgvuldig en navolgbaar vastleggen van je afwegingen in het klantdossier.\n\nExtra voordeel: toegang tot FunderMaps\n\nNa afronding ontvang je een certificaat waarmee je zelf toegang krijgt tot FunderMaps. Zo kun je funderingsinformatie rechtstreeks raadplegen en meenemen in je advisering.\n\nProgramma:\n\nOchtend | De technische kant van funderingen",
+   "docent": ": \n\nWerking van funderingen en oorzaken van funderingsproblemen.\n\nWerken met FunderMaps, het trechtermodel en het funderingsrisicorapport.\n\nHerstelkosten, Nationaal Herstelregister en het aanvragen van een QuickScan.\n\nMiddag | Het Funderingskompas in de adviespraktijk\n\nDocent: Rob Timmermans (Impact Financiële Opleidingen)\n\nAan de hand van praktijkcasussen en een beslismodel ga je aan de slag met drie centrale vragen:\n\nWanneer moet ik rekening houden met funderingsrisico?\n\nWelke informatie heb ik nodig?\n\nWelke vervolgstap past bij de situatie van mijn klant?\n\nJe sluit de dag af met een complete klantreis van aankoop tot verkoop.\n\n \n\n\t\n\nDocenten ochtendsessie:\n\nDick de Jong of Mark Born. Beide zijn werkzaam bij KCAF.\n\nDocent middag sessie:\n\nRob Timmermans is directeur van de Impact Groep. Impact Groep bestaat uit de opleidingstak (Impact Financiële Opleidingen), het exameninstituut (Impact Examens) en het kenniscentrum (Impact Kennis). Rob is master in financial planning en heeft ruim 30 jaar (praktijk) ervaring in de financiële branche. De kracht van Rob is het begrijpelijk maken van complexe materie en de praktijkgerichte toepassingen van de wet- en regelgeving.\n\n \n\n1 NVHP punt, SEH 6 A-punten",
+   "imgs": [],
+   "rijen": [
+    {
+     "datum": "25-01-2027",
+     "begin": "09:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Hoevelaken",
+     "plaatsen": 0,
+     "prijs": "€ 275,"
+    },
+    {
+     "datum": "15-02-2027",
+     "begin": "09:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Hoevelaken",
+     "plaatsen": 0,
+     "prijs": "€ 275,"
+    },
+    {
+     "datum": "22-02-2027",
+     "begin": "09:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Eindhoven Van der Valk",
+     "plaatsen": 16,
+     "prijs": "€ 275,"
+    },
+    {
+     "datum": "18-03-2027",
+     "begin": "09:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "De Bonte Wever Assen",
+     "plaatsen": 17,
+     "prijs": "€ 275,"
+    },
+    {
+     "datum": "22-03-2027",
+     "begin": "09:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Hoevelaken",
+     "plaatsen": 14,
+     "prijs": "€ 275,"
+    },
+    {
+     "datum": "11-05-2027",
+     "begin": "09:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Ridderkerk",
+     "plaatsen": 19,
+     "prijs": "€ 275,"
+    },
+    {
+     "datum": "31-05-2027",
+     "begin": "09:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Oostzaan",
+     "plaatsen": 21,
+     "prijs": "€ 275,"
+    },
+    {
+     "datum": "17-06-2027",
+     "begin": "09:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Hoevelaken",
+     "plaatsen": 19,
+     "prijs": "€ 275,"
+    },
+    {
+     "datum": "21-06-2027",
+     "begin": "09:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Zwolle",
+     "plaatsen": 19,
+     "prijs": "€ 275,"
+    }
+   ],
+   "foto": ""
+  },
+  {
    "url": "https://mc.hypothecairplanner.nl/cursus-nvhp/masterclass-hoe-zeker-is-de-langstlevende-van-een-financieel-bestaan-2026",
    "titel": "Hoe zeker is de langstlevende van een financieel bestaan 2026",
    "pe": "1",
@@ -298,30 +601,12 @@
    "imgs": [],
    "rijen": [
     {
-     "datum": "21-12-2026",
-     "begin": "09:15",
-     "eind": "13:00",
-     "docent": "Rob Timmermans",
-     "locatie": "Hoevelaken",
-     "plaatsen": 0,
-     "prijs": "€ 167,50"
-    },
-    {
-     "datum": "21-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Rob Timmermans",
-     "locatie": "Hoevelaken",
-     "plaatsen": 22,
-     "prijs": "€ 167,50"
-    },
-    {
      "datum": "27-01-2027",
      "begin": "09:15",
      "eind": "13:00",
      "docent": "Rob Timmermans",
      "locatie": "Hoevelaken",
-     "plaatsen": 22,
+     "plaatsen": 21,
      "prijs": "€ 167,50"
     },
     {
@@ -330,7 +615,7 @@
      "eind": "13:00",
      "docent": "Rob Timmermans",
      "locatie": "Eindhoven Van der Valk",
-     "plaatsen": 22,
+     "plaatsen": 18,
      "prijs": "€ 167,50"
     },
     {
@@ -339,7 +624,7 @@
      "eind": "13:00",
      "docent": "Rob Timmermans",
      "locatie": "Ridderkerk",
-     "plaatsen": 22,
+     "plaatsen": 21,
      "prijs": "€ 167,50"
     },
     {
@@ -348,6 +633,69 @@
      "eind": "13:00",
      "docent": "Rob Timmermans",
      "locatie": "Zwolle",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "05-03-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Heerenveen",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "08-04-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Hengelo",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "09-04-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Zwolle",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "20-04-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Eindhoven Van der Valk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "12-05-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Assen",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "14-05-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Ridderkerk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "27-05-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Rob Timmermans",
+     "locatie": "Oostzaan",
      "plaatsen": 22,
      "prijs": "€ 167,50"
     }
@@ -363,17 +711,7 @@
    "oms": "Hypotheken en Vermogen: alles over Box 3\n\nDoel:\n\nMasterclass Box 3: Hypotheken en Vermogen De ontwikkelingen rondom box 3 en vermogensopbouw hebben grote impact op de adviespraktijk van hypothecair planners. Actuele wetgeving, recente jurisprudentie en toekomstige fiscale veranderingen maken een gedegen kennis van dit onderwerp onmisbaar. Tijdens deze masterclass krijg je inzicht in de belangrijkste vraagstukken waarmee jouw klanten te maken krijgen.\n\nOnderwerpen die aan bod komen:\n\nHypotheken en box 3: welke handelingen zorgen ervoor dat (een deel van) de hypotheek in box 3 terecht komt? Hoe zit het als een      belastingplichtige besluit de eigen woning te gaan verhuren? Ook komen alle relevante standpunten van de Kennisgroep aan bod.\n\nBox 3 in perspectief – Van de invoering van de Wet IB 2001 tot de actuele overbruggingswetgeving, inclusief de fiscale behandeling van  vastgoed en familiehypotheken. .\n\nRecente en toekomstige ontwikkelingen – Behandeling van uitspraken van de Hoge Raad, de recente brief van staatssecretaris Van Oostenbruggen en de gevolgen van de nieuwe box 3-wetgeving vanaf 2028. .\n\nVermogensopbouw en pensioen – wat is de beste manier om een oudedagsvoorziening op te bouwen: aflossen hypotheek, vermogen opbouwen in box 1 of vermogen opbouwen in box 3.",
    "docent": "Frank Paalman is verbonden als docent aan Impact.\n\n1 PE punt NVHP, 3B punten SEH",
    "imgs": [],
-   "rijen": [
-    {
-     "datum": "22-12-2026",
-     "begin": "13:15",
-     "eind": "17:00",
-     "docent": "Frank Paalman",
-     "locatie": "Hoevelaken",
-     "plaatsen": 6,
-     "prijs": "€ 167,50"
-    }
-   ],
+   "rijen": [],
    "foto": ""
   },
   {
@@ -385,7 +723,35 @@
    "oms": "Inkomensbepaling zelfstandige ondernemers Zakelijk Inkomen\n\nNVHP Masterclass Zakelijk Inkomen\n\n \n\n1) Winst is niet hetzelfde als toetsinkomen\n\nBij het opstellen van een inkomensverklaring wordt er niet enkel gekeken naar winst onderaan de streep. Correcties zoals privé-opnames, eenmalige kosten, investeringen en fiscale optimalisaties kunnen het toetsinkomen flink beïnvloeden. Elke casus is anders, het totale plaatje wordt zichtbaar bij het opstellen van een inkomensverklaring.\n\n2) Een BV of eenmanszaak vraagt om een andere strategie\n\nBij een eenmanszaak speelt de saldo fiscale winst een grote rol, welke een grote richtlijn geeft voor het inkomen. Het DGA-salaris bij een BV-structuur is vaak enkel een fiscale optimalisatie en vertelt weinig over de verdiencapaciteit van een ondernemer. Het zien van de verschillen tussen de ondernemingsvormen is daarbij van groot belang.\n\n3) De goedkoopste rente is niet altijd de beste keuze\n\nWaar bij een loondienstverband de geldverstrekker met een scherpe rente vaak de beste keuze is, kan dit averechts werken bij een ondernemer. De verschillen bij het opstellen van een inkomensverklaring zijn groot tussen de geldverstrekkers. Een scherpe rente is dan ook geen juiste leidraad voor de keuze voor een geldverstrekker.\n\n4) Ook met een kort ondernemerschap zijn er kansen\n\nVaak wordt het kunnen aantonen van drie volledige boekjaren gezien als een strikte vereiste bij het opstellen van een inkomensverklaring. Dit is een onjuiste constatering, waar er bij 12 maanden vaak al mogelijkheden zijn. Geldverstrekkers bieden steeds meer ruimte voor startend ondernemers, zeker voor starters op de woningmarkt.",
    "docent": "Jasper Korrel is werkzaam bij Zakelijk Inkomen\n\n1 PE punt NVHP, 3B punten SEH",
    "imgs": [],
-   "rijen": [],
+   "rijen": [
+    {
+     "datum": "08-03-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Jasper Korrel",
+     "locatie": "Oostzaan",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "25-03-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Jasper Korrel",
+     "locatie": "Eindhoven Van der Valk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "15-04-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Jasper Korrel",
+     "locatie": "Ridderkerk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    }
+   ],
    "foto": ""
   },
   {
@@ -411,12 +777,39 @@
    "imgs": [],
    "rijen": [
     {
-     "datum": "22-12-2026",
+     "datum": "08-03-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Eric Bastiaan Pothoven",
+     "locatie": "Oostzaan",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "16-03-2027",
      "begin": "09:15",
      "eind": "13:00",
      "docent": "Eric Bastiaan Pothoven",
      "locatie": "Hoevelaken",
-     "plaatsen": 8,
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "08-04-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Eric Bastiaan Pothoven",
+     "locatie": "Hengelo",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "12-05-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Eric Bastiaan Pothoven",
+     "locatie": "Assen",
+     "plaatsen": 22,
      "prijs": "€ 167,50"
     }
    ],
@@ -433,12 +826,30 @@
    "imgs": [],
    "rijen": [
     {
-     "datum": "21-12-2026",
+     "datum": "25-02-2027",
      "begin": "13:15",
      "eind": "17:00",
      "docent": "Monique Londema Trainer en Opleider",
      "locatie": "Hoevelaken",
-     "plaatsen": 0,
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "15-04-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Monique Londema Trainer en Opleider",
+     "locatie": "Ridderkerk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "21-05-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Monique Londema Trainer en Opleider",
+     "locatie": "Eindhoven Van der Valk",
+     "plaatsen": 22,
      "prijs": "€ 167,50"
     }
    ],
@@ -517,6 +928,33 @@
      "eind": "17:00",
      "docent": "Martine Glebbeek",
      "locatie": "Ridderkerk",
+     "plaatsen": 21,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "05-03-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Martine Glebbeek",
+     "locatie": "Heerenveen",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "25-03-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Martine Glebbeek",
+     "locatie": "Eindhoven Van der Valk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "27-05-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Martine Glebbeek",
+     "locatie": "Oostzaan",
      "plaatsen": 22,
      "prijs": "€ 167,50"
     }
@@ -551,6 +989,60 @@
      "eind": "13:00",
      "docent": "Frank Paalman",
      "locatie": "Zwolle",
+     "plaatsen": 20,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "25-02-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Frank Paalman",
+     "locatie": "Hoevelaken",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "09-04-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Frank Paalman",
+     "locatie": "Zwolle",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "15-04-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Frank Paalman",
+     "locatie": "Ridderkerk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "20-04-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Frank Paalman",
+     "locatie": "Eindhoven Van der Valk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "21-05-2027",
+     "begin": "13:15",
+     "eind": "17:00",
+     "docent": "Frank Paalman",
+     "locatie": "Eindhoven Van der Valk",
+     "plaatsen": 22,
+     "prijs": "€ 167,50"
+    },
+    {
+     "datum": "27-05-2027",
+     "begin": "09:15",
+     "eind": "13:00",
+     "docent": "Frank Paalman",
+     "locatie": "Oostzaan",
      "plaatsen": 22,
      "prijs": "€ 167,50"
     }

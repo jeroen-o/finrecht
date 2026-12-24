@@ -1,5 +1,5 @@
 {
- "peildatum": "2026-12-17",
+ "peildatum": "2026-12-24",
  "groepen": [
   {
    "id": "hypotheek",
@@ -292,9 +292,13 @@
      "norm": "Maximaal aftrektarief hypotheekrente",
      "w2026": "37,56%",
      "w2027": "38,02%",
-     "status": "voorstel",
-     "toelichting": "Het aftrektarief is gelijk aan het tarief van de 2e schijf; 2027 volgt uit het voorgestelde tarief schijf 2.",
+     "status": "definitief",
+     "toelichting": "Het aftrektarief is gelijk aan het tarief van de 2e schijf (38,02%), vastgesteld in het Belastingplan 2027 (Stb. 2026, 484).",
      "bronnen": [
+      [
+       "Staatsblad 2026, 484 – Belastingplan 2027",
+       "https://zoek.officielebekendmakingen.nl/stb-2026-484.html"
+      ],
       [
        "Belastingdienst – Tariefsaanpassing eigen woning",
        "https://www.belastingdienst.nl/wps/wcm/connect/nl/koopwoning/content/tariefsaanpassing-eigen-woning"
@@ -309,7 +313,7 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Belastingdienst: 'in 2026 … beperkt tot 37,56%. Hiermee is het aftrektarief gelijk aan de 2e belastingschijf.' 2027: tarief schijf 2 = 38,02% (VA 2027-pagina; gewijzigd voorstel art. I onder A, tabel art. 2.10). 38,02% is dus afgeleid, niet letterlijk als aftrektarief gepubliceerd."
+     "bewijs": "Stb. 2026, 484, art. 2.10 lid 1: 'I – € 39.337 – 8,19% | € 39.337 | € 80.819 | € 3.221 | 38,02% | € 80.819 | – | € 18.992 | 49,50%'. Belastingdienst: 'in 2026 … beperkt tot 37,56%. Hiermee is het aftrektarief gelijk aan de 2e belastingschijf.' 2027: tarief schijf 2 = 38,02% (VA 2027-pagina; gewijzigd voorstel art. I onder A, tabel art. 2.10). 38,02% is dus afgeleid, niet letterlijk als aftrektarief gepubliceerd."
     },
     {
      "norm": "Eigenwoningforfait – percentage hoofdcategorie (WOZ > € 75.000 t/m villataksgrens)",
@@ -418,9 +422,13 @@
      "norm": "Overdrachtsbelasting – overige woningen (niet-hoofdverblijf)",
      "w2026": "8%",
      "w2027": "7%",
-     "status": "voorstel",
-     "toelichting": "Verlaging van het algemeen woningtarief uit het Belastingplan 2027; aangenomen door de Eerste Kamer op 15 december 2026, publicatie in het Staatsblad volgt.",
+     "status": "definitief",
+     "toelichting": "Verlaging van het algemeen woningtarief van 8% naar 7%, vastgesteld in het Belastingplan 2027 (Stb. 2026, 484), in werking per 1 januari 2027.",
      "bronnen": [
+      [
+       "Staatsblad 2026, 484 – Belastingplan 2027",
+       "https://zoek.officielebekendmakingen.nl/stb-2026-484.html"
+      ],
       [
        "Wet BRV art. 14 lid 2 (geconsolideerd 2026)",
        "https://wetten.overheid.nl/BWBR0002740/"
@@ -439,7 +447,7 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Art. 14 lid 2: '8 percent'; wetsvoorstel art. (Wet BRV): 'In artikel 14, tweede en zevende lid, wordt “8 percent” vervangen door “7 percent”'; Rijksoverheid: 'De Eerste Kamer moet het nog goedkeuren'. Eerstekamer.nl (geraadpleegd 17-12-2026): 'De Eerste Kamer heeft het voorstel op 15 december 2026 na stemming bij zitten en opstaan aangenomen.'"
+     "bewijs": "Stb. 2026, 484, Wet BRV: 'In artikel 14, tweede en zevende lid, wordt «8 percent» vervangen door «7 percent».' Art. LXIII: 'Deze wet treedt in werking met ingang van 1 januari 2027'. Art. 14 lid 2: '8 percent'; wetsvoorstel art. (Wet BRV): 'In artikel 14, tweede en zevende lid, wordt “8 percent” vervangen door “7 percent”'; Rijksoverheid: 'De Eerste Kamer moet het nog goedkeuren'. Eerstekamer.nl (geraadpleegd 17-12-2026): 'De Eerste Kamer heeft het voorstel op 15 december 2026 na stemming bij zitten en opstaan aangenomen.'"
     },
     {
      "norm": "Overdrachtsbelasting – niet-woningen (algemeen tarief)",
@@ -517,8 +525,12 @@
      "w2026": "35,75% t/m € 38.883",
      "w2027": "35,84% t/m € 39.337",
      "status": "voorstel",
-     "toelichting": "Inclusief premies volksverzekeringen; 2027 incl. aangenomen amendementen nrs. 42 en 80 (−0,14 en −0,25%-punt).",
+     "toelichting": "Inclusief premies volksverzekeringen. Grens € 39.337 en belastingdeel 8,19% zijn vastgesteld in het Belastingplan 2027 (Stb. 2026, 484); het totaaltarief incl. premies volgt bij de definitieve tabellen van de Belastingdienst.",
      "bronnen": [
+      [
+       "Staatsblad 2026, 484 – Belastingplan 2027",
+       "https://zoek.officielebekendmakingen.nl/stb-2026-484.html"
+      ],
       [
        "Belastingdienst – Box 1",
        "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/boxen_en_tarieven/box_1/box_1"
@@ -537,15 +549,19 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Box 1-pagina 2026: 't/m € 38.883 35,75%'. VA 2027: 'tot € 39.337: 35,84%'. Gewijzigd voorstel art. I onder A: grens € 39.337, belastingtarief 8,19% (excl. premies). Origineel wetsvoorstel: 36,23% / € 39.247."
+     "bewijs": "Stb. 2026, 484, art. 2.10 lid 1: 'I – € 39.337 – 8,19% | € 39.337 | € 80.819 | € 3.221 | 38,02% | € 80.819 | – | € 18.992 | 49,50%'. Box 1-pagina 2026: 't/m € 38.883 35,75%'. VA 2027: 'tot € 39.337: 35,84%'. Gewijzigd voorstel art. I onder A: grens € 39.337, belastingtarief 8,19% (excl. premies). Origineel wetsvoorstel: 36,23% / € 39.247."
     },
     {
      "norm": "Schijf 2 – tarief en grens (onder AOW-leeftijd)",
      "w2026": "37,56% (€ 38.883 – € 78.426)",
      "w2027": "38,02% (€ 39.337 – € 80.819)",
-     "status": "voorstel",
-     "toelichting": "2027 incl. amendement nr. 42 (−0,14%-punt) en volledige indexatie van de schijfgrenzen.",
+     "status": "definitief",
+     "toelichting": "Vastgesteld in het Belastingplan 2027 (Stb. 2026, 484).",
      "bronnen": [
+      [
+       "Staatsblad 2026, 484 – Belastingplan 2027",
+       "https://zoek.officielebekendmakingen.nl/stb-2026-484.html"
+      ],
       [
        "Belastingdienst – Box 1",
        "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/boxen_en_tarieven/box_1/box_1"
@@ -560,15 +576,19 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Box 1-pagina 2026: '€ 38.883 t/m € 78.426 37,56%'. VA 2027: '€ 39.337 tot € 80.819: 38,02%'; gewijzigd voorstel tabel art. 2.10: '€ 39.337 | € 80.819 | € 3.221 | 38,02%'."
+     "bewijs": "Stb. 2026, 484, art. 2.10 lid 1: 'I – € 39.337 – 8,19% | € 39.337 | € 80.819 | € 3.221 | 38,02% | € 80.819 | – | € 18.992 | 49,50%'. Box 1-pagina 2026: '€ 38.883 t/m € 78.426 37,56%'. VA 2027: '€ 39.337 tot € 80.819: 38,02%'; gewijzigd voorstel tabel art. 2.10: '€ 39.337 | € 80.819 | € 3.221 | 38,02%'."
     },
     {
      "norm": "Schijf 3 – tarief (onder AOW-leeftijd)",
      "w2026": "49,50% (boven € 78.426)",
      "w2027": "49,50% (boven € 80.819)",
-     "status": "voorstel",
-     "toelichting": "Toptarief ongewijzigd; de grens schuift mee met de indexatie.",
+     "status": "definitief",
+     "toelichting": "Vastgesteld in het Belastingplan 2027 (Stb. 2026, 484).",
      "bronnen": [
+      [
+       "Staatsblad 2026, 484 – Belastingplan 2027",
+       "https://zoek.officielebekendmakingen.nl/stb-2026-484.html"
+      ],
       [
        "Belastingdienst – Box 1",
        "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/boxen_en_tarieven/box_1/box_1"
@@ -583,7 +603,7 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "VA 2027: 'Boven € 80.819: 49,50%'; gewijzigd voorstel: '€ 80.819 | – | € 18.992 | 49,50%'."
+     "bewijs": "Stb. 2026, 484, art. 2.10 lid 1: 'I – € 39.337 – 8,19% | € 39.337 | € 80.819 | € 3.221 | 38,02% | € 80.819 | – | € 18.992 | 49,50%'. VA 2027: 'Boven € 80.819: 49,50%'; gewijzigd voorstel: '€ 80.819 | – | € 18.992 | 49,50%'."
     },
     {
      "norm": "Algemene heffingskorting – maximum (onder AOW-leeftijd)",
