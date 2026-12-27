@@ -1,5 +1,5 @@
 {
- "peildatum": "2026-12-24",
+ "peildatum": "2026-12-27",
  "groepen": [
   {
    "id": "hypotheek",
@@ -320,8 +320,12 @@
      "w2026": "0,35%",
      "w2027": "0,35%",
      "status": "definitief",
-     "toelichting": "Percentage is in het Belastingplan 2027 niet gewijzigd.",
+     "toelichting": "Percentage is in het Belastingplan 2027 niet gewijzigd; bevestigd door de Belastingdienst.",
      "bronnen": [
+      [
+       "Belastingdienst – Hoe werkt het eigenwoningforfait (tabel 2027)",
+       "https://www.belastingdienst.nl/wps/wcm/connect/nl/koopwoning/content/hoe-werkt-eigenwoningforfait"
+      ],
       [
        "Belastingdienst – Fisin 2026 hoofdstuk 10",
        "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/eigen_woning_en_restschuld_vroegere"
@@ -336,15 +340,19 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Fisin 2026: '€ 75.000 | € 1.350.000 | 0,35%'; sleuteltabel 2027 regel 'Eigenwoningforfait tot € 1.360.000 … 0,35%'."
+     "bewijs": "Belastingdienst, tabel eigenwoningforfait 2027: '€ 75.000 | € 1.370.000 | 0,35% | € 1.370.000 | - | € 4.795 + 2,35% van de waarde van de woning boven € 1.370.000'. Fisin 2026: '€ 75.000 | € 1.350.000 | 0,35%'; sleuteltabel 2027 regel 'Eigenwoningforfait tot € 1.360.000 … 0,35%'."
     },
     {
      "norm": "Eigenwoningforfait – villataksgrens",
      "w2026": "€ 1.350.000",
-     "w2027": "nog niet bekend",
-     "status": "onbekend",
-     "toelichting": "De grens wordt per 1-1-2027 geïndexeerd; het definitieve bedrag is nog niet gepubliceerd.",
+     "w2027": "€ 1.370.000",
+     "status": "definitief",
+     "toelichting": "Geïndexeerd per 1-1-2027 (2026: € 1.350.000); bedrag volgens de Belastingdienst.",
      "bronnen": [
+      [
+       "Belastingdienst – Hoe werkt het eigenwoningforfait (tabel 2027)",
+       "https://www.belastingdienst.nl/wps/wcm/connect/nl/koopwoning/content/hoe-werkt-eigenwoningforfait"
+      ],
       [
        "Wet IB 2001 art. 3.112 (geconsolideerd)",
        "https://wetten.overheid.nl/BWBR0011353/"
@@ -359,15 +367,19 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Art. 3.112: '€ 1.350.000 | € 4.725 vermeerderd met 2,35% …'. Sleuteltabel (Prinsjesdag) noemde € 1.360.000, maar het gewijzigd voorstel (art. LI) indexeert IB-bedragen met 1,015548 i.p.v. de beperkte factor; afgeronde 2027-grens niet in een bron gevonden."
+     "bewijs": "Belastingdienst, tabel eigenwoningforfait 2027: '€ 75.000 | € 1.370.000 | 0,35% | € 1.370.000 | - | € 4.795 + 2,35% van de waarde van de woning boven € 1.370.000'. Art. 3.112: '€ 1.350.000 | € 4.725 vermeerderd met 2,35% …'. Sleuteltabel (Prinsjesdag) noemde € 1.360.000, maar het gewijzigd voorstel (art. LI) indexeert IB-bedragen met 1,015548 i.p.v. de beperkte factor; afgeronde 2027-grens niet in een bron gevonden."
     },
     {
      "norm": "Eigenwoningforfait – percentage boven villataksgrens",
      "w2026": "2,35% (+ vast bedrag € 4.725)",
-     "w2027": "2,35% (vast bedrag nog niet bekend)",
+     "w2027": "€ 1.370.000",
      "status": "definitief",
-     "toelichting": "Boven de grens geldt een vast bedrag plus 2,35% van het meerdere.",
+     "toelichting": "Geïndexeerd per 1-1-2027 (2026: € 1.350.000); bedrag volgens de Belastingdienst.",
      "bronnen": [
+      [
+       "Belastingdienst – Hoe werkt het eigenwoningforfait (tabel 2027)",
+       "https://www.belastingdienst.nl/wps/wcm/connect/nl/koopwoning/content/hoe-werkt-eigenwoningforfait"
+      ],
       [
        "Wet IB 2001 art. 3.112 (geconsolideerd)",
        "https://wetten.overheid.nl/BWBR0011353/"
@@ -378,7 +390,7 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Art. 3.112 lid 1; sleuteltabel 2027: 'Eigenwoningforfait vanaf € 1.360.000 … 2,35%'."
+     "bewijs": "Belastingdienst, tabel eigenwoningforfait 2027: '€ 75.000 | € 1.370.000 | 0,35% | € 1.370.000 | - | € 4.795 + 2,35% van de waarde van de woning boven € 1.370.000'. Art. 3.112 lid 1; sleuteltabel 2027: 'Eigenwoningforfait vanaf € 1.360.000 … 2,35%'."
     },
     {
      "norm": "Aftrek wegens geen of geringe eigenwoningschuld (Wet Hillen)",
