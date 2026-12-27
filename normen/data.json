@@ -621,9 +621,13 @@
      "norm": "Algemene heffingskorting – maximum (onder AOW-leeftijd)",
      "w2026": "€ 3.115",
      "w2027": "€ 3.164",
-     "status": "voorstel",
-     "toelichting": "Afbouw 2027 met 6,340% boven € 30.910 verzamelinkomen tot nihil bij € 80.819.",
+     "status": "definitief",
+     "toelichting": "Afbouw 2027 met 6,340% boven € 30.910 verzamelinkomen tot nihil bij € 80.819. Vastgesteld in de Bijstellingsregeling 2027.",
      "bronnen": [
+      [
+       "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+      ],
       [
        "Belastingdienst – Tabel algemene heffingskorting 2026",
        "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/heffingskortingen/algemene_heffingskorting/tabel-algemene-heffingskorting-2026"
@@ -634,15 +638,19 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "2026: 'tot en met € 29.736 | € 3.115'; VA 2027: 'Maximum €3.164 up to verzamelinkomen €30.910'."
+     "bewijs": "Stcrt. 2026, 43889: 'In artikel 8.10, tweede lid, wordt ‘€ 3.115’ vervangen door ‘€ 3.164’'. 2026: 'tot en met € 29.736 | € 3.115'; VA 2027: 'Maximum €3.164 up to verzamelinkomen €30.910'."
     },
     {
      "norm": "Arbeidskorting – maximum (onder AOW-leeftijd)",
      "w2026": "€ 5.685",
      "w2027": "€ 5.791",
-     "status": "voorstel",
-     "toelichting": "2027 incl. amendement nr. 42 (verhoging knikpunten met € 17 i.p.v. € 133).",
+     "status": "definitief",
+     "toelichting": "2027 incl. amendement nr. 42 (verhoging knikpunten met € 17 i.p.v. € 133). Vastgesteld in de Bijstellingsregeling 2027.",
      "bronnen": [
+      [
+       "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+      ],
       [
        "Belastingdienst – Tabel arbeidskorting 2026",
        "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/heffingskortingen/arbeidskorting/tabel-arbeidskorting-2026"
@@ -657,7 +665,7 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "2026: 'tot maximaal € 5.685'; VA 2027: '€47.784 to €136.740: €5.791 maximum'. EK-brief: 'met € 17 euro verhoogd in plaats van met de voorgenomen € 133'."
+     "bewijs": "Stcrt. 2026, 43889: 'Voorts wordt ‘€ 5.685’ vervangen door ‘€ 5.791’'. 2026: 'tot maximaal € 5.685'; VA 2027: '€47.784 to €136.740: €5.791 maximum'. EK-brief: 'met € 17 euro verhoogd in plaats van met de voorgenomen € 133'."
     }
    ]
   },
@@ -669,9 +677,13 @@
      "norm": "Heffingsvrij vermogen (per persoon)",
      "w2026": "€ 59.357 (partners € 118.714)",
      "w2027": "€ 60.280 (partners € 120.560)",
-     "status": "voorstel",
-     "toelichting": "De eerder voorgestelde verlaging van het heffingsvrij vermogen is geschrapt; 2027 is regulier geïndexeerd.",
+     "status": "definitief",
+     "toelichting": "De eerder voorgestelde verlaging van het heffingsvrij vermogen is geschrapt; 2027 is regulier geïndexeerd. Vastgesteld in de Bijstellingsregeling 2027.",
      "bronnen": [
+      [
+       "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+      ],
       [
        "Belastingdienst – Box 3-inkomen 2026",
        "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"
@@ -686,15 +698,19 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "2026: 'Het heffingsvrij vermogen is in 2026 € 59.357'. VA 2027: '€60,280 without fiscal partner, €120,560 with'. Kamerbrief 3-11-2026: 'De eerder voorgestelde verlaging van de grens van het heffingsvrij vermogen … zal worden geschrapt'."
+     "bewijs": "Stcrt. 2026, 43889: 'In artikel 5.5 wordt ‘€ 59.357’ vervangen door ‘€ 60.280’'. 2026: 'Het heffingsvrij vermogen is in 2026 € 59.357'. VA 2027: '€60,280 without fiscal partner, €120,560 with'. Kamerbrief 3-11-2026: 'De eerder voorgestelde verlaging van de grens van het heffingsvrij vermogen … zal worden geschrapt'."
     },
     {
      "norm": "Schuldendrempel (per persoon)",
      "w2026": "€ 3.800 (partners € 7.600)",
-     "w2027": "nog niet bekend",
-     "status": "onbekend",
-     "toelichting": "Wordt per 1-1-2027 geïndexeerd; bedrag niet in een bron gevonden.",
+     "w2027": "€ 3.900 (partners € 7.800)",
+     "status": "definitief",
+     "toelichting": "Geïndexeerd per 1-1-2027 (2026: € 3.800). Vastgesteld in de Bijstellingsregeling 2027.",
      "bronnen": [
+      [
+       "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+      ],
       [
        "Belastingdienst – Box 3-inkomen 2026",
        "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"
@@ -705,7 +721,7 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "2026: 'De drempel is € 3.800 per persoon'; art. 5.3 lid 3 f: '€ 3.800 … gezamenlijk op € 7.600'. VA 2027-pagina noemt geen drempel."
+     "bewijs": "Stcrt. 2026, 43889: 'In artikel 5.3, derde lid, onderdeel f, wordt ‘€ 3.800’ vervangen door ‘€ 3.900’ en wordt ‘€ 7.600’ vervangen door ‘€ 7.800’'. 2026: 'De drempel is € 3.800 per persoon'; art. 5.3 lid 3 f: '€ 3.800 … gezamenlijk op € 7.600'. VA 2027-pagina noemt geen drempel."
     },
     {
      "norm": "Forfaitair rendement banktegoeden",
@@ -729,10 +745,14 @@
     {
      "norm": "Forfaitair rendement overige bezittingen",
      "w2026": "6,00%",
-     "w2027": "6,38% (voorlopig)",
-     "status": "voorstel",
-     "toelichting": "Percentage 2026 staat vast; 2027 is door de Belastingdienst als voorlopig aangeduid.",
+     "w2027": "6,38%",
+     "status": "definitief",
+     "toelichting": "Percentage 2027 vastgesteld in de Bijstellingsregeling 2027 (2026: 6,00%).",
      "bronnen": [
+      [
+       "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+      ],
       [
        "Belastingdienst – Box 3-inkomen 2026",
        "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"
@@ -743,7 +763,7 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "2026: 'Beleggingen en andere bezittingen: 6,00% … staat al vast'. VA 2027: 'overige bezittingen: 6.38%'."
+     "bewijs": "Stcrt. 2026, 43889: 'In artikel 5.2, tweede lid, wordt ‘6%’ vervangen door ‘6,38%’'. 2026: 'Beleggingen en andere bezittingen: 6,00% … staat al vast'. VA 2027: 'overige bezittingen: 6.38%'."
     },
     {
      "norm": "Forfaitair rendement schulden",
@@ -768,8 +788,8 @@
      "norm": "Tarief box 3",
      "w2026": "36%",
      "w2027": "36%",
-     "status": "voorstel",
-     "toelichting": "Amendement nr. 80 introduceert pas per 2029 progressie (35,5% en 38,5% boven € 60.000 rendement).",
+     "status": "definitief",
+     "toelichting": "Ongewijzigd ten opzichte van 2026; bevestigd door de Belastingdienst. Amendement nr. 80 introduceert pas per 2029 progressie (35,5% en 38,5% boven € 60.000 rendement).",
      "bronnen": [
       [
        "Belastingdienst – Box 3-inkomen 2026",
@@ -785,7 +805,7 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "2026: 'het belastingtarief voor box 3 in 2026 (36%)'; VA 2027: 'Tarief: 36%'. EK-brief: 'met ingang van 1 januari 2029 een gedifferentieerd tarief in box 3'."
+     "bewijs": "Belastingdienst VA 2027: 'Over het berekende rendement betaalt u 36% inkomstenbelasting.' 2026: 'het belastingtarief voor box 3 in 2026 (36%)'; VA 2027: 'Tarief: 36%'. EK-brief: 'met ingang van 1 januari 2029 een gedifferentieerd tarief in box 3'."
     }
    ]
   },
@@ -797,9 +817,13 @@
      "norm": "Schenkvrijstelling ouder-kind (jaarlijks)",
      "w2026": "€ 6.908",
      "w2027": "€ 7.088",
-     "status": "voorstel",
-     "toelichting": "2027 is een conceptbedrag uit de jaarlijkse indexatie; een amendement om dit te verlagen naar € 2.841 staat niet in het overzicht van aangenomen amendementen.",
+     "status": "definitief",
+     "toelichting": "Geïndexeerd per 1-1-2027. Vastgesteld in de Bijstellingsregeling 2027.",
      "bronnen": [
+      [
+       "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+      ],
       [
        "Successiewet art. 33 (geconsolideerd 2026)",
        "https://wetten.overheid.nl/BWBR0002226/"
@@ -814,15 +838,19 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Art. 33 5°: 'door een kind van de ouders, tot een bedrag van € 6.908'. Concept tariefblad 2027: 'Jaarlijkse vrijstelling … € 7.088'."
+     "bewijs": "Stcrt. 2026, 43889: art. 33 5°: '‘€ 6.908’ vervangen door ‘€ 7.088’'. Art. 33 5°: 'door een kind van de ouders, tot een bedrag van € 6.908'. Concept tariefblad 2027: 'Jaarlijkse vrijstelling … € 7.088'."
     },
     {
      "norm": "Schenkvrijstelling eenmalig verhoogd (kind 18–40 jaar)",
      "w2026": "€ 33.129",
      "w2027": "€ 33.991",
-     "status": "voorstel",
-     "toelichting": "Eenmalig in plaats van de jaarlijkse vrijstelling; ouders gelden samen als één schenker.",
+     "status": "definitief",
+     "toelichting": "Eenmalig in plaats van de jaarlijkse vrijstelling; ouders gelden samen als één schenker. Vastgesteld in de Bijstellingsregeling 2027.",
      "bronnen": [
+      [
+       "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+      ],
       [
        "Successiewet art. 33 (geconsolideerd 2026)",
        "https://wetten.overheid.nl/BWBR0002226/"
@@ -833,15 +861,19 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Art. 33 5° a: '€ 33.129'. Concept 2027: 'Eenmalig verhoogde vrijstelling € 33.991'."
+     "bewijs": "Stcrt. 2026, 43889: '‘€ 33.129’ vervangen door ‘€ 33.991’'. Art. 33 5° a: '€ 33.129'. Concept 2027: 'Eenmalig verhoogde vrijstelling € 33.991'."
     },
     {
      "norm": "Schenkvrijstelling eenmalig verhoogd studie/opleiding (kind 18–40 jaar)",
      "w2026": "€ 69.009",
      "w2027": "€ 70.804",
-     "status": "voorstel",
-     "toelichting": "Alleen voor aanzienlijk hogere dan gebruikelijke studiekosten.",
+     "status": "definitief",
+     "toelichting": "Alleen voor aanzienlijk hogere dan gebruikelijke studiekosten. Vastgesteld in de Bijstellingsregeling 2027.",
      "bronnen": [
+      [
+       "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+      ],
       [
        "Successiewet art. 33 (geconsolideerd 2026)",
        "https://wetten.overheid.nl/BWBR0002226/"
@@ -852,15 +884,19 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Art. 33 5° b: '€ 69.009'. Concept 2027: 'Eenmalig verhoogde vrijstelling studie € 70.804'."
+     "bewijs": "Stcrt. 2026, 43889: '‘€ 69.009’ vervangen door ‘€ 70.804’'. Art. 33 5° b: '€ 69.009'. Concept 2027: 'Eenmalig verhoogde vrijstelling studie € 70.804'."
     },
     {
      "norm": "Schenkvrijstelling overige verkrijgers",
      "w2026": "€ 2.769",
      "w2027": "€ 2.841",
-     "status": "voorstel",
-     "toelichting": "Geldt per verkrijger per jaar.",
+     "status": "definitief",
+     "toelichting": "Geldt per verkrijger per jaar. Vastgesteld in de Bijstellingsregeling 2027.",
      "bronnen": [
+      [
+       "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+      ],
       [
        "Successiewet art. 33 (geconsolideerd 2026)",
        "https://wetten.overheid.nl/BWBR0002226/"
@@ -871,15 +907,19 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Art. 33 7°: 'in alle andere gevallen: € 2.769'. Concept 2027: overige relatie € 2.841."
+     "bewijs": "Stcrt. 2026, 43889: art. 33 7°: '‘€ 2.769’ vervangen door ‘€ 2.841’'. Art. 33 7°: 'in alle andere gevallen: € 2.769'. Concept 2027: overige relatie € 2.841."
     },
     {
      "norm": "Erfbelasting vrijstelling partner",
      "w2026": "€ 828.035 (min. € 213.915 na pensioenimputatie)",
      "w2027": "€ 849.564 (min. € 219.477)",
-     "status": "voorstel",
-     "toelichting": "Pensioenaanspraken verlagen de partnervrijstelling voor de helft.",
+     "status": "definitief",
+     "toelichting": "Pensioenaanspraken verlagen de partnervrijstelling voor de helft. Vastgesteld in de Bijstellingsregeling 2027.",
      "bronnen": [
+      [
+       "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+      ],
       [
        "Successiewet art. 32 (geconsolideerd 2026)",
        "https://wetten.overheid.nl/BWBR0002226/"
@@ -890,15 +930,19 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Art. 32 lid 1 4° a: '€ 828.035'; lid 2: 'niet minder bedraagt dan € 213.915'. Concept 2027: '€ 849.564' en 'maximaal € 219.477'."
+     "bewijs": "Stcrt. 2026, 43889: art. 32: '‘€ 828.035’ vervangen door ‘€ 849.564’'; tweede lid: '‘€ 213.915’ vervangen door ‘€ 219.477’'. Art. 32 lid 1 4° a: '€ 828.035'; lid 2: 'niet minder bedraagt dan € 213.915'. Concept 2027: '€ 849.564' en 'maximaal € 219.477'."
     },
     {
      "norm": "Erfbelasting vrijstelling kind",
      "w2026": "€ 26.230",
      "w2027": "€ 26.912",
-     "status": "voorstel",
-     "toelichting": "Kind met beperking: € 78.671 (2026) / € 80.717 (concept 2027).",
+     "status": "definitief",
+     "toelichting": "Kind met beperking: € 78.671 (2026) / € 80.717 (2027). Vastgesteld in de Bijstellingsregeling 2027.",
      "bronnen": [
+      [
+       "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+      ],
       [
        "Successiewet art. 32 (geconsolideerd 2026)",
        "https://wetten.overheid.nl/BWBR0002226/"
@@ -909,15 +953,19 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Art. 32 lid 1 4° c: '€ 26.230'; b: '€ 78.671'. Concept 2027: Kind € 26.912; Kind met een beperking € 80.717."
+     "bewijs": "Stcrt. 2026, 43889: art. 32 lid 1 4° c en d: '‘€ 26.230’ vervangen door ‘€ 26.912’'. Art. 32 lid 1 4° c: '€ 26.230'; b: '€ 78.671'. Concept 2027: Kind € 26.912; Kind met een beperking € 80.717."
     },
     {
      "norm": "Erfbelasting vrijstelling kleinkind",
      "w2026": "€ 26.230",
      "w2027": "€ 26.912",
-     "status": "voorstel",
-     "toelichting": "Achterkleinkinderen vallen onder de vrijstelling voor overige verkrijgers.",
+     "status": "definitief",
+     "toelichting": "Achterkleinkinderen vallen onder de vrijstelling voor overige verkrijgers. Vastgesteld in de Bijstellingsregeling 2027.",
      "bronnen": [
+      [
+       "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+      ],
       [
        "Successiewet art. 32 (geconsolideerd 2026)",
        "https://wetten.overheid.nl/BWBR0002226/"
@@ -928,15 +976,19 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Art. 32 lid 1 4° d: 'kleinkinderen: € 26.230'. Concept 2027: Kleinkind € 26.912."
+     "bewijs": "Stcrt. 2026, 43889: art. 32 lid 1 4° c en d: '‘€ 26.230’ vervangen door ‘€ 26.912’'. Art. 32 lid 1 4° d: 'kleinkinderen: € 26.230'. Concept 2027: Kleinkind € 26.912."
     },
     {
      "norm": "Erfbelasting vrijstelling overige verkrijgers",
      "w2026": "€ 2.769",
      "w2027": "€ 2.841",
-     "status": "voorstel",
-     "toelichting": "Ouders hebben een eigen vrijstelling (€ 62.110 in 2026; concept 2027 € 63.725).",
+     "status": "definitief",
+     "toelichting": "Ouders hebben een eigen vrijstelling (€ 62.110 in 2026; € 63.725 in 2027). Vastgesteld in de Bijstellingsregeling 2027.",
      "bronnen": [
+      [
+       "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+      ],
       [
        "Successiewet art. 32 (geconsolideerd 2026)",
        "https://wetten.overheid.nl/BWBR0002226/"
@@ -947,7 +999,7 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Art. 32 lid 1 4° e/f: 'ouders: € 62.110; overige verkrijgers: € 2.769'. Concept 2027: Ouder € 63.725; Overige relatie € 2.841."
+     "bewijs": "Stcrt. 2026, 43889: art. 32 lid 1 4° f: '‘€ 2.769’ vervangen door ‘€ 2.841’'. Art. 32 lid 1 4° e/f: 'ouders: € 62.110; overige verkrijgers: € 2.769'. Concept 2027: Ouder € 63.725; Overige relatie € 2.841."
     },
     {
      "norm": "Tarief partner en kinderen (schijf 1 / schijf 2)",
@@ -1010,9 +1062,13 @@
      "norm": "Schijfgrens schenk- en erfbelasting",
      "w2026": "€ 158.669",
      "w2027": "€ 158.669",
-     "status": "voorstel",
-     "toelichting": "Amendement nr. 80 bevriest de grens van 2027 t/m 2031; zonder Belastingplan zou indexatie volgen (concept tariefblad noemde € 162.795).",
+     "status": "definitief",
+     "toelichting": "Amendement nr. 80 bevriest de grens van 2027 t/m 2031. Vastgesteld in de Bijstellingsregeling 2027.",
      "bronnen": [
+      [
+       "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+      ],
       [
        "Successiewet art. 24 (geconsolideerd 2026)",
        "https://wetten.overheid.nl/BWBR0002226/"
@@ -1027,7 +1083,7 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "EK-brief: 'de schijfgrens tot en met 2031 gelijk blijft aan het huidige grensbedrag van € 158.669 (in 2026)'; gewijzigd voorstel art. LVIIA: art. 35a lid 1 SW 'vindt bij het begin van de kalenderjaren 2027 … 2031 geen toepassing' op art. 24."
+     "bewijs": "Stcrt. 2026, 43889: 'niet wordt geïndexeerd en dus € 158.669 blijft'. EK-brief: 'de schijfgrens tot en met 2031 gelijk blijft aan het huidige grensbedrag van € 158.669 (in 2026)'; gewijzigd voorstel art. LVIIA: art. 35a lid 1 SW 'vindt bij het begin van de kalenderjaren 2027 … 2031 geen toepassing' op art. 24."
     }
    ]
   },
@@ -1077,9 +1133,13 @@
      "norm": "Lijfrente – maximale premiegrondslag (aftoppingsgrens)",
      "w2026": "€ 137.800",
      "w2027": "€ 137.800",
-     "status": "voorstel",
-     "toelichting": "Belastingplan 2027 bevriest de aftoppingsgrens t/m 2032.",
+     "status": "definitief",
+     "toelichting": "Belastingplan 2027 bevriest de aftoppingsgrens t/m 2032. Vastgesteld in de Bijstellingsregeling 2027.",
      "bronnen": [
+      [
+       "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+      ],
       [
        "Wet IB 2001 art. 3.127 lid 3 (geconsolideerd)",
        "https://wetten.overheid.nl/BWBR0011353/"
@@ -1094,7 +1154,7 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Art. 3.127 lid 3: 'waarvan ten hoogste € 137.800 in aanmerking wordt genomen, verminderd met een bedrag van € 19.172'. MvT: 'tot en met 2032 bevroren op het huidige niveau van € 137.800'; gewijzigd voorstel art. LVII (art. 10.2b IB niet toegepast 2027–2032)."
+     "bewijs": "Stcrt. 2026, 43889: 'Het bedrag blijft dan ook € 137.800 in 2027'. Art. 3.127 lid 3: 'waarvan ten hoogste € 137.800 in aanmerking wordt genomen, verminderd met een bedrag van € 19.172'. MvT: 'tot en met 2032 bevroren op het huidige niveau van € 137.800'; gewijzigd voorstel art. LVII (art. 10.2b IB niet toegepast 2027–2032)."
     },
     {
      "norm": "Wtp – uiterste transitiedatum",

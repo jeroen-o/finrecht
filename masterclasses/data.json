@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-24T15:41:19.426Z",
+ "opgehaald": "2026-12-27T15:41:23.868Z",
  "bron": "https://mc.hypothecairplanner.nl/",
  "cursussen": [
   {
@@ -500,7 +500,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Hoevelaken",
-     "plaatsen": 0,
+     "plaatsen": 1,
      "prijs": "€ 275,"
     },
     {
@@ -518,7 +518,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Eindhoven Van der Valk",
-     "plaatsen": 16,
+     "plaatsen": 9,
      "prijs": "€ 275,"
     },
     {
@@ -527,7 +527,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "De Bonte Wever Assen",
-     "plaatsen": 17,
+     "plaatsen": 14,
      "prijs": "€ 275,"
     },
     {
@@ -536,7 +536,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Hoevelaken",
-     "plaatsen": 14,
+     "plaatsen": 10,
      "prijs": "€ 275,"
     },
     {
@@ -545,7 +545,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Ridderkerk",
-     "plaatsen": 19,
+     "plaatsen": 15,
      "prijs": "€ 275,"
     },
     {
@@ -563,7 +563,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Hoevelaken",
-     "plaatsen": 19,
+     "plaatsen": 18,
      "prijs": "€ 275,"
     },
     {
