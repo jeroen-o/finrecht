@@ -1,5 +1,5 @@
 {
- "peildatum": "2026-12-27",
+ "peildatum": "2026-12-28",
  "groepen": [
   {
    "id": "hypotheek",
@@ -395,10 +395,18 @@
     {
      "norm": "Aftrek wegens geen of geringe eigenwoningschuld (Wet Hillen)",
      "w2026": "71,867%",
-     "w2027": "67,067% (berekend)",
+     "w2027": "67,067%",
      "status": "definitief",
-     "toelichting": "De wet verlaagt het percentage elk jaar met 4,8%-punt; de ministeriële regeling voor 2027 is nog niet gezien.",
+     "toelichting": "Het percentage daalt elk jaar met 4,8%-punt (art. 10.6bis Wet IB 2001). Vastgesteld in de Bijstellingsregeling 2027.",
      "bronnen": [
+      [
+       "Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)",
+       "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+      ],
+      [
+       "Belastingdienst – Hoe werkt het eigenwoningforfait",
+       "https://www.belastingdienst.nl/wps/wcm/connect/nl/koopwoning/content/hoe-werkt-eigenwoningforfait"
+      ],
       [
        "Belastingdienst – Fisin 2026 hoofdstuk 10",
        "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/eigen_woning_en_restschuld_vroegere"
@@ -409,7 +417,7 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Fisin 2026: 'in 2026 nog 71,867% van het verschil'. Art. 10.6bis: 'Dit percentage wordt berekend door het te vervangen percentage te verlagen met 4,8%-punt' → 71,867 − 4,8 = 67,067. Niet letterlijk in een primaire bron gelezen."
+     "bewijs": "Stcrt. 2026, 43889: 'In artikel 3.123a, tweede lid, wordt ‘71,867%’ vervangen door ‘67,067%’.' Belastingdienst: 'Voor 2027 betekent dit dat nog 67,067% van het verschil tussen uw eigenwoningforfait en uw aftrekbare kosten in aanmerking wordt genomen. Voor 2026 is dat 71,867%.'"
     },
     {
      "norm": "Overdrachtsbelasting – eigen woning (hoofdverblijf)",
