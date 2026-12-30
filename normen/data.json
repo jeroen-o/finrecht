@@ -1098,7 +1098,7 @@
      "w2026": "n.v.t. (nieuw per 2027)",
      "w2027": "Aflossing > 180 dagen vóór overlijden = schenking; binnen 180 dagen of opeisbaar na overlijden = erfbelasting",
      "status": "definitief",
-     "toelichting": "Nieuw art. 12a Successiewet, per 1 januari 2027. Lost de schenker in hetzelfde kalenderjaar volledig af, dan geldt het eerste deel niet.",
+     "toelichting": "Nieuw art. 12a Successiewet, per 1 januari 2027. Lost de schenker in hetzelfde kalenderjaar volledig af, dan geldt het eerste deel niet. Overgangsrecht (art. 81 SW): art. 12a geldt niet voor schenkingen op papier die vóór 11 november 2026, 17.15 uur, notarieel zijn vastgelegd, of die vóór 1 januari 2027 notarieel zijn vastgelegd én tot stand zijn gekomen.",
      "bronnen": [
       [
        "Staatsblad 2026, 484 – Belastingplan 2027 (art. XXA)",
@@ -1106,7 +1106,22 @@
       ]
      ],
      "secundair": false,
-     "bewijs": "Stb. 2026, 484, art. XXA, nieuw art. 12a lid 1: 'Al wat meer dan 180 dagen aan het overlijden van de schenker voorafgegaan is afgelost van een schuld die is ontstaan als gevolg van een door hem uit vrijgevigheid schuldig erkend bedrag, wordt … geacht door de schuldeiser krachtens schenking te zijn verkregen.' Lid 2: binnen 180 dagen 'krachtens erfrecht'; lid 3: na overlijden opeisbaar 'krachtens erfrecht'; lid 4: 'niet van toepassing als de volledige aflossing plaatsvindt in hetzelfde kalenderjaar'. Art. LXIII: in werking 1 januari 2027."
+     "bewijs": "Stb. 2026, 484, art. XXA, nieuw art. 12a lid 1: 'Al wat meer dan 180 dagen aan het overlijden van de schenker voorafgegaan is afgelost van een schuld die is ontstaan als gevolg van een door hem uit vrijgevigheid schuldig erkend bedrag, wordt … geacht door de schuldeiser krachtens schenking te zijn verkregen.' Lid 2: binnen 180 dagen 'krachtens erfrecht'; lid 3: na overlijden opeisbaar 'krachtens erfrecht'; lid 4: 'niet van toepassing als de volledige aflossing plaatsvindt in hetzelfde kalenderjaar'. Art. LXIII: in werking 1 januari 2027. Art. XXA onder D, nieuw art. 81 SW: 'Artikel 12a is niet van toepassing ter zake van schuldigerkenningen uit vrijgevigheid die: a. voor 11 november 2026, 17.15 uur, zijn opgenomen in een notariële akte; of b. voor 1 januari 2027 zijn opgenomen in een notariële akte en voor 1 januari 2027 tot stand zijn gekomen.'"
+    },
+    {
+     "norm": "Rente-eis schenken op papier",
+     "w2026": "minimaal 6% per jaar",
+     "w2027": "minimaal 6% per jaar",
+     "status": "definitief",
+     "toelichting": "Voorwaarden om de schenking op papier op de erfenis in mindering te brengen: vastleggen bij de notaris en over het geschonken bedrag elk jaar daadwerkelijk minimaal 6% rente betalen. Het Belastingplan 2027 wijzigt deze eis niet.",
+     "bronnen": [
+      [
+       "Belastingdienst – Wat is schenken op papier?",
+       "https://www.belastingdienst.nl/wps/wcm/connect/nl/schenken/content/wat-is-schenken-op-papier"
+      ]
+     ],
+     "secundair": false,
+     "bewijs": "Belastingdienst: 'De schenker moet dan: de schenking door een notaris laten vastleggen; over het geschonken bedrag elk jaar daadwerkelijk minimaal 6% rente betalen aan de ontvanger'. Stb. 2026, 484, art. XXA: geen wijziging van deze rente-eis."
     }
    ]
   },
