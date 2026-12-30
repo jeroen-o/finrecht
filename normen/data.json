@@ -1,5 +1,5 @@
 {
- "peildatum": "2026-12-28",
+ "peildatum": "2026-12-30",
  "groepen": [
   {
    "id": "hypotheek",
@@ -1092,6 +1092,21 @@
      ],
      "secundair": false,
      "bewijs": "Stcrt. 2026, 43889: 'niet wordt geïndexeerd en dus € 158.669 blijft'. EK-brief: 'de schijfgrens tot en met 2031 gelijk blijft aan het huidige grensbedrag van € 158.669 (in 2026)'; gewijzigd voorstel art. LVIIA: art. 35a lid 1 SW 'vindt bij het begin van de kalenderjaren 2027 … 2031 geen toepassing' op art. 24."
+    },
+    {
+     "norm": "Schenken op papier (schuldigerkenning uit vrijgevigheid)",
+     "w2026": "n.v.t. (nieuw per 2027)",
+     "w2027": "Aflossing > 180 dagen vóór overlijden = schenking; binnen 180 dagen of opeisbaar na overlijden = erfbelasting",
+     "status": "definitief",
+     "toelichting": "Nieuw art. 12a Successiewet, per 1 januari 2027. Lost de schenker in hetzelfde kalenderjaar volledig af, dan geldt het eerste deel niet.",
+     "bronnen": [
+      [
+       "Staatsblad 2026, 484 – Belastingplan 2027 (art. XXA)",
+       "https://zoek.officielebekendmakingen.nl/stb-2026-484.html"
+      ]
+     ],
+     "secundair": false,
+     "bewijs": "Stb. 2026, 484, art. XXA, nieuw art. 12a lid 1: 'Al wat meer dan 180 dagen aan het overlijden van de schenker voorafgegaan is afgelost van een schuld die is ontstaan als gevolg van een door hem uit vrijgevigheid schuldig erkend bedrag, wordt … geacht door de schuldeiser krachtens schenking te zijn verkregen.' Lid 2: binnen 180 dagen 'krachtens erfrecht'; lid 3: na overlijden opeisbaar 'krachtens erfrecht'; lid 4: 'niet van toepassing als de volledige aflossing plaatsvindt in hetzelfde kalenderjaar'. Art. LXIII: in werking 1 januari 2027."
     }
    ]
   },
