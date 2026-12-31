@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-27T15:41:23.868Z",
+ "opgehaald": "2026-12-31T15:41:25.742Z",
  "bron": "https://mc.hypothecairplanner.nl/",
  "cursussen": [
   {
@@ -30,7 +30,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Hoevelaken",
-     "plaatsen": 18,
+     "plaatsen": 15,
      "prijs": "€ 167,50"
     },
     {
@@ -48,7 +48,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Ridderkerk",
-     "plaatsen": 20,
+     "plaatsen": 18,
      "prijs": "€ 167,50"
     },
     {
@@ -57,7 +57,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Zwolle",
-     "plaatsen": 22,
+     "plaatsen": 19,
      "prijs": "€ 167,50"
     },
     {
@@ -66,7 +66,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Heerenveen",
-     "plaatsen": 22,
+     "plaatsen": 21,
      "prijs": "€ 167,50"
     },
     {
@@ -255,7 +255,7 @@
      "eind": "17:00",
      "docent": "Jasper Horsthuis",
      "locatie": "Eindhoven Van der Valk",
-     "plaatsen": 16,
+     "plaatsen": 15,
      "prijs": "€ 251"
     },
     {
@@ -347,7 +347,7 @@
      "eind": "17:00",
      "docent": "Frank Paalman",
      "locatie": "Zwolle",
-     "plaatsen": 21,
+     "plaatsen": 20,
      "prijs": "€ 167,50"
     },
     {
@@ -500,7 +500,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Hoevelaken",
-     "plaatsen": 1,
+     "plaatsen": 0,
      "prijs": "€ 275,"
     },
     {
@@ -518,7 +518,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Eindhoven Van der Valk",
-     "plaatsen": 9,
+     "plaatsen": 0,
      "prijs": "€ 275,"
     },
     {
@@ -527,7 +527,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "De Bonte Wever Assen",
-     "plaatsen": 14,
+     "plaatsen": 6,
      "prijs": "€ 275,"
     },
     {
@@ -536,7 +536,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Hoevelaken",
-     "plaatsen": 10,
+     "plaatsen": 8,
      "prijs": "€ 275,"
     },
     {
@@ -545,7 +545,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Ridderkerk",
-     "plaatsen": 15,
+     "plaatsen": 11,
      "prijs": "€ 275,"
     },
     {
@@ -554,7 +554,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Oostzaan",
-     "plaatsen": 21,
+     "plaatsen": 19,
      "prijs": "€ 275,"
     },
     {
@@ -572,7 +572,7 @@
      "eind": "17:00",
      "docent": "Rob Timmermans",
      "locatie": "Zwolle",
-     "plaatsen": 19,
+     "plaatsen": 16,
      "prijs": "€ 275,"
     }
    ],
@@ -606,7 +606,7 @@
      "eind": "13:00",
      "docent": "Rob Timmermans",
      "locatie": "Hoevelaken",
-     "plaatsen": 21,
+     "plaatsen": 17,
      "prijs": "€ 167,50"
     },
     {
@@ -624,7 +624,7 @@
      "eind": "13:00",
      "docent": "Rob Timmermans",
      "locatie": "Ridderkerk",
-     "plaatsen": 21,
+     "plaatsen": 19,
      "prijs": "€ 167,50"
     },
     {
@@ -633,7 +633,7 @@
      "eind": "13:00",
      "docent": "Rob Timmermans",
      "locatie": "Zwolle",
-     "plaatsen": 22,
+     "plaatsen": 21,
      "prijs": "€ 167,50"
     },
     {
@@ -919,7 +919,7 @@
      "eind": "17:00",
      "docent": "Martine Glebbeek",
      "locatie": "Hoevelaken",
-     "plaatsen": 16,
+     "plaatsen": 15,
      "prijs": "€ 167,50"
     },
     {
@@ -928,7 +928,7 @@
      "eind": "17:00",
      "docent": "Martine Glebbeek",
      "locatie": "Ridderkerk",
-     "plaatsen": 21,
+     "plaatsen": 20,
      "prijs": "€ 167,50"
     },
     {
@@ -946,7 +946,7 @@
      "eind": "17:00",
      "docent": "Martine Glebbeek",
      "locatie": "Eindhoven Van der Valk",
-     "plaatsen": 22,
+     "plaatsen": 21,
      "prijs": "€ 167,50"
     },
     {
