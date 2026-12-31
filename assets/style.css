@@ -710,3 +710,6 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 /* menu 11 items: iets groter */
 @media (min-width:961px){.mainnav ul{gap:4px 8px}.mainnav a{font-size:13px}}
 @media (min-width:1100px){.mainnav ul{gap:4px 11px}.mainnav a{font-size:14px}}
+
+/* lange waarden in Belastingplan-tabellen laten afbreken */
+.bp-tab td.lang{white-space:normal;width:230px}
